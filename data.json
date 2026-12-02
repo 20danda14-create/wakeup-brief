@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-02T14:18+03:00",
+  "updated": "2026-12-02T14:34+03:00",
   "haber": [
+    {
+      "id": 6537,
+      "title": "BAŞKENT’TE TOPLU ULAŞIMDA ENGELLER KALKIYOR",
+      "link": "https://www.ego.gov.tr/tr/haber/6537/baskentte-toplu-ulasimda-engeller-kalkiyor",
+      "date": "2026-12-02"
+    },
     {
       "id": 6536,
       "title": "BAĞLUM’DAN OVACIK’A YENİ OTOBÜS HATTI",
@@ -42,12 +48,6 @@
       "title": "9-15 Kasım Haftalık Özet",
       "link": "https://www.ego.gov.tr/tr/haber/6513/915-kasim-haftalik-ozet",
       "date": "2026-11-16"
-    },
-    {
-      "id": 6506,
-      "title": "EGO’DA HAFTANIN ÖZETİ | 2–8 KASIM 2026",
-      "link": "https://www.ego.gov.tr/tr/haber/6506/egoda-haftanin-ozeti-28-kasim-2026",
-      "date": "2026-11-09"
     }
   ],
   "news": [
@@ -91,70 +91,70 @@
     "usd": {
       "v": 50.833,
       "src": "api.frankfurter.app",
-      "t": "2026-12-02T14:13+03:00"
+      "t": "2026-12-02T14:28+03:00"
     },
     "eur": {
       "v": 55.4438,
       "src": "api.frankfurter.app",
-      "t": "2026-12-02T14:13+03:00"
+      "t": "2026-12-02T14:28+03:00"
     },
     "bist": {
-      "v": 11114.0,
+      "v": 11109.72,
       "src": "Yahoo Finance",
-      "t": "2026-12-02T14:13+03:00"
+      "t": "2026-12-02T14:28+03:00"
     }
   },
   "world": {
     "date": "2026-12-02",
     "items": [
       {
-        "title": "Economy sputters as RBA rate hikes squeeze households",
-        "link": "https://www.standard.net.au/story/9401811/economy-sputters-as-rba-rate-hikes-squeeze-households/",
-        "source": "standard.net.au",
-        "topic": "Ekonomi",
+        "title": "Hamas Sources to Asharq Al - Awsat: Israel Refuses to Commit to Temporary Halt in Attacks",
+        "link": "https://english.aawsat.com/arab-world/5348015-hamas-sources-asharq-al-awsat-israel-refuses-commit-temporary-halt-attacks",
+        "source": "english.aawsat.com",
+        "topic": "Çatışma",
         "seen": "2026-12-02T09:30+03:00"
       },
       {
-        "title": "Inflation, growth and Central Bank independence",
-        "link": "https://www.ft.lk/columns/Inflation-growth-and-Central-Bank-independence/4-800873",
-        "source": "ft.lk",
-        "topic": "Ekonomi",
-        "seen": "2026-12-02T07:00+03:00"
+        "title": "Trump says Turkey has agreed to remove Russian defense systems so it can buy F - 35 jets",
+        "link": "https://www.wral.com/news/ap/ef367-trump-says-turkey-has-agreed-to-remove-russian-defense-systems-so-it-can-buy-f-35-jets/",
+        "source": "wral.com",
+        "topic": "Çatışma",
+        "seen": "2026-12-02T01:30+03:00"
       },
       {
-        "title": "Nvidia and other AI stocks recover more of their losses as Wall Street winning streak hits 3 days",
-        "link": "https://www.erienewsnow.com/news/international/nvidia-and-other-ai-stocks-recover-more-of-their-losses-as-wall-streets-winning-streak/article_eb4deb34-071c-59ff-b9bc-6560001d05c0.html",
-        "source": "erienewsnow.com",
-        "topic": "Ekonomi",
-        "seen": "2026-12-02T00:30+03:00"
-      },
-      {
-        "title": "Australia GDP Expands 0. 3% in September Quarter, Annual Growth Slows to 1. 9%",
-        "link": "https://econotimes.com/Australia-GDP-Expands-0-3-in-September-Quarter-Annual-Growth-Slows-to-1-9-1782393",
-        "source": "econotimes.com",
-        "topic": "Ekonomi",
-        "seen": "2026-12-02T05:15+03:00"
-      },
-      {
-        "title": "Australia GDP: Economy grows but experts warn of storm ahead",
-        "link": "https://www.geelongadvertiser.com.au/business/breaking-news/slowing-gdp-growth-lifts-australian-economy-before-full-impact-of-rate-hikes-hits/news-story/a5b2c333489d4a0b05ce4206791d5c94?nk=5010e1c0a914b7dc2ed63a0e16aba448-1796188620",
-        "source": "geelongadvertiser.com.au",
-        "topic": "Ekonomi",
+        "title": "Arab News | Trump says Turkiye has agreed to remove Russian defense systems so it can buy F - 35 jets",
+        "link": "https://www.arabnews.com/world/trump-says-turkiye-has-agreed-to-remove-russian-defense-systems-so-it-can-buy-f-35-jets-3014761",
+        "source": "arabnews.com",
+        "topic": "Çatışma",
         "seen": "2026-12-02T08:30+03:00"
       },
       {
-        "title": "Aussie shares trim early gains as economic growth slows",
-        "link": "https://www.perthnow.com.au/news/business/aussie-shares-trim-early-gains-as-economic-growth-slows-c-23241823",
-        "source": "perthnow.com.au",
-        "topic": "Ekonomi",
+        "title": "Democrats Unveil Language to Cut Off Funding for Offensive Strikes on Iran",
+        "link": "https://truthout.org/articles/democrats-unveil-language-to-cut-off-funding-for-offensive-strikes-on-iran/",
+        "source": "truthout.org",
+        "topic": "Çatışma",
         "seen": "2026-12-02T05:15+03:00"
       },
       {
-        "title": "Economic growth slows as RBA rate hikes start to bite",
-        "link": "https://www.examiner.com.au/story/9401811/economic-growth-slows-as-rba-rate-hikes-start-to-bite/",
-        "source": "examiner.com.au",
-        "topic": "Ekonomi",
+        "title": "Yemeni government forces attack Houthi - held territory as battles spread",
+        "link": "https://www.aljazeera.com/news/2026/12/1/yemeni-government-forces-attack-houthi-held-territory-as-battles-spread",
+        "source": "aljazeera.com",
+        "topic": "Çatışma",
         "seen": "2026-12-02T05:15+03:00"
+      },
+      {
+        "title": "US Has Launched at Least 104 Airstrikes in Somalia This Year",
+        "link": "https://news.antiwar.com/2026/12/01/us-has-launched-at-least-104-airstrikes-in-somalia-this-year/",
+        "source": "news.antiwar.com",
+        "topic": "Çatışma",
+        "seen": "2026-12-02T05:45+03:00"
+      },
+      {
+        "title": "Trump Message to Iran: Were Done Looking for a Deal",
+        "link": "https://redstate.com/wardclark/2026/12/01/trumps-message-to-iran-were-done-looking-for-a-deal-n2210006",
+        "source": "redstate.com",
+        "topic": "Çatışma",
+        "seen": "2026-12-02T00:30+03:00"
       }
     ],
     "hits": 1
