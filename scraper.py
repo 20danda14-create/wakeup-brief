@@ -2,7 +2,7 @@
 """Wake Up Brief - sunucu tarafı veri toplayıcı (GitHub Actions'ta çalışır).
 
 Çıktı: data.json  (index.html aynı origin'den okur; CORS/rss2json bağımlılığı yok)
- - ego:  EGO duyuruları (başlık, link, ISO tarih)
+ - haber: EGO Haberler sayfası https://www.ego.gov.tr/haberler (başlık, link, ISO tarih)
  - news: Google Haberler RSS (Türkiye + Dünya)
 Bir kaynak başarısız olursa o kaynağın ÖNCEKİ verisi korunur (sayfa boşalmaz).
 Tüm kaynaklar başarısızsa çıkış kodu 1 olur (workflow kırmızı olur, haberdar olursun).
@@ -29,7 +29,7 @@ TZ = ZoneInfo("Europe/Istanbul")
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36")
 
-EGO_URL = "https://www.ego.gov.tr/duyurular"
+EGO_HABER_URL = "https://www.ego.gov.tr/haberler"
 NEWS_FEEDS = [
     ("Türkiye", "https://news.google.com/rss?hl=tr&gl=TR&ceid=TR:tr", 5),
 ]
@@ -59,8 +59,10 @@ GDELT_GAP = 5.5          # GDELT: en fazla 5 sn'de 1 istek
 GDELT_MAX_PER_DOMAIN = 2
 TITLE_JUNK = re.compile(r"^(just a moment|access denied|attention required|page not found|403|404|error|untitled)", re.I)
 
-DATE_RE = re.compile(r"\s*(\d{2})\.(\d{2})\.(\d{4})\s*$")
-ID_RE = re.compile(r"/duyuru/(\d+)(?:/|$)")
+DATE_START_RE = re.compile(r"^\s*(\d{2})\.(\d{2})\.(\d{4})\s*")
+DATE_END_RE = re.compile(r"\s*(\d{2})\.(\d{2})\.(\d{4})\s*$")
+HABER_ID_RE = re.compile(r"/haber/(\d+)(?:/|$)")
+LINK_NOISE = re.compile(r"^(devam|detay|haberi?\s*(oku|gör)|tıkla|daha fazla|read more)", re.I)
 
 
 def http_get(url, timeout=20, retries=3):
@@ -81,29 +83,41 @@ def http_get(url, timeout=20, retries=3):
     raise last
 
 
-def parse_ego(html, base=EGO_URL, limit=8):
-    """EGO duyuru listesi: <a href='/tr/duyuru/<id>/<slug>'>Başlık dd.mm.yyyy</a>."""
-    soup = BeautifulSoup(html, "html.parser")
-    seen, items = set(), []
-    for a in soup.find_all("a", href=True):
-        m = ID_RE.search(a["href"])
+def split_date(text):
+    """Bağlantı metninde tarih başta ('01.12.2026 Başlık') ya da sonda ('Başlık 01.12.2026') olabilir."""
+    for rx in (DATE_START_RE, DATE_END_RE):
+        m = rx.search(text)
         if not m:
-            continue  # menü/sayfalama linklerini (/duyurular, #pagination) ele
-        did = int(m.group(1))
-        if did in seen:
             continue
-        seen.add(did)
+        d, mo, y = m.groups()
+        try:
+            datetime.strptime(f"{y}-{mo}-{d}", "%Y-%m-%d")
+        except ValueError:
+            continue
+        rest = text[m.end():] if rx is DATE_START_RE else text[:m.start()]
+        return f"{y}-{mo}-{d}", rest.strip()
+    return "", text
+
+
+def parse_haber(html, base=EGO_HABER_URL, limit=8):
+    """EGO Haberler: <a href='/tr/haber/<id>/<slug>'>01.12.2026 Başlık</a>.
+    Aynı haber için birden çok bağlantı (görsel, başlık, 'devamı') olabilir: id başına en dolu metin seçilir."""
+    soup = BeautifulSoup(html, "html.parser")
+    best = {}
+    for a in soup.find_all("a", href=True):
+        m = HABER_ID_RE.search(a["href"])
+        if not m:
+            continue  # menü/sayfalama linkleri (/haberler, #pagination) elenir
+        hid = int(m.group(1))
         text = " ".join(a.get_text(" ", strip=True).split()) or (a.get("title") or "").strip()
-        date_iso = ""
-        dm = DATE_RE.search(text)
-        if dm:
-            d, mo, y = dm.groups()
-            date_iso = f"{y}-{mo}-{d}"
-            text = text[:dm.start()].strip()
-        if len(text) < 5:
-            continue
-        items.append({"id": did, "title": text, "link": urljoin(base, a["href"]), "date": date_iso})
-    items.sort(key=lambda x: x["id"], reverse=True)  # id artan = yeniden eskiye
+        date_iso, title = split_date(text)
+        cur = best.setdefault(hid, {"id": hid, "title": "", "link": urljoin(base, a["href"]), "date": ""})
+        if date_iso and not cur["date"]:
+            cur["date"] = date_iso
+        if len(title) > len(cur["title"]) and not LINK_NOISE.match(title):
+            cur["title"] = title
+    items = [x for x in best.values() if len(x["title"]) >= 5]
+    items.sort(key=lambda x: (x["date"], x["id"]), reverse=True)   # en yeni üstte
     return items[:limit]
 
 
@@ -358,17 +372,19 @@ def load_previous():
 
 def main():
     prev = load_previous()
-    ok = {"ego": False, "news": False, "markets": False, "world": False}
+    ok = {"haber": False, "news": False, "markets": False, "world": False}
 
-    ego = prev.get("ego", [])
+    haber = prev.get("haber", [])
     try:
-        fresh = parse_ego(http_get(EGO_URL))
+        fresh = parse_haber(http_get(EGO_HABER_URL))
         if fresh:
-            ego, ok["ego"] = fresh, True
+            haber, ok["haber"] = fresh, True
+            top = fresh[0]
+            print(f"EGO haber: {len(fresh)} haber; en yeni id={top['id']} tarih={top['date'] or '?'} '{top['title'][:50]}'")
         else:
-            print("EGO: sayfa alındı ama duyuru bulunamadı (HTML yapısı değişmiş olabilir)", file=sys.stderr)
+            print("EGO haber: sayfa alındı ama haber bulunamadı (HTML yapısı değişmiş olabilir)", file=sys.stderr)
     except Exception as e:  # noqa: BLE001
-        print(f"EGO hatası: {e}", file=sys.stderr)
+        print(f"EGO haber hatası: {e}", file=sys.stderr)
 
     news, news_errors = [], 0
     for tag, url, limit in NEWS_FEEDS:
@@ -398,12 +414,12 @@ def main():
         print("Hiçbir kaynak alınamadı; mevcut data.json korundu.", file=sys.stderr)
         if not os.path.exists(OUT):
             with open(OUT, "w", encoding="utf-8") as f:
-                json.dump({"updated": "", "ego": [], "news": [], "ok": ok}, f, ensure_ascii=False, indent=2)
+                json.dump({"updated": "", "haber": [], "news": [], "ok": ok}, f, ensure_ascii=False, indent=2)
         sys.exit(1)
 
     data = {
         "updated": datetime.now(TZ).isoformat(timespec="minutes"),
-        "ego": ego,
+        "haber": haber,
         "news": news,
         "markets": markets,
         "world": world,
@@ -416,7 +432,7 @@ def main():
         return
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
-    print(f"data.json yazıldı: {len(ego)} EGO duyurusu, {len(news)} haber, piyasa={list(markets)}, dünya={len(world.get('items', []))}, ok={ok}")
+    print(f"data.json yazıldı: {len(haber)} EGO haberi, {len(news)} Google haber, piyasa={list(markets)}, dünya={len(world.get('items', []))}, ok={ok}")
 
 
 if __name__ == "__main__":
