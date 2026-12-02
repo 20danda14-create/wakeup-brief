@@ -587,7 +587,6 @@ function renderChecklist() {
   if (w && w.feel >= 27) items.push('Su ve güneş koruması al');
   if (S.alertCount) items.push(`${S.alertCount} acil uyarıyı oku (Bölüm 01)`);
   if (S.haber.some(h => h.date === todayISO())) items.push('Bugün yeni EGO haberi var: hat/güzergâhını kontrol et');
-  (S.tomorrowRows || []).forEach(r => items.push('Yarın hazırlık: ' + r.baslik + (r.saat ? ' (' + r.saat + ')' : '')));
   (S.checkRows || []).forEach(r => items.push(r.baslik + (r.detay ? ': ' + r.detay : '')));
 
   const key = 'wub:check:' + todayISO();
