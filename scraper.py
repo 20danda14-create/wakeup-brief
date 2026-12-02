@@ -349,7 +349,15 @@ def topic_articles(topic, q, minutes, deadline):
 
 
 def fetch_world():
-    """Bugünün 7 dünya başlığı. Dönüş: {'date','items','hits'} ya da None (hiç başlık yoksa)."""
+    """Bugünün 7 dünya başlığı: önce RSS manşetleri; yetersizse (<4) GDELT. Dönüş: {'date','items','hits'} | None."""
+    items = fetch_world_rss()
+    if len(items) >= 4:
+        return {"date": datetime.now(TZ).strftime("%Y-%m-%d"), "items": items, "hits": len(items), "src": "rss"}
+    print("Dünya RSS yetersiz; GDELT'e geçiliyor", file=sys.stderr)
+    return fetch_world_gdelt()
+
+
+def fetch_world_gdelt():
     minutes = world_window_minutes()
     deadline = time.monotonic() + GDELT_DEADLINE_S
     pools = [(topic, topic_articles(topic, q, minutes, deadline)) for topic, q in WORLD_TOPICS]
@@ -359,6 +367,76 @@ def fetch_world():
     if not items:
         return None
     return {"date": datetime.now(TZ).strftime("%Y-%m-%d"), "items": items, "hits": hits}
+
+
+# --- Dünya gündemi: Google Haberler "Dünya" manşetleri (editoryal sıralı, kaç kaynağın verdiği bilinir) + BBC Türkçe ---
+WORLD_FEEDS = [
+    ("google", "https://news.google.com/rss/headlines/section/topic/WORLD?hl=tr&gl=TR&ceid=TR:tr"),
+    ("bbc", "https://feeds.bbci.co.uk/turkce/rss.xml"),
+]
+WORLD_MAX_AGE_H = 36
+WORLD_MAX_PER_SOURCE = 2
+
+
+def parse_world_feed(xml_text, kind, now=None):
+    """RSS -> [{title, link, source, seen, cover, pos}]. cover = haberi veren kaynak sayısı (Google: açıklamadaki <li> listesi)."""
+    now = now or datetime.now(timezone.utc)
+    root = ET.fromstring(xml_text)
+    out = []
+    for pos, it in enumerate(root.iter("item")):
+        title = clean_title(it.findtext("title"))
+        link = (it.findtext("link") or "").strip()
+        src_el = it.find("source")
+        source = (src_el.text or "").strip() if src_el is not None else ("BBC Türkçe" if kind == "bbc" else "")
+        if source and title.endswith(" - " + source):
+            title = title[: -(len(source) + 3)].rstrip()
+        elif kind == "google" and not source and " - " in title:
+            title, source = [x.strip() for x in title.rsplit(" - ", 1)]
+        seen = ""
+        try:
+            dt = parsedate_to_datetime(it.findtext("pubDate"))
+            if dt.tzinfo is None:
+                dt = dt.replace(tzinfo=timezone.utc)
+            if (now - dt).total_seconds() > WORLD_MAX_AGE_H * 3600:
+                continue                      # bayat haber
+            seen = dt.astimezone(TZ).isoformat(timespec="minutes")
+        except Exception:  # noqa: BLE001
+            pass
+        cover = len(re.findall(r"<li", it.findtext("description") or "", re.I)) if kind == "google" else 0
+        if len(title) >= 20 and link.startswith("http") and not TITLE_JUNK.match(title):
+            out.append({"title": title, "link": link, "source": source, "topic": "Dünya", "seen": seen,
+                        "cover": cover, "pos": pos, "kind": kind})
+    return out
+
+
+def select_world_rss(cands, count=WORLD_COUNT):
+    """Skor: çok kaynağın verdiği ve manşette üstte olan öne çıkar; BBC editör seçkisi sabit bonus alır."""
+    def score(c):
+        base = c["cover"] * 2 - c["pos"] * 0.4
+        return base + (4 - c["pos"] * 0.5 if c["kind"] == "bbc" else 0)
+    seen_t, per_src, out = set(), {}, []
+    for c in sorted(cands, key=score, reverse=True):
+        k = title_key(c["title"])
+        if k in seen_t or per_src.get(c["source"], 0) >= WORLD_MAX_PER_SOURCE:
+            continue
+        seen_t.add(k); per_src[c["source"]] = per_src.get(c["source"], 0) + 1
+        out.append({x: c[x] for x in ("title", "link", "source", "topic", "seen")})
+        if len(out) >= count:
+            break
+    return out
+
+
+def fetch_world_rss():
+    cands = []
+    for kind, url in WORLD_FEEDS:
+        try:
+            got = parse_world_feed(http_get(url), kind)
+            print(f"Dünya RSS ({kind}): {len(got)} güncel haber")
+            cands += got[:25]
+        except Exception as e:  # noqa: BLE001
+            print(f"Dünya RSS hatası ({kind}): {e}", file=sys.stderr)
+    items = select_world_rss(cands)
+    return items
 
 
 def load_previous():
