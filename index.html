@@ -1,822 +1,439 @@
-<!DOCTYPE html>
-<html lang="tr">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#0d0d12">
-<title>WAKE UP BRIEF · Ankara / Eryaman</title>
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Mono:wght@500&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#0d0d12;--surface:#14141c;--card:#1b1b26;--border:#2a2a3d;--accent:#ff6b35;--purple:#7c5cfc;--text:#f0f0f8;--muted:#78789e;--success:#2dd4a0;--warning:#ffb703;--danger:#ff4d6d;--r:16px;color-scheme:dark}
-*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-body{font-family:'DM Sans',system-ui,sans-serif;background:var(--bg);color:var(--text);min-height:100vh;padding:20px 16px 40px;-webkit-font-smoothing:antialiased}
-.container{max-width:600px;margin:0 auto;display:flex;flex-direction:column;gap:16px}
+#!/usr/bin/env python3
+"""Wake Up Brief - sunucu tarafı veri toplayıcı (GitHub Actions'ta çalışır).
 
-.header{background:linear-gradient(135deg,rgba(255,107,53,0.15),rgba(124,92,252,0.15));border:1px solid var(--border);border-radius:var(--r);padding:16px 18px;display:flex;justify-content:space-between;align-items:center;gap:10px}
-.header-title{font-family:'Syne',sans-serif;font-size:20px;font-weight:800;letter-spacing:-.5px;color:var(--text)}
-.header-sub{font-size:15px;font-weight:600;color:#fff;margin-top:6px;line-height:1.3;letter-spacing:-.2px}
-.header-sub .location-tag{font-size:12px;color:var(--muted);font-weight:500;display:block;margin-bottom:2px}
-.header-sub .date-highlight{color:var(--accent);font-weight:700}
-.header-right{display:flex;align-items:center;gap:10px;flex-shrink:0}
-.live-clock{font-family:'DM Mono',monospace;font-size:28px;font-weight:500;color:var(--accent);background:rgba(255,107,53,.12);padding:6px 10px;border-radius:10px;border:1px solid rgba(255,107,53,.25)}
-.btn-refresh{background:var(--surface);border:1px solid var(--border);color:var(--text);width:42px;height:42px;border-radius:10px;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:all .2s;font-size:18px}
-.btn-refresh:active{transform:scale(0.92);border-color:var(--accent)}
-.btn-refresh.spinning span{display:inline-block;animation:spin .8s linear infinite}
-@keyframes spin{100%{transform:rotate(360deg)}}
+Çıktı: data.json  (index.html aynı origin'den okur; CORS/rss2json bağımlılığı yok)
+ - haber: EGO Haberler sayfası https://www.ego.gov.tr/haberler (başlık, link, ISO tarih)
+ - news: Google Haberler RSS (Türkiye + Dünya)
+Bir kaynak başarısız olursa o kaynağın ÖNCEKİ verisi korunur (sayfa boşalmaz).
+Tüm kaynaklar başarısızsa çıkış kodu 1 olur (workflow kırmızı olur, haberdar olursun).
+"""
+import html as htmllib
+import json
+import os
+import re
+import sys
+import time
+import urllib.error
+import urllib.request
+import xml.etree.ElementTree as ET
+from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
+from urllib.parse import urlencode, urljoin
+from zoneinfo import ZoneInfo
 
-.card{background:var(--card);border:1px solid var(--border);border-radius:var(--r);padding:18px;display:flex;flex-direction:column;gap:12px;position:relative;overflow:hidden}
-.card-title{font-family:'Syne',sans-serif;font-size:14px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:var(--muted);display:flex;align-items:center;gap:8px}
-.card-title span{color:var(--accent)}
-.sub-title{font-size:12px;font-weight:600;color:var(--muted);margin-top:6px}
+from bs4 import BeautifulSoup
 
-.grid-3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
-.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.metric-box{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:4px;min-width:0}
-.metric-label{font-size:11px;color:var(--muted);font-weight:600}
-.metric-val{font-family:'DM Mono',monospace;font-size:15px;font-weight:500;overflow-wrap:anywhere}
-.metric-sub{font-size:10px;color:var(--muted);line-height:1.35}
-.metric-sub.stale{color:var(--warning)}
+HERE = os.path.dirname(os.path.abspath(__file__))
+OUT = os.path.join(HERE, "data.json")
+TZ = ZoneInfo("Europe/Istanbul")
+UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+      "(KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36")
 
-.brief-item{display:flex;align-items:flex-start;gap:10px;font-size:14px;line-height:1.4;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.05)}
-.brief-item:last-child{border-bottom:none}
-.brief-item .news-content{display:flex;flex-direction:column;gap:3px;flex:1;min-width:0}
-.brief-item .news-title{color:var(--text);font-weight:500;text-decoration:none}
-.brief-item .news-title:hover{color:var(--accent)}
-.bullet{color:var(--accent);font-weight:bold;flex-shrink:0;margin-top:2px}
-.src{font-size:11px;color:var(--muted);display:flex;align-items:center;gap:6px;flex-wrap:wrap}
-.src-tag{background:rgba(255,107,53,0.12);color:var(--accent);padding:1px 6px;border-radius:4px;font-weight:600;font-size:10px}
-.badge-new{background:rgba(45,212,160,.15);color:var(--success);padding:1px 6px;border-radius:4px;font-weight:700;font-size:10px}
+EGO_HABER_URL = "https://www.ego.gov.tr/haberler"
+NEWS_FEEDS = [
+    ("Türkiye", "https://news.google.com/rss?hl=tr&gl=TR&ceid=TR:tr", 5),
+]
 
-.match-alert-card{background:rgba(255,77,109,.12);border:1px solid rgba(255,77,109,.3);border-radius:12px;padding:12px;display:flex;gap:10px;align-items:flex-start;margin-bottom:8px}
-.match-alert-card:last-child{margin-bottom:0}
-.match-alert-title{font-size:13px;font-weight:700;color:var(--danger);margin-bottom:2px}
-.match-alert-desc{font-size:12px;line-height:1.3}
-.empty{font-size:13px;color:var(--muted)}
+# --- GDELT: günün dünyayı etkileyen başlıkları -------------------------------
+GDELT_URL = "https://api.gdeltproject.org/api/v2/doc/doc"
+GDELT_LANG = "english"   # GDELT'te Türkçe kaynak için "turkish" yazılabilir (anahtar kelimeler İngilizce kalır)
+WORLD_COUNT = 7
+# Her konudan en önemli (HybridRel) haber seçilir => 7 farklı alan. Anahtar kelimeler >= 4 harf.
+WORLD_TOPICS = [
+    ("Çatışma", '(ceasefire OR missile OR airstrike OR invasion OR "armed conflict" OR offensive)'),
+    ("Ekonomi", '("central bank" OR inflation OR "interest rates" OR recession OR "oil prices" OR tariffs)'),
+    ("Diplomasi", '(summit OR sanctions OR election OR "United Nations" OR treaty OR "prime minister")'),
+    ("İklim & Afet", '("climate change" OR earthquake OR hurricane OR flood OR wildfire OR typhoon)'),
+    ("Sağlık", '(pandemic OR outbreak OR "World Health Organization" OR vaccine OR epidemic)'),
+    ("Teknoloji", '("artificial intelligence" OR cyberattack OR semiconductor OR "data breach")'),
+    ("İnsani & Enerji", '(refugees OR famine OR humanitarian OR "natural gas" OR "energy crisis")'),
+]
+# Yerel/düşük kaliteli siteler yerine büyük uluslararası yayıncılar (GDELT domainis: filtresi)
+WORLD_DOMAINS = [
+    "reuters.com", "apnews.com", "bbc.com", "bbc.co.uk", "aljazeera.com", "theguardian.com",
+    "france24.com", "dw.com", "cnn.com", "nytimes.com", "washingtonpost.com", "bloomberg.com",
+    "ft.com", "cnbc.com", "euronews.com", "npr.org", "news.sky.com",
+]
+GDELT_DEADLINE_S = 300   # tüm GDELT işi için üst süre (workflow zaman aşımından önce bırak)
+GDELT_GAP = 5.5          # GDELT: en fazla 5 sn'de 1 istek
+GDELT_MAX_PER_DOMAIN = 2
+TITLE_JUNK = re.compile(r"^(just a moment|access denied|attention required|page not found|403|404|error|untitled)", re.I)
 
-.check-item{display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:1.4;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.05);cursor:pointer;user-select:none}
-.check-item:last-child{border-bottom:none}
-.check-item .box{flex-shrink:0;width:18px;height:18px;border:1.5px solid var(--muted);border-radius:5px;margin-top:1px;display:flex;align-items:center;justify-content:center;font-size:12px;color:transparent}
-.check-item.done{color:var(--muted);text-decoration:line-through}
-.check-item.done .box{background:var(--success);border-color:var(--success);color:#0d0d12}
+DATE_START_RE = re.compile(r"^\s*(\d{2})\.(\d{2})\.(\d{4})\s*")
+DATE_END_RE = re.compile(r"\s*(\d{2})\.(\d{2})\.(\d{4})\s*$")
+HABER_ID_RE = re.compile(r"/haber/(\d+)(?:/|$)")
+LINK_NOISE = re.compile(r"^(devam|detay|haberi?\s*(oku|gör)|tıkla|daha fazla|read more)", re.I)
 
-.official-links-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:6px}
-.official-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px;text-decoration:none;color:var(--text);display:flex;flex-direction:column;gap:6px;transition:all .2s}
-.official-card:active{border-color:var(--accent);background:rgba(255,107,53,0.08)}
-.official-card .icon{font-size:20px}
-.official-card .title{font-size:13px;font-weight:700}
-.official-card .sub{font-size:11px;color:var(--muted)}
-.footer-note{text-align:center;font-size:11px;color:var(--muted);margin-top:10px;line-height:1.5}
 
-/* --- tablo düzenleyici --- */
-.chip{background:var(--surface);border:1px solid var(--border);color:var(--text);border-radius:999px;padding:6px 12px;font:inherit;font-size:12px;font-weight:600;cursor:pointer;margin-left:auto;text-transform:none;letter-spacing:0}
-.chip:active{border-color:var(--accent)}
-.sheet{position:fixed;inset:0;background:rgba(0,0,0,.62);z-index:50;display:flex;align-items:flex-end;justify-content:center}
-.sheet[hidden]{display:none}
-.sheet-panel{background:var(--card);border:1px solid var(--border);border-radius:20px 20px 0 0;width:100%;max-width:600px;max-height:92vh;overflow:auto;padding:16px 16px calc(24px + env(safe-area-inset-bottom));overscroll-behavior:contain}
-.sheet-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;gap:10px}
-.sheet-title{font-family:'Syne',sans-serif;font-size:16px;font-weight:800}
-.x{background:var(--surface);border:1px solid var(--border);color:var(--text);width:40px;height:40px;border-radius:10px;font-size:15px;cursor:pointer;flex-shrink:0}
-.lbl{display:flex;flex-direction:column;gap:5px;font-size:12px;font-weight:600;color:var(--muted);margin-bottom:10px;min-width:0}
-.inp{width:100%;background:var(--surface);border:1px solid var(--border);color:var(--text);border-radius:10px;padding:11px 12px;font:inherit;font-size:16px;min-width:0}
-.inp:focus{outline:2px solid var(--accent);outline-offset:0}
-textarea.inp{resize:vertical}
-.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.btn{background:var(--surface);border:1px solid var(--border);color:var(--text);border-radius:10px;padding:11px 14px;font:inherit;font-size:14px;font-weight:600;cursor:pointer;min-height:44px}
-.btn.primary{background:var(--accent);border-color:var(--accent);color:#0d0d12}
-.btn.danger{color:var(--danger);border-color:rgba(255,77,109,.4)}
-.sheet-panel.busy .btn,.sheet-panel.busy .ed-act button{opacity:.5;pointer-events:none}
-.btn-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
-.hint{font-size:12px;color:var(--muted);line-height:1.45;margin:2px 0 10px}
-.chips{display:flex;gap:6px;overflow-x:auto;padding:10px 0}
-.fchip{flex-shrink:0;background:var(--surface);border:1px solid var(--border);color:var(--muted);border-radius:999px;padding:6px 12px;font:inherit;font-size:12px;font-weight:600;cursor:pointer}
-.fchip.on{color:#0d0d12;background:var(--accent);border-color:var(--accent)}
-.ed-item{display:flex;gap:8px;align-items:flex-start;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.06)}
-.ed-item.off .ed-main{opacity:.5}
-.ed-main{flex:1;min-width:0}
-.ed-t{font-size:14px;font-weight:600;line-height:1.4;overflow-wrap:anywhere}
-.ed-s{font-size:11px;color:var(--muted);margin-top:3px;line-height:1.4;overflow-wrap:anywhere}
-.ed-act{display:flex;gap:4px;flex-shrink:0}
-.ed-act button{background:var(--surface);border:1px solid var(--border);color:var(--text);width:40px;height:40px;border-radius:9px;font-size:14px;cursor:pointer}
-.toast{position:sticky;bottom:0;margin-top:10px;padding:10px 12px;border-radius:10px;font-size:13px;display:none;background:var(--surface);border:1px solid var(--border)}
-.toast.show{display:block}.toast.ok{border-color:var(--success);color:var(--success)}.toast.err{border-color:var(--danger);color:var(--danger)}
-</style>
-</head>
-<body>
-<div class="container">
+def http_get(url, timeout=20, retries=3):
+    last = None
+    for attempt in range(retries):
+        try:
+            req = urllib.request.Request(url, headers={
+                "User-Agent": UA,
+                "Accept-Language": "tr-TR,tr;q=0.9",
+            })
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                raw = r.read()
+                charset = r.headers.get_content_charset() or "utf-8"
+            return raw.decode(charset, errors="replace")
+        except Exception as e:  # noqa: BLE001
+            last = e
+            time.sleep(2 * (attempt + 1))
+    raise last
 
-  <div class="header">
-    <div>
-      <div class="header-title">WAKE UP BRIEF</div>
-      <div class="header-sub" id="dateLine">
-        <span class="location-tag">Ankara · Eryaman</span>
-        Yükleniyor…
-      </div>
-    </div>
-    <div class="header-right">
-      <div id="liveClock" class="live-clock" aria-label="Saat">00:00</div>
-      <button class="btn-refresh" id="refreshBtn" type="button" aria-label="Verileri güncelle" title="Verileri güncelle">
-        <span>🔄</span>
-      </button>
-    </div>
-  </div>
 
-  <div class="card">
-    <div class="card-title"><span>01</span> Günün Özeti &amp; Acil Uyarılar</div>
-    <div id="alertList"><div class="empty">Aktif acil uyarı yok.</div></div>
-  </div>
+def split_date(text):
+    """Bağlantı metninde tarih başta ('01.12.2026 Başlık') ya da sonda ('Başlık 01.12.2026') olabilir."""
+    for rx in (DATE_START_RE, DATE_END_RE):
+        m = rx.search(text)
+        if not m:
+            continue
+        d, mo, y = m.groups()
+        try:
+            datetime.strptime(f"{y}-{mo}-{d}", "%Y-%m-%d")
+        except ValueError:
+            continue
+        rest = text[m.end():] if rx is DATE_START_RE else text[:m.start()]
+        return f"{y}-{mo}-{d}", rest.strip()
+    return "", text
 
-  <div class="card">
-    <div class="card-title"><span>02</span> Güne Hazırlık &amp; Hava (Eryaman)</div>
-    <div class="grid-2">
-      <div class="metric-box">
-        <span class="metric-label">SICAKLIK &amp; DURUM</span>
-        <span id="weatherTemp" class="metric-val">—</span>
-        <span id="weatherDesc" class="metric-sub">Yükleniyor…</span>
-      </div>
-      <div class="metric-box">
-        <span class="metric-label">GİYİM ÖNERİSİ</span>
-        <span id="weatherCloth" class="metric-val">—</span>
-        <span id="weatherSub" class="metric-sub"></span>
-      </div>
-    </div>
-  </div>
 
-  <div class="card">
-    <div class="card-title"><span>03</span> Bugünün Planı <button type="button" class="chip" id="editBtn" aria-haspopup="dialog">✎ Düzenle</button></div>
-    <div id="agendaList"><div class="empty">Yükleniyor…</div></div>
-  </div>
+def parse_haber(html, base=EGO_HABER_URL, limit=8):
+    """EGO Haberler: <a href='/tr/haber/<id>/<slug>'>01.12.2026 Başlık</a>.
+    Aynı haber için birden çok bağlantı (görsel, başlık, 'devamı') olabilir: id başına en dolu metin seçilir."""
+    soup = BeautifulSoup(html, "html.parser")
+    best = {}
+    for a in soup.find_all("a", href=True):
+        m = HABER_ID_RE.search(a["href"])
+        if not m:
+            continue  # menü/sayfalama linkleri (/haberler, #pagination) elenir
+        hid = int(m.group(1))
+        text = " ".join(a.get_text(" ", strip=True).split()) or (a.get("title") or "").strip()
+        date_iso, title = split_date(text)
+        cur = best.setdefault(hid, {"id": hid, "title": "", "link": urljoin(base, a["href"]), "date": ""})
+        if date_iso and not cur["date"]:
+            cur["date"] = date_iso
+        if len(title) > len(cur["title"]) and not LINK_NOISE.match(title):
+            cur["title"] = title
+    items = [x for x in best.values() if len(x["title"]) >= 5]
+    items.sort(key=lambda x: (x["date"], x["id"]), reverse=True)   # en yeni üstte
+    return items[:limit]
 
-  <div class="card">
-    <div class="card-title"><span>04</span> Yerel Durum (Ankara · Eryaman)</div>
-    <div id="localCustomList"></div>
-    <div class="sub-title">🚌 Resmî Canlı Duyuru Kanalları</div>
-    <div class="official-links-grid">
-      <a href="https://x.com/egobilgi" target="_blank" rel="noopener" class="official-card">
-        <span class="icon">🚌</span>
-        <span class="title">EGO Duyuruları</span>
-        <span class="sub">𝕏 @egobilgi canlı akışı</span>
-      </a>
-      <a href="https://x.com/AnkaraValiligi" target="_blank" rel="noopener" class="official-card">
-        <span class="icon">🏛️</span>
-        <span class="title">Ankara Valiliği</span>
-        <span class="sub">𝕏 @AnkaraValiligi duyuruları</span>
-      </a>
-      <a href="https://www.ego.gov.tr/duyurular" target="_blank" rel="noopener" class="official-card">
-        <span class="icon">🚇</span>
-        <span class="title">EGO Web Portalı</span>
-        <span class="sub">Resmî web duyuru listesi</span>
-      </a>
-      <a href="https://www.ankara.gov.tr/duyurular" target="_blank" rel="noopener" class="official-card">
-        <span class="icon">📜</span>
-        <span class="title">Valilik Portalı</span>
-        <span class="sub">Resmî haberler ve basın</span>
-      </a>
-    </div>
-  </div>
 
-  <div class="card">
-    <div class="card-title"><span>05</span> Türkiye &amp; Dünya Gündemi</div>
-    <div class="sub-title">🇹🇷 Türkiye · Google Haberler</div>
-    <div id="newsList"><div class="empty">Haber akışı güncelleniyor…</div></div>
-    <div class="sub-title">🌍 Dünyayı Etkileyen 7 Başlık · GDELT</div>
-    <div id="worldList"><div class="empty">Yükleniyor…</div></div>
-  </div>
+def parse_news(xml_text, tag, limit):
+    root = ET.fromstring(xml_text)
+    out = []
+    for it in root.iter("item"):
+        title = (it.findtext("title") or "").strip()
+        link = (it.findtext("link") or "").strip()
+        src_el = it.find("source")
+        source = (src_el.text or "").strip() if src_el is not None else ""
+        if source and title.endswith(" - " + source):
+            title = title[: -(len(source) + 3)].rstrip()
+        elif not source and " - " in title:
+            title, source = [p.strip() for p in title.rsplit(" - ", 1)]
+        published = ""
+        pub = it.findtext("pubDate")
+        if pub:
+            try:
+                published = parsedate_to_datetime(pub).astimezone(TZ).isoformat(timespec="minutes")
+            except Exception:  # noqa: BLE001
+                pass
+        if title and link.startswith("http"):
+            out.append({"title": title, "link": link, "source": source, "tag": tag, "published": published})
+        if len(out) >= limit:
+            break
+    return out
 
-  <div class="card">
-    <div class="card-title"><span>06</span> Piyasalar (Google Finance)</div>
-    <div class="grid-3">
-      <div class="metric-box">
-        <span class="metric-label">USD / TL</span>
-        <span id="usdVal" class="metric-val">—</span>
-        <span id="usdMeta" class="metric-sub"></span>
-      </div>
-      <div class="metric-box">
-        <span class="metric-label">EUR / TL</span>
-        <span id="eurVal" class="metric-val">—</span>
-        <span id="eurMeta" class="metric-sub"></span>
-      </div>
-      <div class="metric-box">
-        <span class="metric-label">BIST 100</span>
-        <span id="bistVal" class="metric-val">—</span>
-        <span id="bistMeta" class="metric-sub"></span>
-      </div>
-    </div>
-  </div>
 
-  <div class="card">
-    <div class="card-title"><span>07</span> Çıkmadan Önce Son Kontrol</div>
-    <div id="checklistList"><div class="empty">Kontrol maddesi yok.</div></div>
-  </div>
-
-  <div class="footer-note" id="footerNote">Doğrulanamayan bilgi uydurulmaz.</div>
-</div>
-<div id="editor" class="sheet" hidden>
-  <div class="sheet-panel" id="edPanel" role="dialog" aria-modal="true" aria-labelledby="edTitle">
-    <div class="sheet-head"><div id="edTitle" class="sheet-title">Tabloyu Düzenle</div><button type="button" id="edClose" class="x" aria-label="Kapat">✕</button></div>
-    <div id="edBody"></div>
-    <div id="edToast" class="toast" role="status" aria-live="polite"></div>
-  </div>
-</div>
-<noscript><p style="text-align:center;color:#78789e;margin-top:20px">Bu sayfa JavaScript gerektirir.</p></noscript>
-
-<script>
-'use strict';
-/* ====================== Ayarlar ====================== */
-const SHEET_API_URL = "https://script.google.com/macros/s/AKfycbxhcUA5mu_0-Jz5hKzEx8hEuscwH_s2kxFmTcLBgGlfBHOJHr7cVh_09lDePRgQO3H_yg/exec";
-const DATA_URL = "./data.json";               // scraper.py çıktısı (EGO + haber)
-const LAT = 39.98, LON = 32.65;               // Eryaman
-const TZ = 'Europe/Istanbul';
-const REFRESH_MS = 10 * 60 * 1000;            // otomatik yenileme
-const FILTER_BY_DATE = true;                  // tabloda tarih sütunu varsa sadece bugünü göster
-
-/* ====================== Yardımcılar ====================== */
-const $ = id => document.getElementById(id);
-const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-// Türkçe-güvenli normalize: "Uyarı"/"UYARI"/"uyari" -> "uyari", "AKTİF" -> "aktif"
-const norm = s => String(s ?? '').toLocaleLowerCase('tr-TR').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/ı/g, 'i').trim();
-const safeUrl = u => { try { const x = new URL(u, location.href); return /^https?:$/.test(x.protocol) ? x.href : '#'; } catch { return '#'; } };
-
-function parseNum(v) {
-  if (typeof v === 'number') return isFinite(v) ? v : NaN;
-  let s = String(v ?? '').replace(/[^\d,.\-]/g, '');
-  if (!s) return NaN;
-  const lc = s.lastIndexOf(','), ld = s.lastIndexOf('.');
-  if (lc > -1 && ld > -1) s = lc > ld ? s.replace(/\./g, '').replace(',', '.') : s.replace(/,/g, '');
-  else if (lc > -1) s = s.replace(',', '.');
-  else if (ld > -1 && (s.match(/\./g) || []).length > 1) s = s.replace(/\./g, '');
-  return Number(s);
+GF_HEADERS = {
+    "User-Agent": UA,
+    "Accept-Language": "en-US,en;q=0.9",
+    # Avrupa/consent yönlendirmesini atlatmak için
+    "Cookie": "CONSENT=YES+cb; SOCS=CAESHAgBEhJnd3NfMjAyMzA4MTAtMF9SQzIaAmVuIAEaBgiAo_CmBg",
 }
-const fmtNum = (n, d = 2) => { const v = parseNum(n); return isNaN(v) ? '—' : v.toLocaleString('tr-TR', {minimumFractionDigits: d, maximumFractionDigits: d}); };
-const fmtTime = d => new Date(d).toLocaleTimeString('tr-TR', {hour: '2-digit', minute: '2-digit', timeZone: TZ});
-const todayISO = () => new Date().toLocaleDateString('sv-SE', {timeZone: TZ});
-
-function toISODate(v) {
-  if (v instanceof Date || typeof v === 'number') return new Date(v).toLocaleDateString('sv-SE', {timeZone: TZ});
-  const s = String(v ?? '').trim();
-  if (!s) return '';
-  if (/^\d{4}-\d{2}-\d{2}$/.test(s)) return s;
-  if (/^\d{4}-\d{2}-\d{2}T/.test(s)) { const d = new Date(s); return isNaN(d) ? '' : d.toLocaleDateString('sv-SE', {timeZone: TZ}); }
-  const m = s.match(/^(\d{1,2})[./](\d{1,2})[./](\d{4})/);
-  return m ? `${m[3]}-${m[2].padStart(2, '0')}-${m[1].padStart(2, '0')}` : '';
+# anahtar: (Google Finance sembolü, makul değer aralığı)
+GF_SYMBOLS = {
+    "usd": ("USD-TRY", (1, 1000)),
+    "eur": ("EUR-TRY", (1, 1000)),
+    "bist": ("XU100:INDEXIST", (1000, 1_000_000)),
 }
-const daysAgo = iso => iso ? Math.floor((new Date(todayISO()) - new Date(iso)) / 864e5) : 9999;
-function agoText(iso) {
-  const t = new Date(iso).getTime(); if (!t) return '';
-  const m = Math.round((Date.now() - t) / 60000);
-  if (m < 1) return 'şimdi';
-  if (m < 60) return `${m} dk önce`;
-  if (m < 1440) return `${Math.floor(m / 60)} sa önce`;
-  return `${Math.floor(m / 1440)} gün önce`;
-}
+GF_PRICE_RES = [
+    re.compile(r'data-last-price="([0-9][0-9.,]*)"'),
+    re.compile(r'class="YMlKec fxKbKc"[^>]*>[^0-9<]*([0-9][0-9.,]*)<'),
+]
 
-async function fetchJSON(url, {timeout = 12000, retries = 1} = {}) {
-  let last;
-  for (let a = 0; a <= retries; a++) {
-    const ac = new AbortController(), t = setTimeout(() => ac.abort(), timeout);
-    try {
-      const r = await fetch(url, {signal: ac.signal});
-      if (!r.ok) throw new Error('HTTP ' + r.status);
-      return await r.json();
-    } catch (e) {
-      last = e;
-      if (a < retries) await new Promise(r => setTimeout(r, 800));
-    } finally { clearTimeout(t); }
-  }
-  throw last;
-}
-const cacheGet = k => { try { return JSON.parse(localStorage.getItem('wub:' + k)); } catch { return null; } };
-const cacheSet = (k, v) => { try { localStorage.setItem('wub:' + k, JSON.stringify({t: Date.now(), v})); } catch {} };
 
-/* Sayfanın son bilinen durumu (kontrol listesi bunlardan üretilir) */
-const S = {weather: null, alertCount: 0, checkRows: [], ego: [], failed: new Set()};
+def parse_google_finance(html):
+    """Google Finance quote sayfasından son fiyatı (hl=en => nokta ondalık) çıkarır."""
+    for rx in GF_PRICE_RES:
+        m = rx.search(html)
+        if m:
+            return float(m.group(1).replace(",", ""))
+    raise ValueError("fiyat bulunamadı (sayfa yapısı değişmiş olabilir)")
 
-/* ====================== Saat ====================== */
-let lastDateLine = '';
-function updateClock() {
-  const n = new Date();
-  $('liveClock').textContent = n.toLocaleTimeString('tr-TR', {hour: '2-digit', minute: '2-digit', timeZone: TZ});
-  const dayName = n.toLocaleDateString('tr-TR', {weekday: 'long', timeZone: TZ});
-  const dateStr = n.toLocaleDateString('tr-TR', {day: 'numeric', month: 'long', timeZone: TZ});
-  const line = `${dayName}, ${dateStr}`;
-  if (line !== lastDateLine) {
-    lastDateLine = line;
-    $('dateLine').innerHTML = `<span class="location-tag">Ankara · Eryaman</span><span class="date-highlight">${esc(dayName)}</span>, ${esc(dateStr)}`;
-  }
-}
-setInterval(updateClock, 1000); updateClock();
 
-/* ====================== Hava ====================== */
-const WMO = [
-  [[0], 'Açık', '☀️'], [[1], 'Çoğunlukla açık', '🌤️'], [[2], 'Parçalı bulutlu', '⛅'], [[3], 'Kapalı', '☁️'],
-  [[45, 48], 'Sisli', '🌫️'], [[51, 53, 55, 56, 57], 'Çisenti', '🌦️'], [[61, 63, 65, 66, 67], 'Yağmurlu', '🌧️'],
-  [[71, 73, 75, 77, 85, 86], 'Karlı', '❄️'], [[80, 81, 82], 'Sağanak', '🌧️'], [[95, 96, 99], 'Gök gürültülü fırtına', '⛈️']
-];
-const wmo = c => WMO.find(([codes]) => codes.includes(c)) || [[], 'Bilinmiyor', '🌡️'];
-const RAIN_CODES = [51, 52, 53, 54, 55, 56, 57, 61, 62, 63, 64, 65, 66, 67, 80, 81, 82, 85, 86, 71, 73, 75, 77, 95, 96, 99];
+def http_get_headers(url, headers, timeout=20, retries=2):
+    last = None
+    for attempt in range(retries + 1):
+        try:
+            req = urllib.request.Request(url, headers=headers)
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return r.read().decode("utf-8", errors="replace")
+        except Exception as e:  # noqa: BLE001
+            last = e
+            time.sleep(2 * (attempt + 1))
+    raise last
 
-function clothing(feel) {
-  if (feel <= 0)  return ['Kalın mont', 'Atkı, bere, eldiven'];
-  if (feel <= 8)  return ['Mont', 'Kat kat giyin'];
-  if (feel <= 15) return ['Ceket / hırka', 'Akşam serinleyebilir'];
-  if (feel <= 21) return ['İnce ceket', 'Normal giyim'];
-  if (feel <= 27) return ['Tişört', 'Hafif giyim'];
-  return ['Hafif giyim', 'Şapka ve su alın'];
-}
 
-async function fetchWeather() {
-  try {
-    const url = `https://api.open-meteo.com/v1/forecast?latitude=${LAT}&longitude=${LON}` +
-      `&current=temperature_2m,apparent_temperature,precipitation,weather_code` +
-      `&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max` +
-      `&timezone=Europe%2FIstanbul&forecast_days=1`;
-    const d = await fetchJSON(url);
-    const c = d.current, dl = d.daily || {};
-    const t = Number(c.temperature_2m), feel = Number(c.apparent_temperature ?? t), p = Number(c.precipitation || 0);
-    const prob = dl.precipitation_probability_max?.[0], tmin = dl.temperature_2m_min?.[0], tmax = dl.temperature_2m_max?.[0];
-    const [, text, icon] = wmo(c.weather_code);
-    const rain = p > 0 || RAIN_CODES.includes(c.weather_code) || (prob ?? 0) >= 50;
-    const [cloth, clothSub] = clothing(feel);
+def fallback_price(key):
+    """Google Finance çalışmazsa ücretsiz yedek kaynaklar."""
+    if key in ("usd", "eur"):
+        cur = key.upper()
+        for url, getter in (
+            (f"https://api.frankfurter.app/latest?from={cur}&to=TRY", lambda j: j["rates"]["TRY"]),
+            (f"https://open.er-api.com/v6/latest/{cur}", lambda j: j["rates"]["TRY"]),
+        ):
+            try:
+                return float(getter(json.loads(http_get(url, retries=1)))), url.split("/")[2]
+            except Exception:  # noqa: BLE001
+                continue
+    if key == "bist":
+        try:
+            j = json.loads(http_get("https://query1.finance.yahoo.com/v8/finance/chart/XU100.IS?range=1d&interval=1d", retries=1))
+            return float(j["chart"]["result"][0]["meta"]["regularMarketPrice"]), "Yahoo Finance"
+        except Exception:  # noqa: BLE001
+            pass
+    raise RuntimeError("yedek kaynak da başarısız")
 
-    $('weatherTemp').textContent = `${Math.round(t)}°C · ${icon}`;
-    $('weatherDesc').textContent = [text, tmin != null && tmax != null ? `${Math.round(tmin)}°/${Math.round(tmax)}°` : '',
-      prob != null ? `yağış %${prob}` : '', fmtTime(new Date())].filter(Boolean).join(' · ');
-    $('weatherCloth').textContent = rain ? `${cloth} + Şemsiye` : cloth;
-    $('weatherSub').textContent = rain ? 'Su geçirmez kıyafet giyin' : clothSub;
-    S.weather = {t, feel, rain};
-    S.failed.delete('weather');
-  } catch (e) {
-    S.failed.add('weather');
-    $('weatherTemp').textContent = '—';
-    $('weatherDesc').textContent = 'Hava verisi alınamadı';
-    $('weatherCloth').textContent = '—';
-    $('weatherSub').textContent = '';
-  }
-  renderChecklist();
-}
 
-/* ====================== Google Sheet (Apps Script) ====================== */
-function extractSheet(d) {
-  if (Array.isArray(d)) return {rows: d, markets: {}, meta: {}};
-  if (d && (d.error || d.ok === false)) throw new Error(d.error || 'Apps Script hatası');
-  const rows = d.rows || d.data || d.items || [];
-  const markets = d.markets || d.piyasa || {usd: d.usd, eur: d.eur, bist: d.bist};
-  return {rows: Array.isArray(rows) ? rows : [], markets: markets || {}, meta: {fields: d.fields, categories: d.categories}};
-}
+def fetch_markets(prev):
+    """Her kur/endeks bağımsız: biri çökerse sadece o önceki değeriyle (eski zaman damgasıyla) kalır."""
+    now = datetime.now(TZ).isoformat(timespec="minutes")
+    out, fresh = {}, 0
+    for key, (sym, (lo, hi)) in GF_SYMBOLS.items():
+        entry = None
+        try:
+            html = http_get_headers(f"https://www.google.com/finance/quote/{sym}?hl=en", GF_HEADERS)
+            v = parse_google_finance(html)
+            if not lo <= v <= hi:
+                raise ValueError(f"makul aralık dışı: {v}")
+            entry = {"v": v, "src": "Google Finance", "t": now}
+        except Exception as e:  # noqa: BLE001
+            print(f"Google Finance {key} hatası: {e}", file=sys.stderr)
+            try:
+                v, src = fallback_price(key)
+                if lo <= v <= hi:
+                    entry = {"v": v, "src": src, "t": now}
+            except Exception as e2:  # noqa: BLE001
+                print(f"Yedek {key} hatası: {e2}", file=sys.stderr)
+        if entry:
+            fresh += 1
+        else:
+            entry = (prev or {}).get(key)  # eski değeri koru
+        if entry:
+            out[key] = entry
+    return out, fresh > 0
 
-async function fetchSheetAndMarkets() {
-  let rows, markets, fromCache = false, cachedAt = 0;
-  try {
-    const d = await fetchJSON(SHEET_API_URL + '?action=get&_t=' + Date.now(), {timeout: 15000, retries: 1});
-    ({rows, markets} = extractSheet(d));
-    cacheSet('sheet', {rows, markets});
-    S.failed.delete('sheet');
-  } catch (e) {
-    S.failed.add('sheet');
-    const c = cacheGet('sheet');
-    if (c) { ({rows, markets} = c.v); fromCache = true; cachedAt = c.t; }
-  }
-  if (rows) {
-    renderAgenda(rows, fromCache ? cachedAt : 0);
-    renderMarkets(markets || {}, fromCache ? cachedAt : 0);
-  } else {
-    $('agendaList').innerHTML = '<div class="empty">Plan verisi yüklenemedi. 🔄 ile tekrar deneyin.</div>';
-    $('alertList').innerHTML = '<div class="empty">Uyarılar alınamadı.</div>';
-    renderMarkets({}, 0);   // tablo yok: data.json'daki piyasa verisi varsa onu göster
-    S.alertCount = 0; S.checkRows = [];
-  }
-  renderChecklist();
-}
 
-/* Piyasa: önce data.json (Google Finance, scraper), yoksa tablodaki GOOGLEFINANCE hücreleri */
-function renderMarkets(m, cachedAt) {
-  if (m !== undefined) S.sheetMk = {m: m || {}, cachedAt: cachedAt || 0};
-  const sheet = S.sheetMk || {m: {}, cachedAt: 0};
-  [['usd', 4, ' ₺'], ['eur', 4, ' ₺'], ['bist', 2, '']].forEach(([k, dec, suf]) => {
-    const srv = S.srvMarkets?.[k], sv = parseNum(srv?.v);
-    let v, meta, stale;
-    if (!isNaN(sv)) {
-      v = sv;
-      const age = Date.now() - new Date(srv.t).getTime();
-      stale = !(age < 3 * 3600e3);                    // 3 saatten eski veya tarihsiz = eski
-      meta = `${srv.src || 'Google Finance'} · ${srv.t ? agoText(srv.t) : ''}`.replace(/ · $/, '');
-    } else {
-      v = parseNum(sheet.m[k]);
-      stale = !!sheet.cachedAt;
-      meta = sheet.cachedAt ? `tablo · önbellek ${fmtTime(sheet.cachedAt)}` : `tablo · ${fmtTime(Date.now())}`;
+def gdelt_search(query, timespan, whitelist=True, retries=3, empty_retries=1):
+    """GDELT DOC 2.0 ArtList -> makale listesi.
+    429/oran sınırı ve GEÇİCİ BOŞ yanıt (GDELT yük altında sık yapar) için yeniden dener."""
+    q = query
+    if whitelist:
+        q += " (" + " OR ".join(f"domainis:{d}" for d in WORLD_DOMAINS) + ")"
+    params = {
+        "query": f"{q} sourcelang:{GDELT_LANG}",
+        "mode": "artlist", "format": "json", "maxrecords": "30",
+        "sort": "hybridrel", "timespan": timespan,
     }
-    if (isNaN(v)) {
-      $(k + 'Val').textContent = '—';
-      $(k + 'Meta').textContent = S.sheetMk || S.srvMarkets ? 'değer yok' : 'yükleniyor…';
-      $(k + 'Meta').className = 'metric-sub stale';
-      return;
+    url = GDELT_URL + "?" + urlencode(params)
+    empties = 0
+    for attempt in range(retries + empty_retries):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=25) as r:
+                body = r.read().decode("utf-8", errors="replace")
+        except urllib.error.HTTPError as e:
+            if e.code == 429 and attempt < retries + empty_retries - 1:
+                time.sleep(7)
+                continue
+            raise
+        if not body.strip():
+            if empties < empty_retries:
+                empties += 1
+                time.sleep(GDELT_GAP + 1)
+                continue
+            return []
+        try:
+            return json.loads(body).get("articles", []) or []
+        except ValueError:
+            if "limit requests" in body.lower() and attempt < retries + empty_retries - 1:
+                time.sleep(7)
+                continue
+            raise RuntimeError("GDELT JSON dönmedi: " + body[:120].strip())
+    return []
+
+
+def clean_title(t):
+    t = " ".join(htmllib.unescape(t or "").split())
+    return re.sub(r"\s+([,.;:!?%])", r"\1", t)
+
+
+def title_key(t):
+    return re.sub(r"[^a-z0-9]+", " ", t.lower()).strip()[:60]
+
+
+def parse_seen(s):
+    """GDELT seendate '20261102T123000Z' -> yerel ISO."""
+    try:
+        return datetime.strptime(s, "%Y%m%dT%H%M%SZ").replace(tzinfo=timezone.utc).astimezone(TZ).isoformat(timespec="minutes")
+    except Exception:  # noqa: BLE001
+        return ""
+
+
+def usable(a):
+    t = clean_title(a.get("title"))
+    return len(t) >= 25 and not TITLE_JUNK.match(t) and str(a.get("url", "")).startswith("http")
+
+
+def select_world(pools, count=WORLD_COUNT):
+    """pools: [(konu, [makale...])]. Konu başına sırayla birer tane (round-robin), tekrar ve aşırı alan adı yok."""
+    seen_t, seen_u, per_dom, out = set(), set(), {}, []
+    depth = 0
+    while len(out) < count and any(len(arts) > depth for _, arts in pools):
+        for topic, arts in pools:
+            if len(out) >= count:
+                break
+            # bu turda bu konunun `depth`'inci uygun makalesi
+            cands = [a for a in arts if usable(a)]
+            if len(cands) <= depth:
+                continue
+            for a in cands[depth:]:
+                title, url, dom = clean_title(a.get("title")), a["url"], (a.get("domain") or "").lower()
+                k = title_key(title)
+                if k in seen_t or url in seen_u or per_dom.get(dom, 0) >= GDELT_MAX_PER_DOMAIN:
+                    continue
+                seen_t.add(k); seen_u.add(url); per_dom[dom] = per_dom.get(dom, 0) + 1
+                out.append({"title": title, "link": url, "source": dom, "topic": topic, "seen": parse_seen(a.get("seendate", ""))})
+                break
+        depth += 1
+    return out
+
+
+def world_window_minutes(now=None):
+    """Bugünün başlangıcından (Istanbul) bu yana dakika; erken saatlerde boş kalmasın diye en az 6 saat."""
+    now = now or datetime.now(TZ)
+    since = int((now - now.replace(hour=0, minute=0, second=0, microsecond=0)).total_seconds() // 60)
+    return max(since, 360)
+
+
+def topic_articles(topic, q, minutes, deadline):
+    """Konu için sırayla: (güvenilir kaynak, bugün) -> (güvenilir, son 24 sa) -> (herkes, son 24 sa)."""
+    for wl, span in ((True, f"{minutes}min"), (True, "1440min"), (False, "1440min")):
+        if time.monotonic() > deadline:
+            print(f"GDELT ({topic}): süre sınırı doldu", file=sys.stderr)
+            break
+        time.sleep(GDELT_GAP)
+        try:
+            arts = gdelt_search(q, span, whitelist=wl)
+        except Exception as e:  # noqa: BLE001
+            print(f"GDELT hatası ({topic}, {'liste' if wl else 'açık'}, {span}): {e}", file=sys.stderr)
+            continue
+        n = sum(1 for a in arts if usable(a))
+        print(f"GDELT {topic}: {n} uygun makale ({'liste' if wl else 'açık'}, {span})")
+        if n:
+            return arts
+    return []
+
+
+def fetch_world():
+    """Bugünün 7 dünya başlığı. Dönüş: {'date','items','hits'} ya da None (hiç başlık yoksa)."""
+    minutes = world_window_minutes()
+    deadline = time.monotonic() + GDELT_DEADLINE_S
+    pools = [(topic, topic_articles(topic, q, minutes, deadline)) for topic, q in WORLD_TOPICS]
+    hits = sum(1 for _, arts in pools if arts)
+    items = select_world(pools)
+    print(f"GDELT özet: {hits}/{len(WORLD_TOPICS)} konu sonuç verdi, {len(items)} başlık seçildi")
+    if not items:
+        return None
+    return {"date": datetime.now(TZ).strftime("%Y-%m-%d"), "items": items, "hits": hits}
+
+
+def load_previous():
+    try:
+        with open(OUT, "r", encoding="utf-8") as f:
+            d = json.load(f)
+            return d if isinstance(d, dict) else {}
+    except Exception:  # noqa: BLE001
+        return {}
+
+
+def main():
+    prev = load_previous()
+    ok = {"haber": False, "news": False, "markets": False, "world": False}
+
+    haber = prev.get("haber", [])
+    try:
+        fresh = parse_haber(http_get(EGO_HABER_URL))
+        if fresh:
+            haber, ok["haber"] = fresh, True
+            top = fresh[0]
+            print(f"EGO haber: {len(fresh)} haber; en yeni id={top['id']} tarih={top['date'] or '?'} '{top['title'][:50]}'")
+        else:
+            print("EGO haber: sayfa alındı ama haber bulunamadı (HTML yapısı değişmiş olabilir)", file=sys.stderr)
+    except Exception as e:  # noqa: BLE001
+        print(f"EGO haber hatası: {e}", file=sys.stderr)
+
+    news, news_errors = [], 0
+    for tag, url, limit in NEWS_FEEDS:
+        try:
+            news += parse_news(http_get(url), tag, limit)
+        except Exception as e:  # noqa: BLE001
+            news_errors += 1
+            print(f"Haber hatası ({tag}): {e}", file=sys.stderr)
+    if news:
+        ok["news"] = True
+    else:
+        news = prev.get("news", [])
+
+    markets, ok["markets"] = fetch_markets(prev.get("markets"))
+
+    world = prev.get("world") or {"date": "", "items": []}
+    try:
+        w = fetch_world()
+        if w:
+            world, ok["world"] = w, True
+        else:
+            print("GDELT: başlık bulunamadı; önceki dünya başlıkları korundu.", file=sys.stderr)
+    except Exception as e:  # noqa: BLE001
+        print(f"GDELT hatası: {e}", file=sys.stderr)
+
+    if not any(ok.values()):
+        print("Hiçbir kaynak alınamadı; mevcut data.json korundu.", file=sys.stderr)
+        if not os.path.exists(OUT):
+            with open(OUT, "w", encoding="utf-8") as f:
+                json.dump({"updated": "", "haber": [], "news": [], "ok": ok}, f, ensure_ascii=False, indent=2)
+        sys.exit(1)
+
+    data = {
+        "updated": datetime.now(TZ).isoformat(timespec="minutes"),
+        "haber": haber,
+        "news": news,
+        "markets": markets,
+        "world": world,
+        "ok": ok,
     }
-    $(k + 'Val').textContent = fmtNum(v, dec) + suf;
-    $(k + 'Meta').textContent = meta;
-    $(k + 'Meta').className = 'metric-sub' + (stale ? ' stale' : '');
-  });
-}
+    # Gereksiz commit'i önle: içerik (updated hariç) değişmediyse dosyaya dokunma.
+    strip = lambda d: {k: v for k, v in d.items() if k != "updated"}  # noqa: E731
+    if os.path.exists(OUT) and strip(prev) == strip(data):
+        print("Değişiklik yok.")
+        return
+    with open(OUT, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=2)
+    print(f"data.json yazıldı: {len(haber)} EGO haberi, {len(news)} Google haber, piyasa={list(markets)}, dünya={len(world.get('items', []))}, ok={ok}")
 
-/* Satırlar: başlıklar Türkçe/aksanlı/büyük-küçük harf farkından bağımsız okunur */
-function normRow(r) { const o = {}; for (const k in (r || {})) o[norm(k)] = r[k]; return o; }
-function pick(o, ...keys) { for (const k of keys) { const v = o[k]; if (v !== undefined && v !== null && String(v).trim() !== '') return String(v).trim(); } return ''; }
-const ACTIVE = new Set(['', 'aktif', 'true', 'evet', 'yes', '1', 'x']);
 
-function parseRows(rows) {
-  const today = todayISO();
-  return (Array.isArray(rows) ? rows : []).map((r, idx) => {
-    const o = normRow(r);
-    const cat = pick(o, 'kategori', 'category', 'tur');
-    return {
-      idx, cat, catN: norm(cat),
-      durum: norm(pick(o, 'durum', 'status')),
-      baslik: pick(o, 'baslik', 'title'),
-      detay: pick(o, 'detay', 'aciklama', 'detail'),
-      saat: (pick(o, 'saat', 'time').match(/^\d{1,2}:\d{2}/) || [''])[0],
-      start: toISODate(pick(o, 'tarih', 'baslangic', 'date')),
-      end: toISODate(pick(o, 'bitis', 'bitis tarihi', 'end'))
-    };
-  }).filter(r => {
-    if (!ACTIVE.has(r.durum)) return false;
-    if (!r.baslik && !r.detay) return false;
-    if (FILTER_BY_DATE && r.start) {
-      const end = r.end || r.start;
-      if (today < r.start || today > end) return false;
-    }
-    return true;
-  }).sort((a, b) => (a.saat || '99:99').localeCompare(b.saat || '99:99') || a.idx - b.idx);
-}
-
-function renderAgenda(rawRows, cachedAt) {
-  const rows = parseRows(rawRows);
-  const alerts = rows.filter(r => r.catN.includes('uyari'));
-  const locals = rows.filter(r => r.catN.includes('yerel'));
-  const checks = rows.filter(r => r.catN.includes('kontrol') || r.catN.includes('checklist'));
-  const plan = rows.filter(r => !r.catN.includes('uyari') && !r.catN.includes('yerel') && !r.catN.includes('kontrol') && !r.catN.includes('checklist'));
-
-  S.alertCount = alerts.length;
-  S.checkRows = checks;
-  S.localRows = locals;
-
-  $('alertList').innerHTML = alerts.length
-    ? alerts.map(a => `<div class="match-alert-card"><span>⚠️</span><div><div class="match-alert-title">${esc(a.baslik)}</div><div class="match-alert-desc">${esc(a.detay)}</div></div></div>`).join('')
-    : '<div class="empty">Aktif acil uyarı yok.</div>';
-
-  const note = cachedAt ? `<div class="empty" style="margin-bottom:6px">⚠︎ Canlı veri alınamadı, ${esc(fmtTime(cachedAt))} önbelleği gösteriliyor.</div>` : '';
-  $('agendaList').innerHTML = note + (plan.length
-    ? plan.map(i => `<div class="brief-item"><span class="bullet">▪</span><span>${i.saat ? `<strong>${esc(i.saat)}</strong> ` : ''}${i.cat ? `<strong>[${esc(i.cat)}]</strong> ` : ''}${esc(i.baslik)}${i.baslik && i.detay ? ': ' : ''}${esc(i.detay)}</span></div>`).join('')
-    : '<div class="empty">Bugün için aktif plan maddesi yok.</div>');
-  renderLocal();
-}
-
-/* ====================== Yerel durum: tablo (yerel) + EGO duyuruları ====================== */
-function renderLocal() {
-  const parts = [];
-  (S.localRows || []).forEach(r => parts.push(
-    `<div class="brief-item"><span class="bullet">📍</span><span>${esc(r.baslik)}${r.baslik && r.detay ? ': ' : ''}${esc(r.detay)}</span></div>`));
-  if (S.dataDone) {   // data.json denemesi bitmeden "duyuru yok" deme
-    parts.push('<div class="sub-title">🚌 EGO Duyuruları · Bugün</div>');
-    if (S.failed.has('data')) {
-      parts.push('<div class="empty">EGO duyuruları alınamadı.</div>');
-    } else {
-      const today = todayISO();
-      const list = S.ego.filter(e => e.date === today);   // yalnızca bugünün tarihini taşıyanlar
-      if (!list.length) parts.push('<div class="empty">Yeni Duyuru Yok.</div>');
-      list.slice(0, 5).forEach(e => parts.push(`<div class="brief-item"><span class="bullet">▪</span><div class="news-content">
-        <a href="${esc(safeUrl(e.link))}" target="_blank" rel="noopener" class="news-title">${esc(e.title)}</a>
-        <div class="src"><span class="badge-new">BUGÜN</span></div></div></div>`));
-    }
-  }
-  $('localCustomList').innerHTML = parts.join('');
-}
-
-/* ====================== Dünya başlıkları (GDELT, data.json) ====================== */
-function renderWorld() {
-  const box = $('worldList');
-  if (!S.dataDone) return;
-  const w = S.world;
-  if (S.failed.has('data')) { box.innerHTML = '<div class="empty">Dünya başlıkları alınamadı.</div>'; return; }
-  if (!w || !Array.isArray(w.items) || !w.items.length) {
-    box.innerHTML = '<div class="empty">Dünya başlıkları henüz alınamadı.</div>';
-    return;
-  }
-  // Bugüne ait değilse boş bırakma: son bilinen başlıkları açık bir uyarıyla göster
-  let note = '';
-  if (w.date !== todayISO()) {
-    const when = dataMeta ? new Date(dataMeta).toLocaleString('tr-TR', {day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit', timeZone: TZ}) : w.date;
-    note = `<div class="empty" style="margin-bottom:6px;color:var(--warning)">⚠︎ Bugünün başlıkları henüz güncellenmedi. Son veri: ${esc(when)}</div>`;
-  }
-  box.innerHTML = note + w.items.slice(0, 7).map((n, i) => `
-    <div class="brief-item"><span class="bullet">${i + 1}</span><div class="news-content">
-      <a href="${esc(safeUrl(n.link))}" target="_blank" rel="noopener" class="news-title" lang="en">${esc(n.title)}</a>
-      <div class="src">${n.topic ? `<span class="src-tag">${esc(n.topic)}</span>` : ''}${n.source ? `<span>${esc(n.source)}</span>` : ''}${n.seen ? `<span>${esc(agoText(n.seen))}</span>` : ''}</div>
-    </div></div>`).join('');
-}
-
-/* ====================== Haber + EGO (data.json), yedek: rss2json ====================== */
-let dataMeta = null;
-async function fetchServerData() {
-  let news = null;
-  try {
-    const d = await fetchJSON(DATA_URL + '?_t=' + Date.now(), {retries: 1});
-    dataMeta = d.updated || null;
-    S.ego = Array.isArray(d.ego) ? d.ego : [];
-    S.srvMarkets = d.markets && typeof d.markets === 'object' ? d.markets : null;
-    if (Array.isArray(d.news) && d.news.length) news = d.news;
-    S.world = d.world && typeof d.world === 'object' ? d.world : null;
-    S.failed.delete('data');
-  } catch (e) {
-    S.failed.add('data');
-  }
-  S.dataDone = true;
-  renderLocal();
-  renderWorld();
-  renderMarkets();
-
-  if (!news) news = await fetchNewsFallback();
-  if (news && news.length) {
-    $('newsList').innerHTML = news.slice(0, 8).map(n => `
-      <div class="brief-item"><span class="bullet">▪</span><div class="news-content">
-        <a href="${esc(safeUrl(n.link))}" target="_blank" rel="noopener" class="news-title">${esc(n.title)}</a>
-        <div class="src"><span class="src-tag">${esc(n.tag || 'Google Haberler')}</span>${n.source ? `<span>${esc(n.source)}</span>` : ''}${n.published ? `<span>${esc(agoText(n.published))}</span>` : ''}</div>
-      </div></div>`).join('');
-    S.failed.delete('news');
-  } else {
-    S.failed.add('news');
-    $('newsList').innerHTML = '<div class="empty">Haber akışı şu an alınamadı. 🔄 ile tekrar deneyin.</div>';
-  }
-  renderChecklist();
-}
-
-async function fetchNewsFallback() {
-  try {
-    const rss = encodeURIComponent('https://news.google.com/rss?hl=tr&gl=TR&ceid=TR:tr');
-    const j = await fetchJSON('https://api.rss2json.com/v1/api.json?rss_url=' + rss);
-    if (j.status !== 'ok' || !j.items?.length) return null;
-    return j.items.map(i => {
-      const m = String(i.title || '').match(/^(.*) - ([^-]+)$/);
-      return {title: m ? m[1] : i.title, source: m ? m[2].trim() : '', link: i.link, tag: 'Google Haberler', published: i.pubDate ? new Date(i.pubDate.replace(' ', 'T') + 'Z').toISOString() : ''};
-    });
-  } catch { return null; }
-}
-
-/* ====================== Son kontrol listesi (veriden üretilir) ====================== */
-function renderChecklist() {
-  const items = ['Anahtar · cüzdan · telefon'];
-  const w = S.weather;
-  if (w?.rain) items.push('Şemsiye / yağmurluk al');
-  if (w && w.feel <= 8) items.push('Sıcak tut: atkı, eldiven');
-  if (w && w.feel >= 27) items.push('Su ve güneş koruması al');
-  if (S.alertCount) items.push(`${S.alertCount} acil uyarıyı oku (Bölüm 01)`);
-  if (S.ego.some(e => e.date === todayISO())) items.push('Bugün yeni EGO duyurusu var: hat/güzergâhını kontrol et');
-  (S.checkRows || []).forEach(r => items.push(r.baslik + (r.detay ? ': ' + r.detay : '')));
-
-  const key = 'wub:check:' + todayISO();
-  let done = {}; try { done = JSON.parse(localStorage.getItem(key)) || {}; } catch {}
-  $('checklistList').innerHTML = items.map((t, i) =>
-    `<div class="check-item${done[t] ? ' done' : ''}" data-k="${esc(t)}" role="checkbox" aria-checked="${!!done[t]}" tabindex="0"><span class="box">✓</span><span>${esc(t)}</span></div>`).join('');
-}
-function toggleCheck(el) {
-  const key = 'wub:check:' + todayISO();
-  let done = {}; try { done = JSON.parse(localStorage.getItem(key)) || {}; } catch {}
-  const k = el.dataset.k; done[k] = !done[k];
-  try { localStorage.setItem(key, JSON.stringify(done)); } catch {}
-  el.classList.toggle('done', !!done[k]); el.setAttribute('aria-checked', String(!!done[k]));
-}
-$('checklistList').addEventListener('click', e => { const el = e.target.closest('.check-item'); if (el) toggleCheck(el); });
-$('checklistList').addEventListener('keydown', e => {
-  if (e.key !== ' ' && e.key !== 'Enter') return;
-  const el = e.target.closest('.check-item'); if (el) { e.preventDefault(); toggleCheck(el); }
-});
-
-/* ====================== Tablo düzenleyici (PIN korumalı) ====================== */
-const ED = {rows: [], fields: null, cats: [], filter: 'tum', view: 'login', editing: null, busy: false};
-const PIN_KEY = 'wub:pin';
-const DEFAULT_CATS = ['Plan', 'Uyarı', 'Yerel', 'Kontrol'];
-const getPin = () => { try { return localStorage.getItem(PIN_KEY) || ''; } catch { return ''; } };
-const setPin = v => { try { v ? localStorage.setItem(PIN_KEY, v) : localStorage.removeItem(PIN_KEY); } catch {} };
-const has = k => !ED.fields || ED.fields.includes(k);
-const fmtD = iso => iso ? iso.split('-').reverse().join('.') : '';
-
-function toast(msg, kind) {
-  const t = $('edToast'); t.textContent = msg; t.className = 'toast show' + (kind ? ' ' + kind : '');
-  clearTimeout(toast.t); toast.t = setTimeout(() => { t.className = 'toast'; }, 4000);
-}
-
-/* Apps Script'e yazma isteği. text/plain => CORS ön-kontrolü (preflight) gerekmez. */
-async function api(payload) {
-  const ac = new AbortController(), t = setTimeout(() => ac.abort(), 30000);
-  try {
-    const r = await fetch(SHEET_API_URL, {method: 'POST', headers: {'Content-Type': 'text/plain;charset=utf-8'},
-      body: JSON.stringify({...payload, pin: getPin()}), signal: ac.signal, redirect: 'follow'});
-    let j; try { j = await r.json(); } catch { throw new Error('Sunucu yanıtı okunamadı. Apps Script yeni sürüm olarak dağıtıldı mı?'); }
-    if (!j || j.ok !== true) { const e = new Error((j && j.error) || 'İşlem başarısız'); e.code = j && j.code; throw e; }
-    return j;
-  } catch (e) {
-    if (e.name === 'AbortError') throw new Error('Zaman aşımı. Bağlantını kontrol et.');
-    if (e.name === 'TypeError') throw new Error('Sunucuya ulaşılamadı. Bağlantını ve Apps Script dağıtımını kontrol et.');
-    throw e;
-  } finally { clearTimeout(t); }
-}
-
-function viewRow(r) {
-  const o = normRow(r);
-  return {
-    row: Number(r._row),
-    kategori: pick(o, 'kategori', 'category', 'tur'), baslik: pick(o, 'baslik', 'title'), detay: pick(o, 'detay', 'aciklama', 'detail'),
-    durum: ACTIVE.has(norm(pick(o, 'durum', 'status'))) ? 'Aktif' : 'Pasif',
-    tarih: toISODate(pick(o, 'tarih', 'baslangic', 'date')), bitis: toISODate(pick(o, 'bitis', 'bitis tarihi', 'end')),
-    saat: (pick(o, 'saat', 'time').match(/^\d{1,2}:\d{2}/) || [''])[0]
-  };
-}
-function activeToday(r) {
-  if (r.durum !== 'Aktif') return false;
-  const t = todayISO();
-  return !r.tarih || (t >= r.tarih && t <= (r.bitis || r.tarih));
-}
-
-async function edLoad() {
-  const d = await fetchJSON(SHEET_API_URL + '?action=get&_t=' + Date.now(), {timeout: 15000, retries: 1});
-  const {rows, meta} = extractSheet(d);
-  if (rows.length && !rows.some(r => r && r._row)) throw new Error('Apps Script eski sürümde (satır numarası yok). Güncel Code.gs\'i yükleyip yeni sürüm dağıt.');
-  ED.rows = rows.map(viewRow).filter(r => r.row > 0);
-  ED.fields = Array.isArray(meta.fields) ? meta.fields : null;
-  ED.cats = [...new Set([...DEFAULT_CATS, ...(Array.isArray(meta.categories) ? meta.categories : []), ...ED.rows.map(r => r.kategori).filter(Boolean)])];
-}
-
-/* İşlem sarmalayıcı: meşgul durumu, hata mesajı, PIN hatasında girişe dön */
-async function run(fn) {
-  if (ED.busy) return;
-  ED.busy = true; $('edPanel').classList.add('busy');
-  try { await fn(); }
-  catch (e) {
-    if (e.code === 'auth' || e.code === 'locked' || e.code === 'setup') { if (e.code === 'auth') setPin(''); ED.view = 'login'; render(); }
-    toast(e.message || 'Hata', 'err');
-  } finally { ED.busy = false; $('edPanel').classList.remove('busy'); }
-}
-function afterWrite() { fetchSheetAndMarkets(); }   // ana sayfa arka planda tazelensin
-
-/* ---------- görünümler ---------- */
-function render() {
-  const body = $('edBody');
-  if (ED.view === 'login') {
-    $('edTitle').textContent = 'Giriş';
-    body.innerHTML = `<form id="edLogin" autocomplete="off">
-      <p class="hint">Tabloyu düzenlemek için PIN gir. PIN yalnızca bu cihazda saklanır.</p>
-      <label class="lbl">PIN<input class="inp" id="ed-pin" type="password" autocomplete="current-password" required></label>
-      <div class="btn-row"><button class="btn primary" type="submit">Giriş</button></div></form>`;
-    setTimeout(() => $('ed-pin') && $('ed-pin').focus(), 50);
-  } else if (ED.view === 'form') renderForm();
-  else renderList();
-}
-
-function renderList() {
-  $('edTitle').textContent = 'Tabloyu Düzenle';
-  const FILTERS = [['tum', 'Tümü'], ['plan', 'Plan'], ['uyari', 'Uyarı'], ['yerel', 'Yerel'], ['kontrol', 'Kontrol'], ['pasif', 'Pasif']];
-  const match = r => ED.filter === 'tum' ? true : ED.filter === 'pasif' ? r.durum === 'Pasif' : norm(r.kategori).includes(ED.filter);
-  const count = f => ED.rows.filter(r => f === 'tum' ? true : f === 'pasif' ? r.durum === 'Pasif' : norm(r.kategori).includes(f)).length;
-  const list = ED.rows.filter(match).reverse();   // en yeni kayıt üstte
-  const items = list.map(r => {
-    const when = [r.saat, r.tarih ? (fmtD(r.tarih) + (r.bitis && r.bitis !== r.tarih ? ' → ' + fmtD(r.bitis) : '')) : 'her gün'].filter(Boolean).join(' · ');
-    return `<div class="ed-item${r.durum === 'Pasif' ? ' off' : ''}" data-row="${r.row}">
-      <div class="ed-main"><div class="ed-t">${r.kategori ? `<span class="src-tag">${esc(r.kategori)}</span> ` : ''}${esc(r.baslik || '(başlıksız)')}${activeToday(r) ? ' <span class="badge-new">BUGÜN</span>' : ''}</div>
-      <div class="ed-s">${esc([r.detay, when].filter(Boolean).join(' · '))}</div></div>
-      <div class="ed-act">
-        <button type="button" data-act="edit" aria-label="Düzenle: ${esc(r.baslik)}">✎</button>
-        <button type="button" data-act="toggle" aria-label="${r.durum === 'Pasif' ? 'Aktif yap' : 'Pasif yap'}: ${esc(r.baslik)}">${r.durum === 'Pasif' ? '▶' : '⏸'}</button>
-        <button type="button" data-act="del" aria-label="Sil: ${esc(r.baslik)}">🗑</button>
-      </div></div>`;
-  }).join('');
-  $('edBody').innerHTML = `
-    <div class="btn-row"><button type="button" class="btn primary" data-act="new">＋ Yeni kayıt</button>
-      <button type="button" class="btn" data-act="reload" aria-label="Listeyi yenile">⟳</button>
-      <button type="button" class="btn" data-act="logout">Çıkış</button></div>
-    <div class="chips" role="group" aria-label="Filtre">${FILTERS.map(([k, n]) => `<button type="button" class="fchip${ED.filter === k ? ' on' : ''}" data-filter="${k}">${n} ${count(k)}</button>`).join('')}</div>
-    <div>${items || '<div class="empty">Bu filtrede kayıt yok.</div>'}</div>`;
-}
-
-function renderForm() {
-  const e = ED.editing;
-  const r = e || {kategori: 'Plan', baslik: '', detay: '', durum: 'Aktif', tarih: todayISO(), bitis: '', saat: ''};
-  $('edTitle').textContent = e ? 'Kaydı düzenle' : 'Yeni kayıt';
-  $('edBody').innerHTML = `<form id="edForm" autocomplete="off" novalidate>
-    <label class="lbl">Kategori<input class="inp" id="ef-kategori" list="edCats" maxlength="40" value="${esc(r.kategori)}">
-      <datalist id="edCats">${ED.cats.map(c => `<option value="${esc(c)}">`).join('')}</datalist></label>
-    <label class="lbl">Başlık *<input class="inp" id="ef-baslik" maxlength="300" required value="${esc(r.baslik)}"></label>
-    ${has('detay') ? `<label class="lbl">Detay<textarea class="inp" id="ef-detay" rows="2" maxlength="600">${esc(r.detay)}</textarea></label>` : ''}
-    <div class="row2">
-      ${has('saat') ? `<label class="lbl">Saat<input class="inp" id="ef-saat" type="time" value="${esc(r.saat)}"></label>` : '<span></span>'}
-      ${has('durum') ? `<label class="lbl">Durum<select class="inp" id="ef-durum"><option${r.durum === 'Aktif' ? ' selected' : ''}>Aktif</option><option${r.durum === 'Pasif' ? ' selected' : ''}>Pasif</option></select></label>` : '<span></span>'}
-    </div>
-    ${has('tarih') ? `<div class="row2">
-      <label class="lbl">Tarih<input class="inp" id="ef-tarih" type="date" value="${esc(r.tarih)}"></label>
-      ${has('bitis') ? `<label class="lbl">Bitiş<input class="inp" id="ef-bitis" type="date" value="${esc(r.bitis)}"></label>` : '<span></span>'}
-    </div><p class="hint">Tarih boşsa her gün gösterilir. Bitiş boşsa yalnızca o tarihte gösterilir.</p>` : ''}
-    <div class="btn-row"><button type="submit" class="btn primary">Kaydet</button>
-      <button type="button" class="btn" data-act="cancel">İptal</button>
-      ${e ? '<button type="button" class="btn danger" data-act="del-editing">Sil</button>' : ''}</div></form>`;
-  if (!e) setTimeout(() => $('ef-baslik') && $('ef-baslik').focus(), 50);
-}
-
-/* ---------- işlemler ---------- */
-async function saveForm() {
-  const g = id => $(id) ? $(id).value.trim() : undefined;
-  const data = {kategori: g('ef-kategori'), baslik: g('ef-baslik'), detay: g('ef-detay'), durum: g('ef-durum'), tarih: g('ef-tarih'), bitis: g('ef-bitis'), saat: g('ef-saat')};
-  Object.keys(data).forEach(k => { if (data[k] === undefined) delete data[k]; });
-  if (!data.baslik) { toast('Başlık gerekli', 'err'); $('ef-baslik').focus(); return; }
-  if (data.tarih && data.bitis && data.bitis < data.tarih) { toast('Bitiş tarihi başlangıçtan önce olamaz', 'err'); return; }
-  await run(async () => {
-    if (ED.editing) await api({action: 'update', row: ED.editing.row, expect: {kategori: ED.editing.kategori, baslik: ED.editing.baslik}, data});
-    else await api({action: 'add', data});
-    await edLoad(); afterWrite();
-    ED.view = 'list'; ED.editing = null; render(); toast('✓ Kaydedildi', 'ok');
-  });
-}
-async function toggleRow(r) {
-  await run(async () => {
-    await api({action: 'update', row: r.row, expect: {kategori: r.kategori, baslik: r.baslik}, data: {durum: r.durum === 'Pasif' ? 'Aktif' : 'Pasif'}});
-    await edLoad(); afterWrite(); render(); toast(r.durum === 'Pasif' ? '✓ Aktif yapıldı' : '✓ Pasif yapıldı', 'ok');
-  });
-}
-async function deleteRow(r) {
-  if (!confirm(`"${r.baslik}" kalıcı olarak silinsin mi?`)) return;
-  await run(async () => {
-    await api({action: 'delete', row: r.row, expect: {kategori: r.kategori, baslik: r.baslik}});
-    await edLoad(); afterWrite(); ED.view = 'list'; ED.editing = null; render(); toast('✓ Silindi', 'ok');
-  });
-}
-
-async function openEditor() {
-  $('editor').hidden = false; document.body.style.overflow = 'hidden';
-  ED.editing = null;
-  if (!getPin()) { ED.view = 'login'; render(); return; }
-  ED.view = 'list'; $('edBody').innerHTML = '<div class="empty">Yükleniyor…</div>';
-  await run(async () => { await Promise.all([api({action: 'auth'}), edLoad()]); render(); });
-}
-function closeEditor() { $('editor').hidden = true; document.body.style.overflow = ''; $('editBtn').focus(); }
-
-$('editBtn').addEventListener('click', openEditor);
-$('edClose').addEventListener('click', closeEditor);
-$('editor').addEventListener('click', e => { if (e.target === $('editor')) closeEditor(); });
-document.addEventListener('keydown', e => {
-  if (e.key !== 'Escape' || $('editor').hidden) return;
-  if (ED.view === 'form') { ED.view = 'list'; ED.editing = null; render(); } else closeEditor();
-});
-$('edBody').addEventListener('submit', async e => {
-  e.preventDefault();
-  if (e.target.id === 'edLogin') {
-    const pin = $('ed-pin').value;
-    if (!pin) return;
-    setPin(pin);
-    await run(async () => { await Promise.all([api({action: 'auth'}), edLoad()]); ED.view = 'list'; render(); toast('✓ Giriş yapıldı', 'ok'); });
-  } else if (e.target.id === 'edForm') await saveForm();
-});
-$('edBody').addEventListener('click', async e => {
-  const f = e.target.closest('[data-filter]');
-  if (f) { ED.filter = f.dataset.filter; renderList(); return; }
-  const b = e.target.closest('[data-act]');
-  if (!b) return;
-  const row = Number(b.closest('.ed-item')?.dataset.row);
-  const r = ED.rows.find(x => x.row === row);
-  switch (b.dataset.act) {
-    case 'new': ED.editing = null; ED.view = 'form'; render(); break;
-    case 'edit': if (r) { ED.editing = r; ED.view = 'form'; render(); } break;
-    case 'toggle': if (r) await toggleRow(r); break;
-    case 'del': if (r) await deleteRow(r); break;
-    case 'del-editing': if (ED.editing) await deleteRow(ED.editing); break;
-    case 'cancel': ED.view = 'list'; ED.editing = null; render(); break;
-    case 'reload': await run(async () => { await edLoad(); render(); toast('Liste yenilendi', 'ok'); }); break;
-    case 'logout': setPin(''); ED.view = 'login'; render(); break;
-  }
-});
-
-/* ====================== Yenileme ====================== */
-let busy = false, lastRefresh = 0;
-const NAMES = {weather: 'hava', sheet: 'tablo', data: 'EGO/dünya başlıkları', news: 'haber'};
-async function refreshAllData() {
-  if (busy) return;
-  busy = true;
-  const btn = $('refreshBtn');
-  btn.classList.add('spinning');
-  try {
-    await Promise.allSettled([fetchWeather(), fetchSheetAndMarkets(), fetchServerData()]);
-  } finally {
-    lastRefresh = Date.now();
-    const bad = [...S.failed].map(k => NAMES[k] || k);
-    $('footerNote').innerHTML = `Son güncelleme ${esc(fmtTime(lastRefresh))}` +
-      (bad.length ? ` · <span style="color:var(--warning)">alınamayan: ${esc(bad.join(', '))}</span>` : '') +
-      (dataMeta && Date.now() - new Date(dataMeta).getTime() > 3 * 3600e3
-        ? ` · <span style="color:var(--warning)">sunucu verisi ${esc(agoText(dataMeta))} güncellendi</span>` : '') +
-      '<br>Doğrulanamayan bilgi uydurulmaz.';
-    busy = false;
-    setTimeout(() => btn.classList.remove('spinning'), 400);
-  }
-}
-$('refreshBtn').addEventListener('click', refreshAllData);
-setInterval(refreshAllData, REFRESH_MS);
-document.addEventListener('visibilitychange', () => {
-  if (document.visibilityState === 'visible' && Date.now() - lastRefresh > 5 * 60 * 1000) refreshAllData();
-});
-refreshAllData();
-</script>
-</body>
-</html>
+if __name__ == "__main__":
+    main()
