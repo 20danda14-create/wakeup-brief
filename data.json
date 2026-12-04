@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-03T14:41+03:00",
+  "updated": "2026-12-04T10:31+03:00",
   "haber": [
+    {
+      "id": 6541,
+      "title": "351 ve 358 Numaralı Otobüs Hatları Normal Güzergâhlarına Döndü",
+      "link": "https://www.ego.gov.tr/tr/haber/6541/351-ve-358-numarali-otobus-hatlari-normal-guzergahlarina-dondu",
+      "date": "2026-12-03"
+    },
+    {
+      "id": 6540,
+      "title": "Kart İşlemleri Yeniden Kullanıma Açıldı",
+      "link": "https://www.ego.gov.tr/tr/haber/6540/kart-islemleri-yeniden-kullanima-acildi",
+      "date": "2026-12-03"
+    },
+    {
+      "id": 6539,
+      "title": "KART İŞLEMLERİNDE GEÇİCİ HİZMET KESİNTİSİ",
+      "link": "https://www.ego.gov.tr/tr/haber/6539/kart-islemlerinde-gecici-hizmet-kesintisi",
+      "date": "2026-12-03"
+    },
     {
       "id": 6538,
       "title": "351 VE 358 NUMARALI OTOBÜS HATLARINDA GEÇİCİ GÜZERGÂH DEĞİŞİKLİĞİ",
@@ -30,24 +48,6 @@
       "title": "538, 553 VE 530-2 NUMARALI OTOBÜS HATLARINDA GEÇİCİ GÜZERGÂH DEĞİŞİKLİĞİ",
       "link": "https://www.ego.gov.tr/tr/haber/6534/538-553-ve-5302-numarali-otobus-hatlarinda-gecici-guzergah-degisikligi",
       "date": "2026-11-30"
-    },
-    {
-      "id": 6533,
-      "title": "549 Numaralı Otobüs Hattında Geçici Güzergâh Değişikliği",
-      "link": "https://www.ego.gov.tr/tr/haber/6533/549-numarali-otobus-hattinda-gecici-guzergah-degisikligi",
-      "date": "2026-11-29"
-    },
-    {
-      "id": 6520,
-      "title": "62–64 YAŞ KARTLARININ 2027 YILI VİZE YENİLEME İŞLEMLERİ",
-      "link": "https://www.ego.gov.tr/tr/haber/6520/6264-yas-kartlarinin-2027-yili-vize-yenileme-islemleri",
-      "date": "2026-11-20"
-    },
-    {
-      "id": 6519,
-      "title": "KADIN YOLCULARIMIZ İÇİN HER ADIMDA GÜVEN",
-      "link": "https://www.ego.gov.tr/tr/haber/6519/kadin-yolcularimiz-icin-her-adimda-guven",
-      "date": "2026-11-18"
     }
   ],
   "news": [
@@ -89,19 +89,19 @@
   ],
   "markets": {
     "usd": {
-      "v": 50.862,
+      "v": 50.883,
       "src": "api.frankfurter.app",
-      "t": "2026-12-03T14:41+03:00"
+      "t": "2026-12-04T10:25+03:00"
     },
     "eur": {
-      "v": 55.2163,
+      "v": 55.0911,
       "src": "api.frankfurter.app",
-      "t": "2026-12-03T14:41+03:00"
+      "t": "2026-12-04T10:25+03:00"
     },
     "bist": {
-      "v": 11050.95,
+      "v": 10861.78,
       "src": "Yahoo Finance",
-      "t": "2026-12-03T14:41+03:00"
+      "t": "2026-12-04T10:25+03:00"
     }
   },
   "world": {
@@ -162,8 +162,8 @@
   },
   "ok": {
     "haber": true,
-    "news": true,
+    "news": false,
     "markets": true,
-    "world": true
+    "world": false
   }
 }
