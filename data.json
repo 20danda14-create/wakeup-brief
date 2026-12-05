@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-05T16:49+03:00",
+  "updated": "2026-12-06T00:50+03:00",
   "haber": [
+    {
+      "id": 6543,
+      "title": "361 Numaralı Otobüs Hattı Normal Güzergâhına Döndü",
+      "link": "https://www.ego.gov.tr/tr/haber/6543/361-numarali-otobus-hatti-normal-guzergahina-dondu",
+      "date": "2026-12-05"
+    },
     {
       "id": 6542,
       "title": "361 Numaralı Otobüs Hattında Geçici Güzergâh Değişikliği",
@@ -42,28 +48,36 @@
       "title": "BAĞLUM’DAN OVACIK’A YENİ OTOBÜS HATTI",
       "link": "https://www.ego.gov.tr/tr/haber/6536/baglumdan-ovacika-yeni-otobus-hatti",
       "date": "2026-12-01"
-    },
-    {
-      "id": 6535,
-      "title": "277, 278, 279, 282 ve 225-2 Numaralı Otobüs Hatlarında Geçici Güzergâh Değişikliği",
-      "link": "https://www.ego.gov.tr/tr/haber/6535/277-278-279-282-ve-2252-numarali-otobus-hatlarinda-gecici-guzergah-degisikligi",
-      "date": "2026-11-30"
     }
   ],
   "news": [
     {
-      "title": "Ekrem İmamoğlu'ndan Belçika'daki üniversiteden aldığı diplomaya ilişkin açıklama",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOR0pUWHhfcFVuRm5nQU56SFRJLUE3UUlXdWtQb1FIZDJyMmFqTGt6MndrTlRIMHM4YjdBcV83TmhJWl84Y2hsRi1OY01tX2V6eUVsY29ucEJwd1dIeVdWZDB3NElWSENyZmFzNFZFemJxMHZGY2VJeUR0c28zRTdaM0ZXSS1raXBGdWZ0NWFSeUZOelVjUHZqSHJPVjZTczZDelFWdUFPcjQ3d1daQUhhaDl6QmlrWDA?oc=5",
-      "source": "BirGün Gazetesi",
+      "title": "Bakan Mehmet Şimşek'ten emeklilerle ilgili açıklama",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZGdnaWtjZXgtbHdPRnBJMlBndXl2QXNRWXZyYXZyUVU1WlQtYjFYeF85RVpqRHRkV1RDcTNOdVhlSkR4aGx6c0VaYjVaY25NamlqbFRveUN3ZnNGeVhlZXltR3ZMWWc5X1h5aFV6UXpvZEd0VXItaXI1UGp5MVMtcTFKcTd3bS1oTmc?oc=5",
+      "source": "Nefes Gazetesi",
       "tag": "Türkiye",
-      "published": "2026-12-05T11:12+03:00"
+      "published": "2026-12-05T19:19+03:00"
     },
     {
-      "title": "Pazartesi İstanbul'da okullar tatil olacak mı? Vali Gül'den kar tatili açıklaması",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVGdLZjlOVkduZUdTeGJrcnJfMlUtYzVKZ1FmT1NKZjcxWDl2NTRMWDN4bzQxa2ZydVRuRV9HZDd4WENqVzFCeW5zTER6NG1xNjJvRkU3OGNnUUZMWUhxQlI2RW1HRmdRR2tnY3ZLUklqMGlhdmRhXzhCLVBwQ3JCZDR2dWpoRXNyaEhtcWs2Yk9abkpCazhWWXRGYmNJUzFRWVlYVkFGQ1Npa3p3NEM1TTlnY2XSAboBQVVfeXFMTmUydGxqRDU4ZHJkMk9ueXd6d3JnZ0F5a2NpZDlEUnlZSXAtd25wRU15VTQxSW1NOG0zNmlIZXdyckhqT092ZkdxRERiTkdLSG9kb21sbW5nTkhMWktFVTI3VHhZQkktRW5kMmJaRmlMTnlHNWk5clNBQW1xdldxZVhMS1BlNUFDVXUzRERZYjJzNkpWbTRYc2xiSE9feDZyb2JTUFFYci1mTWhna2RDVkxUYmhZSUh2WWpn?oc=5",
-      "source": "NTV Haber",
+      "title": "İstanbul Valiliği: Kar geliyor",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAydFNyWVBDZERmT3RCX1NiWjBTZkZXRmFvaVprYmF3MXN3V3BYZVFxNTU2TnJJcmRUUXJwLUg2RlpiZFFwVkRiODUzUTB2WWExb1MwVXNNX0ZqU2xIMnZHVUViWDlzUQ?oc=5",
+      "source": "Diken",
       "tag": "Türkiye",
-      "published": "2026-12-05T11:04+03:00"
+      "published": "2026-12-05T20:02+03:00"
+    },
+    {
+      "title": "Rize'de belediye çalışanı bıçaklanarak öldürüldü: Şüphelinin kimliği belirlendi!",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTnhtanFKaGRocllrSFdEVTRSbzFpNnhjOGZoSmhYYXQ1ZUd3TVhaYWZ4ZGlmUXJ1Ty1aSzZ1UE9GTy1yWWJ2dVZUSjZZNUxOU1RwYmp5VUdFZm40MjJ0eVhZZHJPa3FqeWdmZTFNMUlJWDJ0SGF3d0cwaWoxNFktOFNXOE4tbFFXc01ZcU8yZzR3VUplMjRpVjhUc3RYMnRMemg0V3M4SHhnRG1tUk5iVWh1eWFfWmpXTHAtQjJjdVZEZw?oc=5",
+      "source": "Cumhuriyet",
+      "tag": "Türkiye",
+      "published": "2026-12-05T17:43+03:00"
+    },
+    {
+      "title": "Bahçeli’den Özel’e cumhurbaşkanı seçilme şartları için teklif çağrısı",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTXBOT1JCclpNeFlpTHNOLWRRU1pqVXJKcDIxaTJZU0dPR1c1VW5HcXdoOGtMU0ZfaGdMM3lmenZYTS02aDhvWUpPUkw4Zm9sTWdJU2MweEViMmQtMm9ud3YwZDhFT19vSWNGdExNVXVDRVl4RDFZYmlRNkIxQ2lIT3FTTzc1MDJqQ25JRHBQeVJSWGRrV2J0Z01Lb3k5U0prSE4wTHNn?oc=5",
+      "source": "BirGün Gazetesi",
+      "tag": "Türkiye",
+      "published": "2026-12-05T22:24+03:00"
     },
     {
       "title": "En düşük memur maaşı için bu rakam ilk kez telaffuz edildi",
@@ -71,69 +85,41 @@
       "source": "Sözcü Gazetesi",
       "tag": "Türkiye",
       "published": "2026-12-05T09:22+03:00"
-    },
-    {
-      "title": "Ortadoğu ‘Barış ve Toplum Sözleşmesi!’",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMjVXZmZvNVNjYzZOV1hhbURpU196MjVPN2hEYTBaWTRsT2w2MHdOOFp2aEdqcTd6T2JGeE42VWV1UW9JVHUySWY0eDdSblB6ZXlscTNvbGdObTZnUTlLNXhSWDlQY1RqNGkwVDFwcnF5WGszUmJvbjFDa191SzhyVlg0OGJFenN6WmZwelhBUVFVODZCLWJuYUtPUUpnbFFDemVBd2NJVdIBrAFBVV95cUxQSnpRUzhBc3hMU2l6WDl4eDJ1MW11ZXh3ZjgzZXJpdExwcjdpX3Z0TXoyWExwdjA2V0NOMkpMWnpFdzkzazMzNXA0QWp4VVA4d3Y0a3c4U3dBR2s1dzNMZXBXNi1lV1BNWVZuZDVqZGdsWGZPRks3akdYS095bjRQSjJudTlmbzJncEZUTjV3dk0zQURwT1M0ck43bWNaV3lLR3dlS2tYUmM0QnNK?oc=5",
-      "source": "Sabah",
-      "tag": "Türkiye",
-      "published": "2026-12-05T07:02+03:00"
-    },
-    {
-      "title": "Sibirya etkisi! İstanbul'a kar geliyor: AKOM hangi saatlerde kar yağacağını açıkladı! 3 güne dikkat: Yağmur, kar ve fırtına...",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNX1pMTy1tdWw3aVlXeHJBZlRlRGE0N1JHVHlDQ283Q3RSejFrY0JjRnAyUmVkZmE0cWVJd3BPcTVQWkIxRVZ3dFpSTEo2RUZqLUlJXzFSQ3YtdkVHOTV1S0ptWm1maUE4QVlUSThUYXNzcXUtSndvaEw3Rk9lbHNHb2NFM2hWYTRQZjdLNUdZZjNzREVROF93RV9jMkRrVXY1bklyZDZBLU1YSWVnYzBDMXBLVU4xQVdZVkU4VzNSZzVwSmlBTjFlenNaUWRLeXh3RmFiRDk2V2VsLUp0UVkxOEg4emdyMWd6MlkxOFFCUDAyYXM?oc=5",
-      "source": "Hürriyet",
-      "tag": "Türkiye",
-      "published": "2026-12-05T13:38+03:00"
     }
   ],
   "markets": {
     "usd": {
       "v": 50.997,
       "src": "api.frankfurter.app",
-      "t": "2026-12-05T16:49+03:00"
+      "t": "2026-12-06T00:50+03:00"
     },
     "eur": {
       "v": 55.082,
       "src": "api.frankfurter.app",
-      "t": "2026-12-05T16:49+03:00"
+      "t": "2026-12-06T00:50+03:00"
     },
     "bist": {
       "v": 10922.46,
       "src": "Yahoo Finance",
-      "t": "2026-12-05T16:49+03:00"
+      "t": "2026-12-06T00:50+03:00"
     }
   },
   "world": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "items": [
       {
-        "title": "Gerilim yükleniyor: İsrail ordusu iki bölgeyi vurdu, Şam yönetimi Tel Aviv'i 'provokasyon' ile suçladı",
-        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYVEtZFJOeWc4a0FxM0lvZUJPMnFZakRESFJSWjliWW1URU9qUHFIcGpWREpYR25CQ2daSV9yMzdoTmtXUVBTTkdsUlA1Vi0xLTZzNGFzV1Z0clFuWWpVcXp1SGgxZnJtUFFqX3RpZHdQR09IZ2JQWk41Z1NWRlhlMkdHVTFvcjV2QVpWR0pNTlZjdFltOGM1aHpzUGZramFzQzN6LUxfQXZWb3JiVFN0MmZLXzRLYWo1Z2o4eXU5blpPSExlN3pqY1VTOVEtNlk?oc=5",
-        "source": "BirGün Gazetesi",
-        "topic": "Dünya",
-        "seen": "2026-12-05T14:30+03:00"
-      },
-      {
-        "title": "Suudi Arabistan'ın başkentinde saldırı alarmı ve patlama sesi",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUkdiZXlfX3V1YVA3V2lNaXpXTXY3THhON21zcFRhMEJ0eHhJOVJWcFlDTmQ0NE1CR2FnM20zMUhwRGRScHEwLXYyZWkxN0R1UWl3YTJKR21jaHdTejFHOFNkNGVMbmdkeUVTQkxWQ1Y1VkNzS3V1cUtHeldfaFNkblZPbEkzc1NFeWh5SWFzNzZOUFVNMG9tMg?oc=5",
+        "title": "Hizbullah’tan ‘Büyük İsrail’ çıkışı: Hedefte Lübnan var",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSGRadGw4RGdyTE11dkdEaXBPMkIyOVZ0aXlxNTBPY0tfdl9ZMHZWM2szdXhOanNXTk1oalJDVVhuNXZveHZMRzlqbkRwZGJnTld3OC1PeHBZWjh2bU1nRFdtNEV0NUtMSGd4SmxBaWxUYVA1OGxkRVpYLUItUHhXMUh5Zm8tR01TQm5NQUln?oc=5",
         "source": "Sözcü Gazetesi",
         "topic": "Dünya",
-        "seen": "2026-12-05T02:18+03:00"
+        "seen": "2026-12-05T17:15+03:00"
       },
       {
-        "title": "Hürmüz Boğazı'nda ABD savaş uçağı düştü",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jbDZJTzlGWExSV3pXeDJqbVJZbmZ3VDBDRzVVM05CaGNxYUtfeGQ0cnFVdnR6R1VndmQ5UE9SZ3VBeHl6VzlYb3AzaUdYSHg4ZGlnRVczM0NKUVZaeEHSAWNBVV95cUxQWmtsaHM0NTVmcWtkajFJUWZnRHRGUEtCaTVnZjlRc2g1dHpWUktyUEtiTVRnZkNwUlU1S0dyelUySVhJeU5YQk1OeGVNbnNQRDZ1X2huX2FzRWZWbHVnYlE1cms?oc=5",
-        "source": "BBC",
+        "title": "İngiliz dış istihbarat servisi MI6 Başkanı Doha Forumu'nda hadis okudu | Dış Haberler",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcjlSbDdERE5Bb0xLU3pEdHpHMVBLRWNwbXp0YzBWRWhSTGdZWl9qVTVWeXM3ZHV1MGlRaC1IN0IxOEFPeDF2WWdHY19sbHVXMjBGVWRzbDZwVi0zV2U4STZpNEE5aklreGRoRC0yYUJLMzFUN1lwQ1BNbENtRFJzZjA2cmZrQzFSa2xrQUx0aXRvT2REemVfcGJENzRONGhUbXZBUGhlbGhGYmtJQXBv?oc=5",
+        "source": "Habertürk",
         "topic": "Dünya",
-        "seen": "2026-12-05T12:49+03:00"
-      },
-      {
-        "title": "Devran dönünce tüm borçları reddetmişlerdi: Türkiye'nin iki komşusu birbirine girdi",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLVpha1Q4VXZjZGV0ZDNqR093WFdwOUJHTW1mQXFKUEsyNWpqNWdIY0ZlWW9yMHBmdEN0Wmg3ZzlGZlhWMFRheHFKZkZkekdnM1JfSGVSVFBualR3dVVNcm1LeWVVMmtHNHFQc05IMm1aTVNpRjUzSzVTb0JNbFVqWkdzcjEtaF9STG9ScVFELXQydU55eUZKTWNrVDYwZzk5bTdJMjhaaUE1eDJ2OE5VX2pOZXk0dw?oc=5",
-        "source": "Sözcü Gazetesi",
-        "topic": "Dünya",
-        "seen": "2026-12-05T15:40+03:00"
+        "seen": "2026-12-05T17:10+03:00"
       },
       {
         "title": "Nidal Hasan kimdir? ABD ordusunun 1961'den bu yana ilk infazı hakkında bilinenler",
@@ -143,18 +129,32 @@
         "seen": "2026-12-05T03:16+03:00"
       },
       {
+        "title": "Hürmüz'de tansiyon yükseldi! İran: ABD kendi F-16'sını vurdu",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWlhGekJGUF9yT2pLV0UydDE4UkpOcE1Lblh0NmVaN2tDUGtTODl3NElZOWlRVmxjSUhFVHNEOTZ3cUdVczhmdnY5NzRSWElTX2h1aGJjWEVKMzhGUHJBaW9RS2FYVG5NM3JnM3ozLVVEcC13R3pNWThjWEVKSVBsaWJsRjhsb2l2OGJYLVNHX0dCaWNURTBWNHRlTjdhX05CZGV6UU94ZjA3YzA?oc=5",
+        "source": "Hürriyet",
+        "topic": "Dünya",
+        "seen": "2026-12-05T16:29+03:00"
+      },
+      {
+        "title": "Bakan Fidan, İran-ABD müzakerelerinde işleri karıştıran ülkeyi işaret etti",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSVVEOGd5ZklUS0U4VEFoWmxmSTJjbDVMb1ZINU4yN3VPZEw3a2Znd1FYakhpbVlTQlNzVmtxdE5odlhmbU0zcmdNdkdzSGlPLUR1cHFWSWxqb29wem9kN2FJUmJhMWdhendVR2I4NnlBRnhDUUNiVV9WakVtYTIxWHB4cFRrbWJyaE9CVmhRb2x0ZEtxdk9pdG01R0pOQWxvMWpFaXltRVVJamJBdGFHeldPOHotZ9IBwAFBVV95cUxNVm5CTGNnZEg2TlVWMm5xYUlzWnpIdmVib3JFZHAxcTBzYUl3cU9kd1dacXVFZlpKNHR6LV9oaGhtdGpiaFdDZEJFU003YnI0MmlDTkl6VzNacllKYnNaYUNYcWNNdEhmUkJ4WC1yc0pPUWZ5bG1laU5xb28xSElOWUkzSFZWUUhOd2Y3WDhYYVU5UndmSmM1bmZGN2RBOFNUdDlSb0J4WWxrV0xLUmtWYUlvbXRjcFhiNWxxaXpsQ1M?oc=5",
+        "source": "Haber 7",
+        "topic": "Dünya",
+        "seen": "2026-12-05T22:51+03:00"
+      },
+      {
+        "title": "Devran dönünce tüm borçları reddetmişlerdi: Türkiye'nin iki komşusu birbirine girdi",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLVpha1Q4VXZjZGV0ZDNqR093WFdwOUJHTW1mQXFKUEsyNWpqNWdIY0ZlWW9yMHBmdEN0Wmg3ZzlGZlhWMFRheHFKZkZkekdnM1JfSGVSVFBualR3dVVNcm1LeWVVMmtHNHFQc05IMm1aTVNpRjUzSzVTb0JNbFVqWkdzcjEtaF9STG9ScVFELXQydU55eUZKTWNrVDYwZzk5bTdJMjhaaUE1eDJ2OE5VX2pOZXk0dw?oc=5",
+        "source": "Sözcü Gazetesi",
+        "topic": "Dünya",
+        "seen": "2026-12-05T12:50+03:00"
+      },
+      {
         "title": "Pakistan'da terör saldırısı! Madenciler rehin alındı",
         "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdWF2b2RaNE16dENWWklxVkluc2tBSTlOVzZidWk3N2lvNzFZS3lMQi1uYU9MVlR4Ni1GQmV5LTM4bHZ3dXN3UV9NalZNakMxa0lUd2pGdGRtbEJsOVRnV3pkc3FQSHNObVU3TS1JOEthajJyZzRPQWRKNGNtVkVlOVlsZUNMXzRHWUNCNElfNDRMdEk2TFdFSFBoemdpRGZxUHRKMFQtTQ?oc=5",
         "source": "Hürriyet",
         "topic": "Dünya",
         "seen": "2026-12-05T11:00+03:00"
-      },
-      {
-        "title": "Özbekistan'da iktidar partisinin başına Cumhurbaşkanı'nın kızı geçti",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaHpkaEEtVUJ2QVdzbHJvVUVzRDNIMnk4R1QwWlJtbUlPdDZQR2plejRBUXpLb0RpUWxuWElGWlNJWEtDdEt1eUtfX1ZyY1podFp5bFVYenJvREFrMm5xc3B1cElkM0NLWUNTYXo1bzRsMThfSzREc01iWUkyYl9CRWVPa2NYNGRYaUVFSEJwZHdjNXNHN3RsdGlUNVc4TU9HQS1BaUp6UQ?oc=5",
-        "source": "BirGün Gazetesi",
-        "topic": "Dünya",
-        "seen": "2026-12-05T12:51+03:00"
       }
     ],
     "hits": 7,
