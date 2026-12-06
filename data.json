@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T00:50+03:00",
+  "updated": "2026-12-06T06:08+03:00",
   "haber": [
     {
       "id": 6543,
@@ -52,13 +52,6 @@
   ],
   "news": [
     {
-      "title": "Bakan Mehmet Şimşek'ten emeklilerle ilgili açıklama",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZGdnaWtjZXgtbHdPRnBJMlBndXl2QXNRWXZyYXZyUVU1WlQtYjFYeF85RVpqRHRkV1RDcTNOdVhlSkR4aGx6c0VaYjVaY25NamlqbFRveUN3ZnNGeVhlZXltR3ZMWWc5X1h5aFV6UXpvZEd0VXItaXI1UGp5MVMtcTFKcTd3bS1oTmc?oc=5",
-      "source": "Nefes Gazetesi",
-      "tag": "Türkiye",
-      "published": "2026-12-05T19:19+03:00"
-    },
-    {
       "title": "İstanbul Valiliği: Kar geliyor",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAydFNyWVBDZERmT3RCX1NiWjBTZkZXRmFvaVprYmF3MXN3V3BYZVFxNTU2TnJJcmRUUXJwLUg2RlpiZFFwVkRiODUzUTB2WWExb1MwVXNNX0ZqU2xIMnZHVUViWDlzUQ?oc=5",
       "source": "Diken",
@@ -66,42 +59,49 @@
       "published": "2026-12-05T20:02+03:00"
     },
     {
-      "title": "Rize'de belediye çalışanı bıçaklanarak öldürüldü: Şüphelinin kimliği belirlendi!",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTnhtanFKaGRocllrSFdEVTRSbzFpNnhjOGZoSmhYYXQ1ZUd3TVhaYWZ4ZGlmUXJ1Ty1aSzZ1UE9GTy1yWWJ2dVZUSjZZNUxOU1RwYmp5VUdFZm40MjJ0eVhZZHJPa3FqeWdmZTFNMUlJWDJ0SGF3d0cwaWoxNFktOFNXOE4tbFFXc01ZcU8yZzR3VUplMjRpVjhUc3RYMnRMemg0V3M4SHhnRG1tUk5iVWh1eWFfWmpXTHAtQjJjdVZEZw?oc=5",
+      "title": "\"Türkiye'yi küresel ekonominin güçlü aktörlerinden biri haline getirmek için çalışıyoruz\" - Son Dakika Haberleri",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNMjVoRlp3dGF1TUtaV3BBZTdLN0hJNkZVTjVQLV9SSmJ5VUNGTk9PcENFSVZFakw1Ym5FUGYzQnZqNUc3YnNhbWluNWwwMV9XNmFIZzVDUlhHSzJXbnBJeXZIU0c0R3pHc3YzQnkxTFFqMm9QUTFiWG8yNEpOZDVXeGVIYldRcmQzN3lCaE40MzJCVUswZVlOQlp3RjNTV2R4TzdqUXF6ZzB1dE1sYW5YdUcxM2RrX29jVjVrZ3dtYmdCa0d0bXRVbWxLeU1OS0hJSXExdW9kRWpsNVZQNkRpY2lva1p3WDRreklkWnA5NA?oc=5",
+      "source": "TRT Haber",
+      "tag": "Türkiye",
+      "published": "2026-12-05T12:00+03:00"
+    },
+    {
+      "title": "Bakan Gürlek'ten Rabia Naz Vatan'ın ölümüne ilişkin açıklama",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdVZqeEN5WktzZ2FhX2tzQ1JHZWFxLTRWWGpEQjNUVnB2aTRpeENqeGl2eEhGSHAzRjB4VFBLcnZJYW5QTjRhc2gxd2lLQnlPSjY0MDBrVC04cTFDNDg2Q1RzcG9jaGV4MXkwWTZ2aEo3TjZDSVl3cjlDbkp2d0liMnZkREJGTjRPU24xd2Jfc2dfTnJZeURhZGpXN2JvQ0lxckoycg?oc=5",
+      "source": "Hürriyet",
+      "tag": "Türkiye",
+      "published": "2026-12-06T00:18+03:00"
+    },
+    {
+      "title": "Hakan Fidan, İran-ABD nükleer görüşmelerini değerlendirdi | Ortadoğu Haberleri",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUEFWZXZBSUh1OEtrVXg5UmVYbTZIa3pLZzRleEp3UFZuMkM3RzlFMEdyeW4xb01XV2dzQVVfTVVIQV9NdmNFOXEyWEg4ZEowWUM3eC1vd0VncG9PbGFheloyMWNjaHBWODgtRkx5LUxuOWNZOFhmT2U0NVhOVjhrVXY0b2NyQ0J5U01hU1VIcG9VVEUtRzRyaHlCUEM?oc=5",
+      "source": "Yeni Şafak",
+      "tag": "Türkiye",
+      "published": "2026-12-05T22:05+03:00"
+    },
+    {
+      "title": "Bahçeli’den Özel’e çağrı: ‘Cumhurbaşkanı seçilme şartları için teklif verin’",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNY1ZXZ0s4bHVJMDh2dnRCM1A2cElBbGh1S0J5RDhoTDRYRFpJampXd1BEdlN4eDU4cnNmX294bDhBOHZiY3NQemhXMHJTcWx6RU5mZ1NWdWlBS1djN1M2QTVPTFdVLWJhb3BGREEzUjk0SlBUQVZ5YUhkZmJYbjZHSjl5Z245SzJDUE1WV2JYSjVRbEprWUQwREttVU40YWFaVS1paXhhVmc1aE9wYXhCTjJFMk03OVkxdktB?oc=5",
       "source": "Cumhuriyet",
       "tag": "Türkiye",
-      "published": "2026-12-05T17:43+03:00"
-    },
-    {
-      "title": "Bahçeli’den Özel’e cumhurbaşkanı seçilme şartları için teklif çağrısı",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTXBOT1JCclpNeFlpTHNOLWRRU1pqVXJKcDIxaTJZU0dPR1c1VW5HcXdoOGtMU0ZfaGdMM3lmenZYTS02aDhvWUpPUkw4Zm9sTWdJU2MweEViMmQtMm9ud3YwZDhFT19vSWNGdExNVXVDRVl4RDFZYmlRNkIxQ2lIT3FTTzc1MDJqQ25JRHBQeVJSWGRrV2J0Z01Lb3k5U0prSE4wTHNn?oc=5",
-      "source": "BirGün Gazetesi",
-      "tag": "Türkiye",
-      "published": "2026-12-05T22:24+03:00"
-    },
-    {
-      "title": "En düşük memur maaşı için bu rakam ilk kez telaffuz edildi",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRHVpalhsNXA2NHhPLXNRR1lWZkJoWGUtOXdyZ19IcnlvRUpIVjN0T3Vhc0F6YV83OUpXZFVFSGdIRUJDSU84N3RSczNZVGJBd0RTSHdsa1U3M3B3VUt5Rk80Z3dGSlYzSlk4alBSc1liTmNUbnd5dGdKVEdBUVBpcFRXTEdrMGh5VFc3S194M2tmR2F1MlE?oc=5",
-      "source": "Sözcü Gazetesi",
-      "tag": "Türkiye",
-      "published": "2026-12-05T09:22+03:00"
+      "published": "2026-12-05T22:39+03:00"
     }
   ],
   "markets": {
     "usd": {
       "v": 50.997,
       "src": "api.frankfurter.app",
-      "t": "2026-12-06T00:50+03:00"
+      "t": "2026-12-06T06:08+03:00"
     },
     "eur": {
       "v": 55.082,
       "src": "api.frankfurter.app",
-      "t": "2026-12-06T00:50+03:00"
+      "t": "2026-12-06T06:08+03:00"
     },
     "bist": {
       "v": 10922.46,
       "src": "Yahoo Finance",
-      "t": "2026-12-06T00:50+03:00"
+      "t": "2026-12-06T06:08+03:00"
     }
   },
   "world": {
@@ -129,32 +129,32 @@
         "seen": "2026-12-05T03:16+03:00"
       },
       {
-        "title": "Hürmüz'de tansiyon yükseldi! İran: ABD kendi F-16'sını vurdu",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWlhGekJGUF9yT2pLV0UydDE4UkpOcE1Lblh0NmVaN2tDUGtTODl3NElZOWlRVmxjSUhFVHNEOTZ3cUdVczhmdnY5NzRSWElTX2h1aGJjWEVKMzhGUHJBaW9RS2FYVG5NM3JnM3ozLVVEcC13R3pNWThjWEVKSVBsaWJsRjhsb2l2OGJYLVNHX0dCaWNURTBWNHRlTjdhX05CZGV6UU94ZjA3YzA?oc=5",
-        "source": "Hürriyet",
+        "title": "İran: ABD F-16 uçağını kendi vurdu",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9UQlh0bFlST2JzNHpCdG9jbU85TGIwNFhWcnlZODJUNGRobzFOSWtzN3NvQmxISVBUc2lXTWNXZTMzQkxMX3NQUm9OVFdOZ19UaE5tM3QwR0ZCV0hJcy14cmZHTVlXQ2JTTnFn?oc=5",
+        "source": "Diken",
         "topic": "Dünya",
-        "seen": "2026-12-05T16:29+03:00"
+        "seen": "2026-12-05T11:08+03:00"
       },
       {
-        "title": "Bakan Fidan, İran-ABD müzakerelerinde işleri karıştıran ülkeyi işaret etti",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSVVEOGd5ZklUS0U4VEFoWmxmSTJjbDVMb1ZINU4yN3VPZEw3a2Znd1FYakhpbVlTQlNzVmtxdE5odlhmbU0zcmdNdkdzSGlPLUR1cHFWSWxqb29wem9kN2FJUmJhMWdhendVR2I4NnlBRnhDUUNiVV9WakVtYTIxWHB4cFRrbWJyaE9CVmhRb2x0ZEtxdk9pdG01R0pOQWxvMWpFaXltRVVJamJBdGFHeldPOHotZ9IBwAFBVV95cUxNVm5CTGNnZEg2TlVWMm5xYUlzWnpIdmVib3JFZHAxcTBzYUl3cU9kd1dacXVFZlpKNHR6LV9oaGhtdGpiaFdDZEJFU003YnI0MmlDTkl6VzNacllKYnNaYUNYcWNNdEhmUkJ4WC1yc0pPUWZ5bG1laU5xb28xSElOWUkzSFZWUUhOd2Y3WDhYYVU5UndmSmM1bmZGN2RBOFNUdDlSb0J4WWxrV0xLUmtWYUlvbXRjcFhiNWxxaXpsQ1M?oc=5",
-        "source": "Haber 7",
+        "title": "Trump'ın eski danışmanı John Bolton'a hapis cezası",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5kNE1QS2VJQi1zSHE5STRnNi1fNk9mSVlxaUNoa1c0bVdobXhuc0hON2lmWUVyak9tQURzOVdsQU8xLXVSVEVFZHlSemF6VDY5Z0l4UGxVRm1VVTRWWEHSAWNBVV95cUxQQVBtaHVOSUxBX0MycUh6SXNISWFCVEM0ZnFPN3kwUWMxN3ppb1lpa0JiLWdrby04RldGMDk4ZEVILVd1WjViV3Rnc1EzYVVaeVgxRnhFdVRhYnRuWDJnZExSMmM?oc=5",
+        "source": "BBC",
         "topic": "Dünya",
-        "seen": "2026-12-05T22:51+03:00"
+        "seen": "2026-12-04T23:56+03:00"
       },
       {
-        "title": "Devran dönünce tüm borçları reddetmişlerdi: Türkiye'nin iki komşusu birbirine girdi",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLVpha1Q4VXZjZGV0ZDNqR093WFdwOUJHTW1mQXFKUEsyNWpqNWdIY0ZlWW9yMHBmdEN0Wmg3ZzlGZlhWMFRheHFKZkZkekdnM1JfSGVSVFBualR3dVVNcm1LeWVVMmtHNHFQc05IMm1aTVNpRjUzSzVTb0JNbFVqWkdzcjEtaF9STG9ScVFELXQydU55eUZKTWNrVDYwZzk5bTdJMjhaaUE1eDJ2OE5VX2pOZXk0dw?oc=5",
+        "title": "Hakan Fidan, İran-ABD nükleer görüşmelerini değerlendirdi | Ortadoğu Haberleri",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUEFWZXZBSUh1OEtrVXg5UmVYbTZIa3pLZzRleEp3UFZuMkM3RzlFMEdyeW4xb01XV2dzQVVfTVVIQV9NdmNFOXEyWEg4ZEowWUM3eC1vd0VncG9PbGFheloyMWNjaHBWODgtRkx5LUxuOWNZOFhmT2U0NVhOVjhrVXY0b2NyQ0J5U01hU1VIcG9VVEUtRzRyaHlCUEM?oc=5",
+        "source": "Yeni Şafak",
+        "topic": "Dünya",
+        "seen": "2026-12-05T22:05+03:00"
+      },
+      {
+        "title": "Noel'i kutlarken üzerlerine İHA düştü",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5fdmp3cUxMckRRZnZCNXpIa1RBcVQ2aEZfdnlvNDVuc1ducXFmNXV6bWFYQ1RtcEdrT0pMeGE0TWdTblRaeWhsZzNqY3BKN2Rwb0habzJmb1BwV2dNczdLWW1mWElMbnlQZ1VLaXNDSVdOeTJIaHh3cUlR0gF_QVVfeXFMTWIzclZKUmZHRGxEWlpWekhYV0wwUWtneFUxOVQ5ZUZzVVE3OEVCbGViTlUwbWZLUDBzcU5wenJHTkVkM1hUQXM1ampMRVlmQmV2RXZoeFZMcmhqUGZrU08yRkhwSUs3WDVZMDNjYUxLMWRCQkVTazhhSjhOUTJ4Zw?oc=5",
         "source": "Sözcü Gazetesi",
         "topic": "Dünya",
-        "seen": "2026-12-05T12:50+03:00"
-      },
-      {
-        "title": "Pakistan'da terör saldırısı! Madenciler rehin alındı",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdWF2b2RaNE16dENWWklxVkluc2tBSTlOVzZidWk3N2lvNzFZS3lMQi1uYU9MVlR4Ni1GQmV5LTM4bHZ3dXN3UV9NalZNakMxa0lUd2pGdGRtbEJsOVRnV3pkc3FQSHNObVU3TS1JOEthajJyZzRPQWRKNGNtVkVlOVlsZUNMXzRHWUNCNElfNDRMdEk2TFdFSFBoemdpRGZxUHRKMFQtTQ?oc=5",
-        "source": "Hürriyet",
-        "topic": "Dünya",
-        "seen": "2026-12-05T11:00+03:00"
+        "seen": "2026-12-05T16:59+03:00"
       }
     ],
     "hits": 7,
