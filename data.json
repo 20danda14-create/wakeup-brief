@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-07T14:21+03:00",
+  "updated": "2026-12-08T03:44+03:00",
   "haber": [
+    {
+      "id": 6545,
+      "title": "Kızılay ve AKM İstasyonlarında Geçici Giriş ve Çıkış Düzenlemesi",
+      "link": "https://www.ego.gov.tr/tr/haber/6545/kizilay-ve-akm-istasyonlarinda-gecici-giris-ve-cikis-duzenlemesi",
+      "date": "2026-12-07"
+    },
+    {
+      "id": 6544,
+      "title": "30 KASIM – 6 ARALIK 2026 HAFTALIK ÖZET",
+      "link": "https://www.ego.gov.tr/tr/haber/6544/30-kasim-6-aralik-2026-haftalik-ozet",
+      "date": "2026-12-07"
+    },
     {
       "id": 6543,
       "title": "361 Numaralı Otobüs Hattı Normal Güzergâhına Döndü",
@@ -36,77 +48,100 @@
       "title": "351 VE 358 NUMARALI OTOBÜS HATLARINDA GEÇİCİ GÜZERGÂH DEĞİŞİKLİĞİ",
       "link": "https://www.ego.gov.tr/tr/haber/6538/351-ve-358-numarali-otobus-hatlarinda-gecici-guzergah-degisikligi",
       "date": "2026-12-03"
-    },
-    {
-      "id": 6537,
-      "title": "BAŞKENT’TE TOPLU ULAŞIMDA ENGELLER KALKIYOR",
-      "link": "https://www.ego.gov.tr/tr/haber/6537/baskentte-toplu-ulasimda-engeller-kalkiyor",
-      "date": "2026-12-02"
-    },
-    {
-      "id": 6536,
-      "title": "BAĞLUM’DAN OVACIK’A YENİ OTOBÜS HATTI",
-      "link": "https://www.ego.gov.tr/tr/haber/6536/baglumdan-ovacika-yeni-otobus-hatti",
-      "date": "2026-12-01"
     }
   ],
   "news": [
     {
-      "title": "Ekrem İmamoğlu'na ikinci diploma soruşturmasında 3 kişi ifadeye çağrıldı",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVzBXSXlqODVZS05qRnd5aGk0SmVHQ1VYSlRNNHhhWnFEejkwTzZSM3phOTZqYU1QRDVDRDd6LUNxZVVDcGR3LXFuVjNyR0lEczdNaTFRdm8wNjJwNElCaDhGS2ZIZWVaWjlTOGFob25YWkRWdkZUZWVqWi0wMGtkb1Q2WEVoZlRKSmh5TmFvWWVsUzNySU1ZS093TFY2bkVwc09OaUtXbm1PZV9kUVFF0gG0AUFVX3lxTE5YYmZoVXFLTnYwemVlWFNwRWZJTjJ2SnlLdTQ2RzYyRGRvR0hCT3QzQzFYQVliQ1NjZUJWbHZMejNpcjViNWJVTG9sdGNtSWw3c3Z5SVB1dVFmNGI2M3R3Rmx4NnhVTGViTHI4OXk5X01LQndXbFZQSmN6NGpSb1lqYWdkWXpJMXFqd01uS3JEcktkUWNfckdUMWtSSUNtVFpsYUttdDNzU0lVQ0RmYzNZQ2hzSg?oc=5",
-      "source": "NTV Haber",
+      "title": "Taşımalı Eğitime Ara Verilmesi Basın Duyurusu",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5jYTh6eDduN3hrdkQ2SXFNT2hOa3c0WC1tSTRMQ01rVzJ5WV9GYVZEbXJtZ1YtMHplVjFjWjVid2J1dkdGOW1KbHdNTnB5bnl4WldrSmM0YVlTcmJGb2JvYW5PUlZXZUdCaXJmTnRtX3lhTmdCR2xDLXE3Uk4?oc=5",
+      "source": "KOCAELİ VALİLİĞİ",
       "tag": "Türkiye",
-      "published": "2026-12-07T13:24+03:00"
+      "published": "2026-12-07T21:47+03:00"
     },
     {
-      "title": "İsrail'de tarihi an! Netanyahu için yolun sonu: Koalisyon hükümeti kuruldu",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQN3VoNnBYV0RMNXBVaXl3TXdLTF9Fc3lwNzg2dEI4T2tzZFd3eGhiaTlBR3daZDhDTnBMQ2E4TVhOdDRRYi1VSGNieWZMQm9ZZ3k3NVhWcnhwbHBrX2JERUVuT0VFU0FLOHUyNWJsb1Fqd2dKaVNYUld5YVlkRzkwNG9ZV1B5dklsX0pKdW4zazFBR3JlTEdGWC1LVkg5SWNkcUNWcHN1eHozMXlIYjZHbHJRNDg?oc=5",
-      "source": "Hürriyet",
-      "tag": "Türkiye",
-      "published": "2026-12-07T08:56+03:00"
-    },
-    {
-      "title": "İstanbul'da kar bastırdı: 3 ilçede eğitime ara verildi! Donduran soğuklar geldi: İşte okulların tatil edildiği iller | Kar yağışı için beklenen saat açıklandı",
+      "title": "İstanbul'da kar alarmı! Yarın okullar tatil olacak mı? Vali Davut Gül'den açıklama geldi",
       "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOOTFaU2dxUkpXbkRFWWdLc1ZQdDNjMUp3cnZXcnJ2SW5lN1BrSkJ5d2ZyOVB4dm4wbDlDU0tZOVJvWHk4NV9SWmdKUHZyY0EyVjEway1VeGRNcXdZQXNsRUxtMndmOFpZVlBHbTliQjBEWi1UWU5YdGVFNmxsenJJY0ViN3RVNHBzaEtZWUMxTjc0ZmFpbWR3blp5eC1IdnFqcnZnM3AwMkVFZDR6VTBXTEtQa2JKaW9hSUgwUVE3eVNfSnZDbXhKeTJaWnl3ZXdja2NnN1lVYnhERGJ6bkhfZHhKVVRmdFN5WUtobTdIcEtRdXJSdFZCSVNRNlU2NzVNc04wWjZJNDA?oc=5",
       "source": "Hürriyet",
       "tag": "Türkiye",
-      "published": "2026-12-07T13:59+03:00"
+      "published": "2026-12-08T03:34+03:00"
     },
     {
-      "title": "Çekmeköy'deki skandal görüntüler sonrası emniyet harekete geçti! Polisi darbeden şahıs böyle yakalandı",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRGRqbU9xNmtEZXNfaVI1eXlSN0FRS2d6ZTR0TWtFM1ptcDNVZ3hHQWNVMWtMbDNSQkh2Wi1PTHlMdHNvZW5RMy1IdDNkakNydVEzQk1OLXItUDM3ckpXbk5ELTNtMzIzc2RhLXU3c014R09BeE9VQ1JHREhIVE1yOEZRZHVWYk9CZU12M0U5ZE9Vdl8tVnhUN0M5YlhZbFNGNkdvRVJoYklUdEZJQmxhY01NT2hvN3ZTMmlULWJKOVNldw?oc=5",
-      "source": "Sözcü Gazetesi",
+      "title": "Son Dakika... Bartın'da maden ocağında patlama! Mahsur kalan 46 madenci tahliye edildi",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRTB2MmRRaFJDUW0zeVZsMVJtQlZORlVXZnlJQkh2V3BsVkU2M3NZSVRQcEtsQVFocl9zT1ZmZXQxZXBmUXp1Yjd2bExrQnFLUzBZNWdFTGJDajVKZ3JqN0JWYVZFWnRrUEVHQTlPUnE5ZmFFOHBlRzhlQlBxV21XWC1XRzBldnRtMzNnWWpzV0hnZE9UdFpiVEpWenVUSWtkYTI3bVh6WnRLdjdoSXlIVzFtYUg4QQ?oc=5",
+      "source": "Cumhuriyet",
       "tag": "Türkiye",
-      "published": "2026-12-07T12:15+03:00"
+      "published": "2026-12-07T19:43+03:00"
     },
     {
-      "title": "Araç kiralamalarına yönelik kapsamlı düzenlemeler",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdTZ3eExiYkFiNEtzS3lBS193Wkx6RlpfQUt3UDluZ1FWSmtvNUZjREhzcFlQa0Zwakg4b1U4TVF0Wk1KdGt2LVB3SFNLY3FaZm00ZEdiRnRRcjMyQTBrTC0tRzdzYU1Pb1J0bUpwVHpwUEFnQU95M1NMUGZ0eDNLaUFpMkNOUlI3YWtyWW93?oc=5",
-      "source": "Bloomberght",
+      "title": "İçişleri Bakanlığı duyurdu: AKP'li belediye başkanı Hüseyin Özçelik görevden uzaklaştırıldı",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNTE2dFlKQmNpUjYzUVVPRUtrWkZfRVJEOEQwVkt6SVM3QWNHa19YMW1PTkFUT09jdS0tRE1NVHlsQ3ZfSVhfUWZTLXhvMkdUWmFvMF9ZaERJaG5fa2NqOF85T3NwMWFsY2MyTjZFbU9FTENtLWNEWE9uUEtvbGwyVnB0Njc5cUFRVGprdG91XzZDcFAwTXNOTWFna25WZkktQWZraV9rMzYzSkQzRURvUWpra3E0bTFxZF9ZUkJDc09POWRjOW1lU1Q0ZWtSZXZmSUE?oc=5",
+      "source": "Cumhuriyet",
       "tag": "Türkiye",
-      "published": "2026-12-07T10:05+03:00"
+      "published": "2026-12-07T23:33+03:00"
+    },
+    {
+      "title": "Özgür Özel'den cezaevi ziyareti görüntülerinin servis edilmesine: 'Olacak iş değil, büyük bir rezalet'",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNT3c0NFVvSlUzSm51T0R0b01sTkdkX3NGVnZqU0t4TThZZ1l4WGhZNW11RkN5UHl1YzRoZmlqdzk5TWxhY2FwcWJHYUktcDBXYVIzRWdCYVlpSy00NUNGZ2hONW80T3VvRmNVdHZpUGtIVFVEMVZIbENzQlc1VVNUampQTDFZRXlfdEhOeGJJVUt4VjJGelZYZ1NjQmd1SW9wenFfT1JmSW9kd29nc3VuVjNQZlh2T3NQakducl84N1lsWjFQV1ZCSW5xT2dITmVlUjdSdTlWd3FDY3lq?oc=5",
+      "source": "Cumhuriyet",
+      "tag": "Türkiye",
+      "published": "2026-12-07T14:51+03:00"
     }
   ],
   "markets": {
     "usd": {
-      "v": 50.997,
+      "v": 51.021,
       "src": "api.frankfurter.app",
-      "t": "2026-12-07T14:21+03:00"
+      "t": "2026-12-08T03:44+03:00"
     },
     "eur": {
-      "v": 55.082,
+      "v": 55.4345,
       "src": "api.frankfurter.app",
-      "t": "2026-12-07T14:21+03:00"
+      "t": "2026-12-08T03:44+03:00"
     },
     "bist": {
-      "v": 10755.75,
+      "v": 10692.37,
       "src": "Yahoo Finance",
-      "t": "2026-12-07T14:21+03:00"
+      "t": "2026-12-08T03:44+03:00"
     }
   },
   "world": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "items": [
+      {
+        "title": "İran: Ne savaş ne barış durumu sürdürülemez",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdWlJX3p1MTZBVWxMNExjTWlQUzBhWG5JSHJBX1FJTzJ6UFJtRDJGRkIwZFFlYmNTbDFDUDJlVUxuZlkyeWc0Z1BOQUUtaGdpX0lseDNURUFSay1oaUxMMUFyX1ZYdDhoOF9Xa3Frb1BvUmVDWDZ2eDRvUENHMVZiUEo2WEc?oc=5",
+        "source": "Bloomberght",
+        "topic": "Dünya",
+        "seen": "2026-12-08T00:30+03:00"
+      },
+      {
+        "title": "İsrail başbakanlığına hazırlanan Eisenkot, Türkiye için neler söyledi?",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORVlhNFl1VEFwZFJDUUNtRjlBYVpPRkpXQmtITjN6ZlNfUF91ZXo5dmRFTllEQl9Razl6ZlhwQ09uNzZ0cnpNdW9CdmpCT3hhbkFEVVc0NVV1TXFRa2FiSmdIZUQ5WTlsTTloMm5mQzJHZWJkdmZiemgzUEE4QXVuR0dKRG1PTVdqQmtKRzRvbnJ6NXJaWWktMUt3c0VrX1BiM00tMGdoVTNkblE?oc=5",
+        "source": "Euronews.com",
+        "topic": "Dünya",
+        "seen": "2026-12-07T17:51+03:00"
+      },
+      {
+        "title": "AfD'li başbakan ihtimali Almanya'da tansiyonu yükseltti: Kritik oylama yarın",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcXJHQU00RXlwRVRSX01nM3NOSkgyMU9NS1Y3Tk5ZbVpIa1lWNmYzbmVQdUZFc2pPbUI2RGRFd3NUbHN0REFIVmo2OURZcmdwbFFnbkZvbTFKNWtVcE9ITEE3MWg0TC1CZ3c4TWp4M3BCS3lWSGFHVjRHUzc2eHowQ3hVRklkbE40OWF0cUpRUHIzdzNTVHljc2pOUFTSAZwBQVVfeXFMT0JXNlRwMGZ6RFYyNVJtYzgwdnN3bEozbnNtZUJCTDJkemFGUWJmTjFyY0NwVl84SmRfNmJSR0lIdTRtYmxGTlQ0T0VQMmlFQndnc2ZKT2V6T0xDVHZxaVVqTHRrQ21rb2NIaXFWZTBsVUhWclZKSGY3TEtqbHlpbHVsMEZlYjZHempvU24xdzl2cDZTRHNIbVJ2QVpz?oc=5",
+        "source": "DW.com",
+        "topic": "Dünya",
+        "seen": "2026-12-07T10:59+03:00"
+      },
+      {
+        "title": "Trump: Hükümet kapanırsa yurt dışındaki askerlerimizi çekmek zorunda kalacağız",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSlVxS0pVb01tQVY3dW9iaFFwM0RhX3ZLYjVPTkNEOTg1ZXRjcXFVUDhocG9TR0RqbklySy02eTlyWklnX0pGanhZRGRhOVlTbmhERC1LTDlBaWRUcVlwbXRvWHgtTjVzQklreXl3ZmdYVkx6eFpZRDk0UFR2b09DUE04cEVvYTc4bHZGYThfYk90Vk1UTzRTUWNoR2dFOW5BYlJTVkd2TW1KZW56ZUw4dHppYw?oc=5",
+        "source": "Bloomberght",
+        "topic": "Dünya",
+        "seen": "2026-12-07T22:15+03:00"
+      },
+      {
+        "title": "Fransa'da seçim anketi: Faşist Le Pen açık farkla birinci",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUEhLQ0dTWGt4QlM0Z0c2WEIxOFFLR3psYk9WczhqcTBPRy1ocm9OcUg3Z1plR2cyaF9VendtNTRrc0RwNTQtb0tzTVl0MkhaOXZfc1JNYktVdlRXUE82TzNVUWptejFXdHFmcDB6YXB1eUstaVFNUXAwSmxra2h4enVpNjNPN2x4d1BuUURIckRRQzZ6R2hB?oc=5",
+        "source": "BirGün Gazetesi",
+        "topic": "Dünya",
+        "seen": "2026-12-07T11:49+03:00"
+      },
       {
         "title": "ABD ordusu kabul etti. Hürmüz'de F-16'yı dost ateşi düşürdü",
         "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTlpzTXd3U2Y3cTJqTGNEa25UcjRObEJ5TEVvT2l2aUJENmtTcGJKaW5ySHl5ZHUwY2Z6d01paHFTMDh5QXBZRk9sSkVUalhXODM2QVdEVUp0ejlad21GMjA0Q2ZhcUMyZWdRc1Jtbl9rNS1HUWZZMWhYQmtFRU1CbVNGbjNDaFVPaXZKYkE0djctVEk0NVhnUtIBngFBVV95cUxNamNnMl9MTkR5cERoUVBNWjU0bl85RGxGN3E0TkFZWTJSNXY2dnJqZ3NUWDZOaGtvNHVnSlBmeklFeHFsa01SSEVFWG11YXh0R0lCYmtwa01CcGU0djdlR1l5dzAxcWVmTTh1OEthdU1HZGNPOWkxUnd2Qmx4YmlhYkRmcVgwT1lmY1FCcnd1V3pTVjFHWUc2QTB4SFRBUQ?oc=5",
@@ -115,46 +150,11 @@
         "seen": "2026-12-07T05:44+03:00"
       },
       {
-        "title": "İsrail'de Eisenkot, Netanyahu dönemini sonlandıracak koalisyon hükümetini kurduğunu duyurdu",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPLW5RSGJaRGlJQU0wVHRPZnhMU3Nra2thdUE1REhKWDN4Q2w4ZmhqaUlWbUhIZEpteU9BZWZpRGE1NXYtem16SEJGWEJUM2Q4M3hfYmpWNmVybGVoWTF3dDdpWUR4ZHVpS3IxdDcydGR2bXl2LTA5V3RVUEZSM1ZjOElsVlp5NURLWXdEbm96UU4zVGJaTEZqVERQTVBGNl9SSzczZnh1UkptQUNvX0YtT3lKOWJzNnVqVzRVNTk5NW5LZw?oc=5",
-        "source": "Anadolu Ajansı",
-        "topic": "Dünya",
-        "seen": "2026-12-06T23:45+03:00"
-      },
-      {
-        "title": "Almanya'da dış istihbaratın Ukrayna hazırlığı iddiası ve iç istihbaratın \"Noviçok\" uyarısı gündemde",
-        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQOXVzem9yZzdtV0Y0OHowdURXbEVVZXZMT2hJN0tORW1yeGRJWS1DM2QxbWVzUFhTYVBuTFo1bkZmRWJqN3BER0hkd1ExazZyQllMRUFjSmt5WFZEU2JxdGlfUGQwbUZRWUx4WTY2RVN1VHNkc21UTmpKOHVvVjJrVjNNU2ZzM1IzcWtFbU9CMkkyNUZWM2NVamFsNWhGOGpZSlBhTE9lOVNWTm9HbjJiNnNuQlRCMnE3U0NucWVkRHJCRWRrdlZseUNKLWJVWF8xSEFv?oc=5",
-        "source": "Habertürk",
-        "topic": "Dünya",
-        "seen": "2026-12-07T11:44+03:00"
-      },
-      {
-        "title": "12 yıllık sır perdesi: Malezya'nın 227 yolculu kayıp uçağı yeniden aranacak!",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPa1c4WWt2emJNNk9uUzhqSDA0QTE0QklMVWNFbWZDbjl1MnNaX090S1VHVTBWNVdKRVk5QmNoYmhWSTZxU0h4dDVTYVRia0poSEVpOERMeGhHM19DcnZwQU15amJNNlZVT3VXQ250cGpvY0hrMXFodFp4dlgxUWtDaWdCN0hnWkxVY2M0OXJycV90dHlCajZqRVZzeDBKQ3RLUWVYNW9JZVJ5VXY2WkMwalRmSV85bXhyWkE?oc=5",
-        "source": "Cumhuriyet",
-        "topic": "Dünya",
-        "seen": "2026-12-07T10:39+03:00"
-      },
-      {
-        "title": "İran, ABD'nin düşen F-16 uçağının pilotunu kurtarmada kullanılan İDA'yı ele geçirdiğini duyurdu",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZ2RGSURXV2lETVQ0VHhWenB4eU15ZUZEN0dyTU1NUUZ2UWdlV091NWcxM21QQVE5bk4xSV9NX255Q1lQU1NjWmh3N3BLS3YyV3U3eUJ5Y19HcTNfT1VFdWYyMnI4ZktncEtHNFA2a2tpcU1VUkY2aVRib202YnBNZ2F6dHBBMTVCcDZfdGM0ZHRfMWZpUFJjUnRTaFNMMnVHdjdsZFA1bVhLZ1N2NWZTUmV4LTBQeDY0NGxvU2xLQnN6Y2NPeHFnbdIBzgFBVV95cUxOQkVEbGs4QjNMUVpwNUlxVUR3OFZvdnkxQTJ1M1k3b1hQTnoyMnljMmtsNTljcDhWV0t2MlZRbkhZbjRPMmotM0p3Vmhic3ItSU5DX3ByaGx1b0hsdkdJdUFxMTFuWG5FRWtkRFA4aU1UemZRSnRZUXptYmxFcHpobVM0S3dSNDBmelJDTGFHUnhodTZnekNxdVN2Qy1jNml5bG1BRUpQemN2RkVlRUYyX1NMTVptYzFCMlRRYTFLcnFGaVRKX0VyV2ZaQjBhQQ?oc=5",
-        "source": "NTV Haber",
-        "topic": "Dünya",
-        "seen": "2026-12-06T18:31+03:00"
-      },
-      {
-        "title": "Suudi Arabistan'ın başkentinde gökdelen hedef alındı",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOc3dRWnJUMzJEb25RLU8xUHV6akp2MnJuODBoZ3ZjekxkaVlTQm5YWHVfR0RLM1dUOGFMUDJOVl9wWVZKR2hCNnlIZmQxc3pzdWliV3VLeUNaNU9FVl84WVV3YkZmc0FGTDhHeEFzSHVnMHRkZmxvRDhxRzZPY1BvaFhpeUllNldaa2VIamxR?oc=5",
+        "title": "Hava yolu şirketinin tamamını satın almak için 2,5 milyar euro teklif ettiler",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM094bGZrWGdtbngzM2ljdlAzc19CYlVHUzdoWWt3SkFhLXYwaktwRFlqQW9QSERKQjhReUNyUjBQbmhMcHRYM0JhY2Z1OHJMVXBRMmVRZEs3N1MzUDBJOVFfMHItc0hteEdvVnRtS3V4UnN6UGZncV9yY0pDQkdsdWNPTVJKRDhqcFJwRWJBTGYxSDlZT0QtTmF5QlNseTRDUEx6TUpTNVNNX3lkZ2Zv?oc=5",
         "source": "Sözcü Gazetesi",
         "topic": "Dünya",
-        "seen": "2026-12-06T19:20+03:00"
-      },
-      {
-        "title": "Dünyanın en büyük 100 savunma şirketi arasında 5 Türk firması!",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX0p1eWtRZWprUVhNOTY5c0NzNDlQaTBXenI5TEhqcEY5NEVGN2tIa0dCMUN6TjJ1M0tLZTM4NFNscHNUazJJNTBQb3gyQ1cwTi1FZFZ2Rk5WTkFjdjV5RC1VZTVjeDZDRU9XZmhSMEpEUXhuVTh6WmtJVDh5czQ5LTBCRmFuYXVHQWFTNEdITm91QWFPajNlY1Fn?oc=5",
-        "source": "Sözcü Gazetesi",
-        "topic": "Dünya",
-        "seen": "2026-12-07T13:00+03:00"
+        "seen": "2026-12-08T00:15+03:00"
       }
     ],
     "hits": 7,
