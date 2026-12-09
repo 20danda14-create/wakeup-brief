@@ -1,6 +1,42 @@
 {
-  "updated": "2026-12-09T10:12+03:00",
+  "updated": "2026-12-10T01:31+03:00",
   "haber": [
+    {
+      "id": 6554,
+      "title": "METRO SEFERLERİ NORMAL İŞLETME DÜZENİNE DÖNDÜ",
+      "link": "https://www.ego.gov.tr/tr/haber/6554/metro-seferleri-normal-isletme-duzenine-dondu",
+      "date": "2026-12-09"
+    },
+    {
+      "id": 6553,
+      "title": "Kızılay–MTA Arasında Alternatif Otobüs İşletmesi",
+      "link": "https://www.ego.gov.tr/tr/haber/6553/kizilaymta-arasinda-alternatif-otobus-isletmesi",
+      "date": "2026-12-09"
+    },
+    {
+      "id": 6552,
+      "title": "355, 374 VE 389 NUMARALI OTOBÜS HATLARI NORMAL GÜZERGÂHLARINA DÖNDÜ",
+      "link": "https://www.ego.gov.tr/tr/haber/6552/355-374-ve-389-numarali-otobus-hatlari-normal-guzergahlarina-dondu",
+      "date": "2026-12-09"
+    },
+    {
+      "id": 6551,
+      "title": "351 NUMARALI OTOBÜS HATTI NORMAL GÜZERGÂHINA DÖNDÜ",
+      "link": "https://www.ego.gov.tr/tr/haber/6551/351-numarali-otobus-hatti-normal-guzergahina-dondu",
+      "date": "2026-12-09"
+    },
+    {
+      "id": 6550,
+      "title": "351 NUMARALI OTOBÜS HATTINDA GEÇİCİ GÜZERGÂH DEĞİŞİKLİĞİ",
+      "link": "https://www.ego.gov.tr/tr/haber/6550/351-numarali-otobus-hattinda-gecici-guzergah-degisikligi",
+      "date": "2026-12-09"
+    },
+    {
+      "id": 6549,
+      "title": "413 NUMARALI OTOBÜS HATTINDA GEÇİCİ GÜZERGÂH DEĞİŞİKLİĞİ",
+      "link": "https://www.ego.gov.tr/tr/haber/6549/413-numarali-otobus-hattinda-gecici-guzergah-degisikligi",
+      "date": "2026-12-09"
+    },
     {
       "id": 6548,
       "title": "355, 374 VE 389 NUMARALI OTOBÜS HATLARINDA GEÇİCİ GÜZERGÂH DEĞİŞİKLİĞİ",
@@ -12,149 +48,113 @@
       "title": "351 VE 358 NUMARALI OTOBÜS HATLARI NORMAL GÜZERGÂHLARINA DÖNDÜ",
       "link": "https://www.ego.gov.tr/tr/haber/6547/351-ve-358-numarali-otobus-hatlari-normal-guzergahlarina-dondu",
       "date": "2026-12-08"
-    },
-    {
-      "id": 6546,
-      "title": "351 VE 358 NUMARALI OTOBÜS HATLARINDA GEÇİCİ GÜZERGÂH DEĞİŞİKLİĞİ",
-      "link": "https://www.ego.gov.tr/tr/haber/6546/351-ve-358-numarali-otobus-hatlarinda-gecici-guzergah-degisikligi",
-      "date": "2026-12-08"
-    },
-    {
-      "id": 6545,
-      "title": "Kızılay ve AKM İstasyonlarında Geçici Giriş ve Çıkış Düzenlemesi",
-      "link": "https://www.ego.gov.tr/tr/haber/6545/kizilay-ve-akm-istasyonlarinda-gecici-giris-ve-cikis-duzenlemesi",
-      "date": "2026-12-07"
-    },
-    {
-      "id": 6544,
-      "title": "30 KASIM – 6 ARALIK 2026 HAFTALIK ÖZET",
-      "link": "https://www.ego.gov.tr/tr/haber/6544/30-kasim-6-aralik-2026-haftalik-ozet",
-      "date": "2026-12-07"
-    },
-    {
-      "id": 6543,
-      "title": "361 Numaralı Otobüs Hattı Normal Güzergâhına Döndü",
-      "link": "https://www.ego.gov.tr/tr/haber/6543/361-numarali-otobus-hatti-normal-guzergahina-dondu",
-      "date": "2026-12-05"
-    },
-    {
-      "id": 6542,
-      "title": "361 Numaralı Otobüs Hattında Geçici Güzergâh Değişikliği",
-      "link": "https://www.ego.gov.tr/tr/haber/6542/361-numarali-otobus-hattinda-gecici-guzergah-degisikligi",
-      "date": "2026-12-05"
-    },
-    {
-      "id": 6541,
-      "title": "351 ve 358 Numaralı Otobüs Hatları Normal Güzergâhlarına Döndü",
-      "link": "https://www.ego.gov.tr/tr/haber/6541/351-ve-358-numarali-otobus-hatlari-normal-guzergahlarina-dondu",
-      "date": "2026-12-03"
     }
   ],
   "news": [
     {
-      "title": "Son dakika... Bakan Işıkhan'dan asgari ücret toplantısı öncesi kritik açıklama",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaG5PMF93WEZwbFBkR1ZwVXRXWmxHU2haUjhoRWpHSUhYNXRaaGVZX0pKN0s3eFZlRWFUejEtaGRlcW5nTUhYOUVMSUV4S1NXZEY1bHNCbndpT1VJRHdwaWdESXF1Sy1Td1hEYUF6MWhfTkZzdFdYSjBVcXBZSVZwb0NGTEhNdVh1dkZabld3WTgxcEUyOWQwNFA4WGtZTjJsTG13RWFHVnFQbmsx?oc=5",
+      "title": "Bekir Bozdağ paylaşımlarına soruşturma; 69 hesaba erişim engeli",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9OTmJWSnZsMy1jSGNnOXFpdFhEVERYUGRZOUg0T2pxbkEzbUlqWEJNRGMwQW1fSXJFZ3BjOS1TRjJPS0NCQV93U3RWWmx3OUh5b0JzM0VrVzdfdFpabkpTc1VXeVNzUy02Rkl5cUF5QmFTRjl5Q3ZidEsxbw?oc=5",
       "source": "Sözcü Gazetesi",
       "tag": "Türkiye",
-      "published": "2026-12-08T11:05+03:00"
+      "published": "2026-12-09T20:22+03:00"
     },
     {
-      "title": "Eski Bakan ve AK Parti Şanlıurfa Milletvekili Bekir Bozdağ vefat etti",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSUNyVnhEOVhPUm4tOWZhTjJiNHE5ajdUUTNmcGV2RE5sd1dpemgtem44WXJzRjVFcFlFNVdlY2dtTzVraDdYTE5IdEN0cmNURVNzU0ItNVVHVG16OGR3SXBVRi1wRnJrZWl2YmlocGZmU21jbUlJV1BSbGltOThfU1l1bENvaTB2MUx1Sy1VSmFKRVdWWml0WTQ5dHBzUzBESWE1amdQQkFwbVlfeEE?oc=5",
-      "source": "Anadolu Ajansı",
+      "title": "CHP'de genel merkez ve muhaliflerin kurultay hesapları ne?",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvaERJREQ0MmFxSGVhQVBxbmFrYUVaTFVyME8xTnhsbE9HeVZDTGJ6dEotOVhua2h5alRxd3JyQ2p0RTlWTktfZ0VJWGRLcnRtNjlaWFo3RldQeWhRb3fSAWNBVV95cUxPUkRVS2hYNFdHQVRFR3REejFjN0VvenRIR1k1elBoQVdndXR0cDA2RzFXNUtwcmJQWWkxLTY2YkV0RVhoVUdGX3VPYm03WGV4SjBCUzR5MnNNQk5JUTdfZ0pkSjA?oc=5",
+      "source": "BBC",
       "tag": "Türkiye",
-      "published": "2026-12-08T19:02+03:00"
+      "published": "2026-12-09T15:02+03:00"
     },
     {
-      "title": "İstanbul'da kar yağışında son durum... Kar kalınlığı 30 santimetreyi aştı! Birçok ilde okullar tatil edildi! İstanbul'da kar nedeniyle okullar tatil mi?",
-      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQZENpcjNqdmlaYXF2QlQ0SlFUc1B3My1GUFhoNEcwckdSOHpDT0ZPVEYybnhKWlNBMWRlekJUaFIwR2IxcE5kWEZMVlp4RFc2WWJVTVZyT09mZmFIUWFuQ2hGc3JibDFmbUliMDFNd19TdU9fYU5KazJqcXFGMXA4OWFaTmJ1SnNEMklyNDlDaWFuOGdSbUxaczAtRkdGejRST0ZDVTl0UG8tWFZNZ2N4X3d6Wk1NTFlobUhBZ3N6TGMxYUlTSmw2WkdmZXYtcl9ULWFucEdRNE5tT2pZVTdudGxNY01ZazZpUmt3RU5uV25KT3RlWHk3Q0VrTWQtb1o5Ry03aC1LSQ?oc=5",
-      "source": "Hürriyet",
+      "title": "BUGÜN KANDİL Mİ, NE KANDİLİ? Regaip Kandili ne zaman? Üç aylar başlangıcı: Regaip Kandili orucu ne zaman tutulur?",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQWjZWZzRYdXpXSHRUM0liQUE3NTBxQUc2OGxyd09UeXNoRDlUT05nRW5LWF9aVEJEVUtNZHFCOFE3dWYtVi1fSjZzWV9sOW12TjBsZ1EzMDRsaXpXV3gtaEJFR1ktSGhaM2xsamMyOHhadWwtMDgzOHR6T2o3eUp6eFBqN0xwWENYRWd2YUZ5b29vMm9vSTJIOERHbUpTNW9RelFreE5HZUhFQUFHbnRoTENzaFIwam5kd1F2c0FvVTd3eXZKdEZIa3g1Y2c4dmt4UDYwal8wVFF0OHk4QlVFcGdOV3ZYN1Z1anB3d01tRzdYZm8?oc=5",
+      "source": "CNN Türk",
       "tag": "Türkiye",
-      "published": "2026-12-09T01:51+03:00"
+      "published": "2026-12-10T00:04+03:00"
     },
     {
-      "title": "Çağla Tuğaltay cinayetinde yeni gelişme: 5 gözaltı",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZm9ldXNiUmRaQmphZkpGU1NvbEVnTnB3X1phVUo3dFZaVUhaUWtZU3o0N0Z4dUpMcWhjazVGczY1eUZURDhYNlZtNXk1eGRtT29qUkpPakxONGVpOVcyYVZzU3FSemxEdVQta210UUR6djZGMUMxdmVuVzJyMUNZSGd3NUJZVVdxX1E?oc=5",
-      "source": "Sözcü Gazetesi",
+      "title": "İstanbul'dan 3,5 saat süren yol 2 saate düşecek",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSGRZeVdIdkF5ekl5UEgwVHdmdHBhRHpDeWZHR0JUcmRTTU1jaVlNZ19xQ1JIMFhKM0ZPaER6RndaenpiZ1FjRzV1SXNpUko5alFzYkxKTFNaVFY3VXpxZDQtNzRsVkp1dlZPQ3JESHliZ0pPMjFtTFo5ME5mb3JrOWluSDdXZ3NjcFJpUGpBUkdyYXI2UFHSAZsBQVVfeXFMT1NmQ2J6bC1QdE43RHBYVmxEQ1V4eVRBb0JRd1ZUTjhqVW5ZdTB3NmFtTTJIamkxQmZCdXRUTDJvWFFlN1Y3b2x0ZzllR2Zlcnc4OXZNUUVsNG5WaHZ3QndBallJSlRISW5Cd1FsQXY1OGdXakc1R3ZBc3ExZjU5T0RzM2hHSlFTTHRpU01IZ1Z2dWZpdGNUUnpoYVU?oc=5",
+      "source": "NTV Haber",
       "tag": "Türkiye",
-      "published": "2026-12-09T07:22+03:00"
+      "published": "2026-12-09T13:20+03:00"
     },
     {
-      "title": "Bartın'daki maden ocağı patlamasında 1 işçi hayatını kaybetti",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZlBYRURrNFc0MXRJWE1GdGdOR0tuUnB4UFR6bVUzazNxU1Q5elVxdlZQNEktZ0RWZm1uSzl5SHRuRnphaVI5ZmJfVld5VW42ejhRN3A3OW10RWFBbnNGVDVGUFFNYm9GakR5RVFJaW8zY3h0ZzB0d2ZMdm03ZkJ2MGI2eGRDS1AtaXhfRDhmV1N1QWE3MDBIbnpTS2lCdw?oc=5",
-      "source": "BirGün Gazetesi",
+      "title": "Işıkhan: Asgari ücrette rakam yok",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5PcWVMM0NiaTNMQkRkRERwLTU0WGdsM3BlNURxQWJHTVF6cGZhWWNFVm1tUmRFY0VsYkdMcEd2aVhNM0VPVUFGTFFYQTZKVnpSRWYyOXlsbXoyOVFOU1UxX25yOTZkRzdOTHV0R182V3NrOWJsQ3hn?oc=5",
+      "source": "Bloomberght",
       "tag": "Türkiye",
-      "published": "2026-12-08T11:42+03:00"
+      "published": "2026-12-09T12:57+03:00"
     }
   ],
   "markets": {
     "usd": {
-      "v": 51.036,
+      "v": 51.073,
       "src": "api.frankfurter.app",
-      "t": "2026-12-09T10:12+03:00"
+      "t": "2026-12-10T01:31+03:00"
     },
     "eur": {
-      "v": 55.3539,
+      "v": 55.5669,
       "src": "api.frankfurter.app",
-      "t": "2026-12-09T10:12+03:00"
+      "t": "2026-12-10T01:31+03:00"
     },
     "bist": {
-      "v": 10631.18,
+      "v": 10812.17,
       "src": "Yahoo Finance",
-      "t": "2026-12-09T10:12+03:00"
+      "t": "2026-12-10T01:31+03:00"
     }
   },
   "world": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "items": [
       {
-        "title": "Husilerin Riyad saldırısında Kingdom Centre Tower hasar gördü",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNU1c0eUEtcTVWYWtLM0dRYVVFU2FDSHA3WEthZGlTUDdza3hzVGxvakhXY0NLektlSUxvdl9YOEMwVklwcVFDYnUzNXYzR24xblBtNVNVbjVNdVY4ek9yX3pxTlMxUGxGbEo4M3NOdV9kMXpjU2hnNENRcjdETzdOYjZqYm9IUWlodU52MWpkNnd3eFRtdGRZOVpERk12Zw?oc=5",
-        "source": "Sözcü Gazetesi",
+        "title": "Ukrayna, Rusya'nın Taganrog kentini vurdu: 8 ölü | Dış Haberler",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONVhnVlZQV0lPclViM01ScHE5RGhLSTlnMXNPSnRaaU9XaVFtSC1OSV9uS0hLVE44RWlIMDFBaGJCVEtJUXBTc0xaSDZtMEpaVGZZa2tlSmo1RjduNFJFZGpCRUZwa21mUFFtUm9pU0NDai1Lak5fYnFGYTBpb2RkLXNGUjM1UW54azR4NEx2aw?oc=5",
+        "source": "Habertürk",
         "topic": "Dünya",
-        "seen": "2026-12-09T01:42+03:00"
+        "seen": "2026-12-09T22:20+03:00"
       },
       {
-        "title": "Saksonya-Anhalt: Almanya'da Nazilerden beri ilk kez aşırı sağcı başbakan seçildi",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbERyUmZkM0JLVzdfc0NZYU5fZC15RGs2ZDczb2lCUHo5ZUpFdEdCU2lETWRQUVdsTnl0MHYxRXRxSnc2WEh4STJMQjVGOE13dEpsUmlFLWp6TXNnVmJ2OWhQME5jUGpPNWlnTGFhbi1GQkRNU3p4S1VzOGxFOThrVW1pNGJOVWVtWFNJeF9aMjhYYlo2amt1MF9LUkN3NmhIUWc0Ql82aWhPNkJXOURwTNIBsAFBVV95cUxQNms2dll0Vml0eDJKaWJpMWNsZEhOa0RVNlNBblR4THlGeHlfcm9maE9mOE5RcFVFdjNjMVlQd0ZfdjVWZ0I5a0djbkR3SEpTUnZjOHlHVXhpeUpKVDVKcmdHWEl5NlVCa2RhVUZtd3hyZzFOMHRtWS1wTDRQaFhxbWE2ZWpNRkRnb3U3aTAzc19tcy1BeFVMRGVlNnlYamxlMDF1ZzlPSi03bDVGTjdfRw?oc=5",
+        "title": "İran duyurdu: Hürmüz Boğazı'nda 2 tankerde şiddetli patlama | Dış Haberler",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdlc5amdrc3owQUFqaDh3ekxaRjlrR0RPQ2JXbjExc0dVSFdnazhZd1ZuSm1rN2p2UllzdUxHQV81cjhNcHNIZTVuMGJBSTFKQWl0djVDVEFxVGp5Mzd5cE1VMW80YkpEdWU1MWdLSUMwa05UeWdrR0N2WXV6VkprdnVUQmtMajBlSHNzUnpYZHFkemlMOXhod0FNb2UtcWs?oc=5",
+        "source": "Habertürk",
+        "topic": "Dünya",
+        "seen": "2026-12-09T21:07+03:00"
+      },
+      {
+        "title": "Almanya'da Türk toplumu ile Müslüman ve Yahudi cemaatleri AfD'li başbakana tepki gösterdi",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR29RdGVqUDJiTzU3NUZSV3BTdW41QVdzaktQc0JjdFBtNXlqQnlWU2VfbjBGTGdfNFo3blJVTjVHeFp4cGhSV2NwME1QRUJwMkdvbHNZVVlmeTBiempnbGdsNkhSNnlsQXI2aDBLdUZtbmNPMndlNXNZNE5SV1lzNjlkb1dMcGVQODVSVnZCLUpkZHpHX0g1RnliX0tjaHgtVkZNYU0zOHAwcWhiZEF0aTV4NGRPUdIBtgFBVV95cUxPMHJoYjVFLS15bEo3UmFwdzJ0U2UyY3lFakVWMkVVZ1piNnQyZDBTTTE2SHN5dkhiWTR0QnY2aWRBdURrX2NVSnBQakRmX18yODFfWUpaLVJSby1PNGRHTnUyYUgycFJRNXM1cktWOHpTcUdNZ2ZlQnQ1Q0xxVVhMMmhBSjctNWV5NkF0Sng1alZlTk5DeUhiS0w2M09haTZVN3YyMmJMcFp6Y0tUU0lDWUNJaE1kUQ?oc=5",
         "source": "DW.com",
         "topic": "Dünya",
-        "seen": "2026-12-08T14:57+03:00"
+        "seen": "2026-12-09T11:49+03:00"
       },
       {
-        "title": "Silahlara 370 milyon Euro ödemişti: Yunanistan İsrail füzelerini Akdeniz'de ateşledi",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdnFVRmFoLWZhVk5TSVFWNXkwU3BKSzg4NU9GYUtqbEc4b3FIcWRxVGs5WjhLaURjTjRMbklFUVVkTHVpdVRQT1Z0T2NlM2cyWUtZRzJ6UlRBMm5wNmdDZ1JnLUhybTVOS0lTWXZUNXNnNXhYeHZpcEkzYXh5WUNhZW1MQUFRRkxMVEF5QXhzckZVV201RTQySl85NkpyUGk0NVFMN1hXZVBGY0l1T2JQVm9kTENvRVXSAbwBQVVfeXFMT2NkRU1xaW4zR3pGb3hRVUZXd3ZQQXRNa3JBbW1veUxzd0dNSjltV1plSk84OF9TTVNEUDlwQy1EcUEwcHRTZGFxeTVJQXJZMnRraDJoLUtWOUxxLVI4V3hZdl9JeWNQRkZDTTZscTNQNXBkWmhUbVFzRS0xNjBCZndaaXFHdTF4U2lKal83b1VobW1FMDhzbEJPbEE3Tk1FaG01Ty1XMHVRcnZmR0Z3QmtlUGFtR0hYR2d5VE4?oc=5",
-        "source": "Sözcü Gazetesi",
+        "title": "Eisenkot'un hükümet programı: İsrail'de ne değişmeyecek?",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMmFMcG1vQ1J1a2hLVTViNTFoTGN2SFBBOGJkVlpFOTJHd2txVlJpV2YzTDFiTEVlYzdGdS1JTHhybVBZTnFjaVQxSDZfVkRDbFhHcWlDTmlHZ09MdWVLWDlHWTRGS2pscUlmY2NJZUxFN1h5TklhVjBvZXZOaTNNT29SbUE?oc=5",
+        "source": "Diken",
         "topic": "Dünya",
-        "seen": "2026-12-09T09:12+03:00"
+        "seen": "2026-12-09T20:23+03:00"
       },
       {
-        "title": "Netanyahu iktidarına son verebilecek Ultra Ortodoks ittifak",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1GdzI3Wm1xaVNGNkE3LXBJdWxwN0NJdVhnaUhPbWNzSFcyQ045M0lHOHNDZWNRR2pwQVJZakU4S3EwUGxteTJnRGhwQlhwN0VacF9UX3dxOGJVclA5bWfSAWNBVV95cUxQQjNxUXFMOFNMcWxYS0x5cHNTSEtxaUhGcjhfWVZoRnVBQ3QwRDA1MjVwa0V6ak14aHF4V2ZvSXQ4RENmNXpZV0xZSW93Z3lZb09BTGE4a2oxM2Jjd1U3OWVtb28?oc=5",
-        "source": "BBC",
+        "title": "Husilerden Riyad'da yeni saldırılar",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE85Z0dpZE5IdktfVXAwMnJhaGszbGVNel9NY0tKblZnM29vekwyY2dpcVJna1JTTm9iZFVBYlBKaFl2VDVOU0FnSWpxdjM0aDBOTXRmbWhxYjc2R1lXbDh1ZGEzd0o5dXlHdWhhMzdqYVRpUGZZNGxDSUFHaw?oc=5",
+        "source": "Bloomberght",
         "topic": "Dünya",
-        "seen": "2026-12-08T19:27+03:00"
+        "seen": "2026-12-09T08:35+03:00"
       },
       {
-        "title": "Le Monde yazdı: Esad'ın Moskova'daki hayatının detayları ortaya çıktı",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONDA1WXV3a1lsU0t6UW84bTRqbGhCZ2RpeDZQbTg0UDFxaGlFQTlNUk51aDd5ZXJDS096aHkyTGJhbUlVbVVtd2dZWWxsODUyRF9NQ3BjZGlRWVA0T0hld18tZlpIMmJhMjhldGFBUUdkeDZUQ3ZNMk92Si1vdHp1ckRyMWlyVUctX0V5YmhKVXFYaVkwOXNWMGlkNmJRYXR2NFlObkZIUQ?oc=5",
-        "source": "CNN Türk",
-        "topic": "Dünya",
-        "seen": "2026-12-08T15:59+03:00"
-      },
-      {
-        "title": "Almanya'dan tehlikeli Rusya kararı",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBUdlpzVm5haDRURE1LeGpOaWMxeXZuVGZoa1NzeERGNmZXdnROalhic3VlTGpXSG9IbEN0YTc2NmtWdklIQnJyMkNaZVdFTHpoa3hCcDF2bjlLOGJmMDZTYTVDUzVMcjJvRTRHUEhhS2ptWjFsZWhGQ25tT3NUdw?oc=5",
-        "source": "Yeni Şafak",
-        "topic": "Dünya",
-        "seen": "2026-12-08T04:00+03:00"
-      },
-      {
-        "title": "Afganistan: 'Pakistan hava saldırısında 3 güvenlik görevlisi öldü'",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSTRsTzBYQjRod2dXOEF2X1dxWkp5bEZLVUUyZ3FfcHFaUEJnRlIzUTV4MXV5ZlB6U0diZ3dIU0Z0V3VzQnRIQkQ4X0Y4TlA5TmgtUmtoSDU2UEZ6YVlKNzZ3cWpDUlpVWG1mdTd5aXNIT2NUYlpnQ3FVS2QxajFmRWpNdDl3c1lMbmxBSUVxTGZkbjBqVDAzb2FpNk12Qk5qNUMxLUgxYW5SUQ?oc=5",
+        "title": "Irak'ta \"GTA 6\" oyunu yasaklandı! Yasağı ihlal edene 20 bin dolar ceza",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcU9fM2dxVzIyMFc1dkpsbmNpRFRXNF84QVVYUDN1V3ZweDZHMDAzNFpveENKNmpjc29EV0dzbnh0QlRLVk1IakJmVU9jSHh2U3VDdEZCRkxLdXVEZ3B4LUhPa1ZLd1NjWS1qcXpnR2JEQUJxX1BldGloOFBZS2VhSEhacTNpbnZkWHdQYWNIQzA0dmRvb2JWa01RQkw5dnBRZ1VBenBfQVkwanJVeXc?oc=5",
         "source": "Hürriyet",
         "topic": "Dünya",
-        "seen": "2026-12-08T09:46+03:00"
+        "seen": "2026-12-09T18:50+03:00"
+      },
+      {
+        "title": "Rusya’dan dikkat çeken hamle: Denize indirilme talimatını bizzat Putin verdi",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZGtuMzk0aXNqUXZiVWJNeldTT2IwTWdqc2R3VThXY29RTU1zcmhPWXhCTlB3Ty1fWnZEeHdnRE9BZzlsbVBTZklwSGtMUXVaT29hbWFFTDZ4aEFqZnhHZGNXR1JSc3ZrWHpOV0NUdlJ4NDZzdXFHNm53X0tZOFBvcEdFVWlRZ3B2V3J6SjNzLW8yQXRzMnFFSDVDbHRqVklwTVB6a1NNQVBLVDRR?oc=5",
+        "source": "Sözcü Gazetesi",
+        "topic": "Dünya",
+        "seen": "2026-12-09T21:09+03:00"
       }
     ],
     "hits": 7,
