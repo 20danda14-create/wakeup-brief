@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-09T01:36+03:00",
+  "updated": "2026-12-09T10:12+03:00",
   "haber": [
+    {
+      "id": 6548,
+      "title": "355, 374 VE 389 NUMARALI OTOBÜS HATLARINDA GEÇİCİ GÜZERGÂH DEĞİŞİKLİĞİ",
+      "link": "https://www.ego.gov.tr/tr/haber/6548/355-374-ve-389-numarali-otobus-hatlarinda-gecici-guzergah-degisikligi",
+      "date": "2026-12-09"
+    },
     {
       "id": 6547,
       "title": "351 VE 358 NUMARALI OTOBÜS HATLARI NORMAL GÜZERGÂHLARINA DÖNDÜ",
@@ -42,28 +48,36 @@
       "title": "351 ve 358 Numaralı Otobüs Hatları Normal Güzergâhlarına Döndü",
       "link": "https://www.ego.gov.tr/tr/haber/6541/351-ve-358-numarali-otobus-hatlari-normal-guzergahlarina-dondu",
       "date": "2026-12-03"
-    },
-    {
-      "id": 6540,
-      "title": "Kart İşlemleri Yeniden Kullanıma Açıldı",
-      "link": "https://www.ego.gov.tr/tr/haber/6540/kart-islemleri-yeniden-kullanima-acildi",
-      "date": "2026-12-03"
     }
   ],
   "news": [
     {
-      "title": "Yarın okullar tatil mi? | 9 Aralık kar tatili | Kar tatili verilen iller",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaFJ6Vmk4VjJLU0Z6eVFJeHVadkY2NW1DeklOYjdDcGNUdkI4d09XNXZUOVI0Skg0WVBGMVV6TkVHR1JHUzBTVmhpU3lzandQVElmUmxXb1k2TUlRNTh6ckFzWFFmQ3Y3UnN2ZE1wNk1GQ3V2clhvVUp0SlpEZWsxSTNKTXEydVRMVnJFdHo5eHpwUGs?oc=5",
-      "source": "CNN Türk",
+      "title": "Son dakika... Bakan Işıkhan'dan asgari ücret toplantısı öncesi kritik açıklama",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaG5PMF93WEZwbFBkR1ZwVXRXWmxHU2haUjhoRWpHSUhYNXRaaGVZX0pKN0s3eFZlRWFUejEtaGRlcW5nTUhYOUVMSUV4S1NXZEY1bHNCbndpT1VJRHdwaWdESXF1Sy1Td1hEYUF6MWhfTkZzdFdYSjBVcXBZSVZwb0NGTEhNdVh1dkZabld3WTgxcEUyOWQwNFA4WGtZTjJsTG13RWFHVnFQbmsx?oc=5",
+      "source": "Sözcü Gazetesi",
       "tag": "Türkiye",
-      "published": "2026-12-08T23:26+03:00"
+      "published": "2026-12-08T11:05+03:00"
     },
     {
       "title": "Eski Bakan ve AK Parti Şanlıurfa Milletvekili Bekir Bozdağ vefat etti",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbWl4YjB6U3IxSGhZc29IOGY4THktd3lOMEVoTl9BZnBYUHN0Z0RsWFpVRVQ4YVNOeWI3NXNMYzFORC1VdEFLWHdXRjFmRVBxaC1QbkNWRThtOVIyYWZxeGRyQk45aVcza05DaTVuLTh1VnJBVW43TWpNM2VCbjh4ZndVZDR6WlY4VGlIdUg0WWc3ZWtCZ3pDSTJLVHV4WGRNOE5CRXVUVXo?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSUNyVnhEOVhPUm4tOWZhTjJiNHE5ajdUUTNmcGV2RE5sd1dpemgtem44WXJzRjVFcFlFNVdlY2dtTzVraDdYTE5IdEN0cmNURVNzU0ItNVVHVG16OGR3SXBVRi1wRnJrZWl2YmlocGZmU21jbUlJV1BSbGltOThfU1l1bENvaTB2MUx1Sy1VSmFKRVdWWml0WTQ5dHBzUzBESWE1amdQQkFwbVlfeEE?oc=5",
       "source": "Anadolu Ajansı",
       "tag": "Türkiye",
       "published": "2026-12-08T19:02+03:00"
+    },
+    {
+      "title": "İstanbul'da kar yağışında son durum... Kar kalınlığı 30 santimetreyi aştı! Birçok ilde okullar tatil edildi! İstanbul'da kar nedeniyle okullar tatil mi?",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQZENpcjNqdmlaYXF2QlQ0SlFUc1B3My1GUFhoNEcwckdSOHpDT0ZPVEYybnhKWlNBMWRlekJUaFIwR2IxcE5kWEZMVlp4RFc2WWJVTVZyT09mZmFIUWFuQ2hGc3JibDFmbUliMDFNd19TdU9fYU5KazJqcXFGMXA4OWFaTmJ1SnNEMklyNDlDaWFuOGdSbUxaczAtRkdGejRST0ZDVTl0UG8tWFZNZ2N4X3d6Wk1NTFlobUhBZ3N6TGMxYUlTSmw2WkdmZXYtcl9ULWFucEdRNE5tT2pZVTdudGxNY01ZazZpUmt3RU5uV25KT3RlWHk3Q0VrTWQtb1o5Ry03aC1LSQ?oc=5",
+      "source": "Hürriyet",
+      "tag": "Türkiye",
+      "published": "2026-12-09T01:51+03:00"
+    },
+    {
+      "title": "Çağla Tuğaltay cinayetinde yeni gelişme: 5 gözaltı",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZm9ldXNiUmRaQmphZkpGU1NvbEVnTnB3X1phVUo3dFZaVUhaUWtZU3o0N0Z4dUpMcWhjazVGczY1eUZURDhYNlZtNXk1eGRtT29qUkpPakxONGVpOVcyYVZzU3FSemxEdVQta210UUR6djZGMUMxdmVuVzJyMUNZSGd3NUJZVVdxX1E?oc=5",
+      "source": "Sözcü Gazetesi",
+      "tag": "Türkiye",
+      "published": "2026-12-09T07:22+03:00"
     },
     {
       "title": "Bartın'daki maden ocağı patlamasında 1 işçi hayatını kaybetti",
@@ -71,48 +85,34 @@
       "source": "BirGün Gazetesi",
       "tag": "Türkiye",
       "published": "2026-12-08T11:42+03:00"
-    },
-    {
-      "title": "2027 bütçesi Meclis'te... YENİ Parti'den 490 milyar TL'lik ceza tepkisi: 'Şimdiden ilan ediyorlar!'",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVFZmaUp4RDlZZXNuWDZfY3NSUmRfZGtxUWxTQWJoaE5wR3hYVExZT09lV3hsX2x6SjBwajRyUzBSc3BpdVVhM2hLeFdidGc2VC1FR2FGOHo2WEszY3E4XzR3dmdpemxxWUh0OTdpRjZ1eXV2YXNqa2h4MXg0OVZVdUNIbUVkcDJHV2VVX3BhWm1lUGt6ZGNJdk91R2ZYTmtfLXdwRUdPOFY1QlhLSGJfUzJoR3daSU1HbEgxMkNXVDhzZVZ1anhRQTVzcVRfZ2hlWXIxcA?oc=5",
-      "source": "Cumhuriyet",
-      "tag": "Türkiye",
-      "published": "2026-12-07T12:58+03:00"
-    },
-    {
-      "title": "Almanya'da siyaset sahnesinde Nazi döneminden beri bir ilk",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMVJyM3hYcXcyaWd6eE5OQzBEQjJ2QlVxTmtyU1oyaHBFbUx0eUFMWVd2eDVHZnFQVHBvZDA5aTRYWHJadFRkM3hnVEdxR2lYekJaWnp4VkltcUtjaU9mZndENm1TcGhmdDNnUGZsdFg4empRNkZQNEg2OGlKT1ZoSXI0M3RpUkp3Tm1uYWJSOXZkcFZPOElQZkVn?oc=5",
-      "source": "Bloomberght",
-      "tag": "Türkiye",
-      "published": "2026-12-08T14:42+03:00"
     }
   ],
   "markets": {
     "usd": {
       "v": 51.036,
       "src": "api.frankfurter.app",
-      "t": "2026-12-09T01:36+03:00"
+      "t": "2026-12-09T10:12+03:00"
     },
     "eur": {
       "v": 55.3539,
       "src": "api.frankfurter.app",
-      "t": "2026-12-09T01:36+03:00"
+      "t": "2026-12-09T10:12+03:00"
     },
     "bist": {
-      "v": 10665.3,
+      "v": 10631.18,
       "src": "Yahoo Finance",
-      "t": "2026-12-09T01:36+03:00"
+      "t": "2026-12-09T10:12+03:00"
     }
   },
   "world": {
     "date": "2026-12-09",
     "items": [
       {
-        "title": "Türkiye, Husilerin Suudi Arabistan'daki saldırılarını kınadı | Dış Haberler",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdUlnT1ItdU5xT3dvM1FHNm1WRVNvMEc4d3NnZ0VHNjc2aTdiZTJScGVoU1JiTjZ4TnNMZGpHS3gyVU1oUUVKeThGcEtUdzZ5ZzMxTkp3TmxOb0ZFZUI5TFZMNWJDTE5CVlBxRWJXMnR1STB2VU15ZVBGNmRuZjl1RzJXVGFjZ0dlbmJhenZHYzdpNW92QUd3UG5UdEF0LWdK?oc=5",
-        "source": "Habertürk",
+        "title": "Husilerin Riyad saldırısında Kingdom Centre Tower hasar gördü",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNU1c0eUEtcTVWYWtLM0dRYVVFU2FDSHA3WEthZGlTUDdza3hzVGxvakhXY0NLektlSUxvdl9YOEMwVklwcVFDYnUzNXYzR24xblBtNVNVbjVNdVY4ek9yX3pxTlMxUGxGbEo4M3NOdV9kMXpjU2hnNENRcjdETzdOYjZqYm9IUWlodU52MWpkNnd3eFRtdGRZOVpERk12Zw?oc=5",
+        "source": "Sözcü Gazetesi",
         "topic": "Dünya",
-        "seen": "2026-12-08T23:42+03:00"
+        "seen": "2026-12-09T01:42+03:00"
       },
       {
         "title": "Saksonya-Anhalt: Almanya'da Nazilerden beri ilk kez aşırı sağcı başbakan seçildi",
@@ -122,25 +122,32 @@
         "seen": "2026-12-08T14:57+03:00"
       },
       {
-        "title": "Almanya’nın planı Rusya’yı kızdırdı: Düşmanca bir adım",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaVMwbDI5VWR3WmpXYjh4VDg0MDhoMzJuNmFJUjQyM1lXRlM3NmRxLXF5OVFWZ0djOVpuNFFoRTllSnhvNTA1ZDAzM3M1Tk16ZXBGS0FmSjIwVHBhZjZEekU0dkxES1JDOWZ1b1RTQ0lIWU5SVHV3V3pyMEhIN3h1cTBwSUV5allJc1VWZDBMaw?oc=5",
+        "title": "Silahlara 370 milyon Euro ödemişti: Yunanistan İsrail füzelerini Akdeniz'de ateşledi",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdnFVRmFoLWZhVk5TSVFWNXkwU3BKSzg4NU9GYUtqbEc4b3FIcWRxVGs5WjhLaURjTjRMbklFUVVkTHVpdVRQT1Z0T2NlM2cyWUtZRzJ6UlRBMm5wNmdDZ1JnLUhybTVOS0lTWXZUNXNnNXhYeHZpcEkzYXh5WUNhZW1MQUFRRkxMVEF5QXhzckZVV201RTQySl85NkpyUGk0NVFMN1hXZVBGY0l1T2JQVm9kTENvRVXSAbwBQVVfeXFMT2NkRU1xaW4zR3pGb3hRVUZXd3ZQQXRNa3JBbW1veUxzd0dNSjltV1plSk84OF9TTVNEUDlwQy1EcUEwcHRTZGFxeTVJQXJZMnRraDJoLUtWOUxxLVI4V3hZdl9JeWNQRkZDTTZscTNQNXBkWmhUbVFzRS0xNjBCZndaaXFHdTF4U2lKal83b1VobW1FMDhzbEJPbEE3Tk1FaG01Ty1XMHVRcnZmR0Z3QmtlUGFtR0hYR2d5VE4?oc=5",
         "source": "Sözcü Gazetesi",
         "topic": "Dünya",
-        "seen": "2026-12-08T20:02+03:00"
+        "seen": "2026-12-09T09:12+03:00"
       },
       {
-        "title": "Netanyahu dönemi sona mı eriyor? Eisenkot hükümeti kurduğunu duyurdu",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTThMZkNVbjRMM3I5TW9ROGlSaUF2Qk9fcnAxaXFjbmJ6NGhtRzBIQmdXQWpYb1l6WXlVSTBXSWtzMVZJQVNESGlZaWdBWnJhV0pjMGV2SVcxZ3VDd2VkNWF2NWdoVlZ0YXhkMzQxdmozdkdlSC1Wd1ZoZmFjRjlJcldZUDVUVjI1dXRjT2ZsSUdjV0ZEUS1aUUhJYXM3LXJiUjVibHdKVHFVMHlmU05aXw?oc=5",
-        "source": "Cumhuriyet",
+        "title": "Netanyahu iktidarına son verebilecek Ultra Ortodoks ittifak",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1GdzI3Wm1xaVNGNkE3LXBJdWxwN0NJdVhnaUhPbWNzSFcyQ045M0lHOHNDZWNRR2pwQVJZakU4S3EwUGxteTJnRGhwQlhwN0VacF9UX3dxOGJVclA5bWfSAWNBVV95cUxQQjNxUXFMOFNMcWxYS0x5cHNTSEtxaUhGcjhfWVZoRnVBQ3QwRDA1MjVwa0V6ak14aHF4V2ZvSXQ4RENmNXpZV0xZSW93Z3lZb09BTGE4a2oxM2Jjd1U3OWVtb28?oc=5",
+        "source": "BBC",
         "topic": "Dünya",
-        "seen": "2026-12-07T16:14+03:00"
+        "seen": "2026-12-08T19:27+03:00"
       },
       {
-        "title": "ABD, İHA'ları yapay zeka ile düşürecek | Dış Haberler",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZFI0cXRQRWhqbWdJazJOY1E5Zm1IVGpQcVptYWF5ZzB5Vnp1WHpXckJkdG5uWlZGaUc1a1JhZW5mV2xGaXFMUkhTZDZQRzhqRDF2Q013ck11LXJzUFZKOFctX2draVp4OUtPNF9kMlZzVzExYWVwcExpakpJZzRVRWdFbw?oc=5",
-        "source": "Habertürk",
+        "title": "Le Monde yazdı: Esad'ın Moskova'daki hayatının detayları ortaya çıktı",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONDA1WXV3a1lsU0t6UW84bTRqbGhCZ2RpeDZQbTg0UDFxaGlFQTlNUk51aDd5ZXJDS096aHkyTGJhbUlVbVVtd2dZWWxsODUyRF9NQ3BjZGlRWVA0T0hld18tZlpIMmJhMjhldGFBUUdkeDZUQ3ZNMk92Si1vdHp1ckRyMWlyVUctX0V5YmhKVXFYaVkwOXNWMGlkNmJRYXR2NFlObkZIUQ?oc=5",
+        "source": "CNN Türk",
         "topic": "Dünya",
-        "seen": "2026-12-08T20:44+03:00"
+        "seen": "2026-12-08T15:59+03:00"
+      },
+      {
+        "title": "Almanya'dan tehlikeli Rusya kararı",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBUdlpzVm5haDRURE1LeGpOaWMxeXZuVGZoa1NzeERGNmZXdnROalhic3VlTGpXSG9IbEN0YTc2NmtWdklIQnJyMkNaZVdFTHpoa3hCcDF2bjlLOGJmMDZTYTVDUzVMcjJvRTRHUEhhS2ptWjFsZWhGQ25tT3NUdw?oc=5",
+        "source": "Yeni Şafak",
+        "topic": "Dünya",
+        "seen": "2026-12-08T04:00+03:00"
       },
       {
         "title": "Afganistan: 'Pakistan hava saldırısında 3 güvenlik görevlisi öldü'",
@@ -148,13 +155,6 @@
         "source": "Hürriyet",
         "topic": "Dünya",
         "seen": "2026-12-08T09:46+03:00"
-      },
-      {
-        "title": "Türkler altın vize için Yunanistan'ı radarına aldı: Ev alan alana - Finans haberlerinin doğru adresi - Mynet Finans Haber",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUjlfd3V5RjdBLUV2bGV2V182SnpSYV9OMGZHSHZnbTBxZE1yVXdDLUt1X01YS0tmem9oYmlPYW9pS0ltUi0tLWJ4amJWT3NsMXRua2dydWszTU5uU1dEb2VOcUMxU2h5amJ1NGNpdE1DbVk1Smt6c0I2RWoxQXdtQzZCeUJxUlBnamhUOS1Id3VzbnpId1FxR0JRVUZoMzVramtZOXVLYWZ0TWlpejV3MDJWclFHR1NE0gGnAUFVX3lxTE1DUVFsY3RfMVB2R2VQZ2xLYkNmQzV2ZW5qcG1EcEpOQ0tWaDRDdHQ0NEIzTWwxZWZiLWkxOURhbEQ1Vnl6SXdkcGZwNGdKQ2JGU0s2S3RBaU9tX2lHLUVzLV92b2UwTTF3ZWVQNlFLZmhQTWtlS1ozN0pyUDBaZXRiVHpNWDZOQzd4b2NiaE9JVkRqQnNUVkFUSzJTd0ZEXzhreGp4M2JJ?oc=5",
-        "source": "Mynet Finans",
-        "topic": "Dünya",
-        "seen": "2026-12-08T15:45+03:00"
       }
     ],
     "hits": 7,
