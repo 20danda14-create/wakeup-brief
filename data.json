@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-11T06:55+03:00",
+  "updated": "2026-12-11T23:41+03:00",
   "haber": [
+    {
+      "id": 6558,
+      "title": "Anadolu Meydanı’ndaki Etkinlik Nedeniyle Olası Trafik Kısıtlamaları ve Otobüs Güzergâhı Düzenlemeleri",
+      "link": "https://www.ego.gov.tr/tr/haber/6558/anadolu-meydanindaki-etkinlik-nedeniyle-olasi-trafik-kisitlamalari-ve-otobus-guzergahi-duzenlemeleri",
+      "date": "2026-12-11"
+    },
+    {
+      "id": 6557,
+      "title": "AKM METRO İSTASYONU VE ANADOLU MEYDANI ANKARAY İSTASYONU’NDA GEÇİCİ GİRİŞ VE ÇIKIŞ DÜZENLEMESİ",
+      "link": "https://www.ego.gov.tr/tr/haber/6557/akm-metro-istasyonu-ve-anadolu-meydani-ankaray-istasyonunda-gecici-giris-ve-cikis-duzenlemesi",
+      "date": "2026-12-11"
+    },
     {
       "id": 6556,
       "title": "558 NUMARALI OTOBÜS HATTI 14 ARALIK’TAN İTİBAREN 239 NUMARASIYLA HİZMET VERECEK",
@@ -36,125 +48,113 @@
       "title": "351 NUMARALI OTOBÜS HATTI NORMAL GÜZERGÂHINA DÖNDÜ",
       "link": "https://www.ego.gov.tr/tr/haber/6551/351-numarali-otobus-hatti-normal-guzergahina-dondu",
       "date": "2026-12-09"
-    },
-    {
-      "id": 6550,
-      "title": "351 NUMARALI OTOBÜS HATTINDA GEÇİCİ GÜZERGÂH DEĞİŞİKLİĞİ",
-      "link": "https://www.ego.gov.tr/tr/haber/6550/351-numarali-otobus-hattinda-gecici-guzergah-degisikligi",
-      "date": "2026-12-09"
-    },
-    {
-      "id": 6549,
-      "title": "413 NUMARALI OTOBÜS HATTINDA GEÇİCİ GÜZERGÂH DEĞİŞİKLİĞİ",
-      "link": "https://www.ego.gov.tr/tr/haber/6549/413-numarali-otobus-hattinda-gecici-guzergah-degisikligi",
-      "date": "2026-12-09"
     }
   ],
   "news": [
     {
-      "title": "İsrail'de Netanyahu dönemi sona erdi: Eisenkot başbakan oldu",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMC1mSnRmYjZ3SkxJYm1sOF9RaFFuU3VoUlVXc29qZzlwdDJQM1g0U1FSZGJ0TlMtR2ZMa01jM24xUGYtX1BFOWFhMmhIMFhndmliSE44ZFRLZFJLN040MzhIbTA5TUVYWmU5VVBmbUJLQTdfWU1fdTl3aUtpQjdOVWd5UEZBUlVvS0RpRjEwX01FQXF4OUpqeEI5dXRjaDA3QjYzUmZwajVaelU?oc=5",
-      "source": "TRT Haber",
+      "title": "FETÖ üyesi eski Danıştay Genel Sekreteri Hasan Demir yakalandı",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOX0RTSS1JMTZqZkJSVldSZnc0Q2ZJMWFDLUxwWEdVZWJINVZvZ3ZZYmk2cjVuY1BKTHY0ZkZLYVNfWGJiUnNNVzkzMGRDbnpzTlBXTHp1c0hyZ0FEaGtTMi1iQVJ0QmRTT0ZfR3pkNGlSZk5VaVBWdEJhMGNLRUpkd09laVFmUWZpcVpKdExvc0JDUjhja0x6YmVxUkJ4RHZfY3BPRFR5ZjNLdw?oc=5",
+      "source": "Hürriyet",
       "tag": "Türkiye",
-      "published": "2026-12-10T23:19+03:00"
+      "published": "2026-12-11T20:37+03:00"
     },
     {
-      "title": "Resmi Gazete'de yayımlandı: Atama ve görevden alma kararları",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQXzJkTm03dk5LZzVDLVN0SngwaDYyYy1ZYmtYOU1pal9TVUc4ZlpFRk9UbVpTbzVrb3FQU29EQXlJS1BwMmNaY0U4TExiaEM5Z0RrVXdjX3FHQ3lyR1VleHFnbG1lUWdwZG1YdVc4TS0wX0M1V1otOTA1QlFFQzU0ZG9fVTZCbEJPeWdidXc5Z1pfOVVPSmpiWTNhZF9FYnFUTXgzOVpHR3A?oc=5",
-      "source": "Cumhuriyet",
+      "title": "Emekliye yüzde 10,35, memura yüzde 8,29 zam! TCMB’den yeni ipucu: İşte Ocak 2027 için 3’lü hesap",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMTNVa2VHcDJDUl9uaWdYNTZXYmd4SzdBbV9NTktDaG5QMHg2T1NJSHo3MFA5dEIyamwwbjlIT25qV1JXR2xsb2tseFJLNGZfRGh6RVltdHZCaEo4MmxTU0EwOFRJUW96ZTJsZU5PUTZWVUhQYmtmODhKUERRRzZabXVKemF1M1gtV09mY2preUtZcXJSSnRNVGZDeFRGLVItckhJeXR2eTVyN2U1OTF6bnlxaU1vUVdTbEdKT1RseDJMcW40WnlUZzZEamxWakxQ0gHTAUFVX3lxTE93SVNTakNIOWNXNDJENldZNjN6N1ZQRFVhWGprQkR0LUVXdmlrcHo3NFNwdk9GaUFZbXdFdHhJN2V3T1RJeGNQclhFZkcwQXF0Tk5pN3JacF90ZFhPZzYyM0M1Y1BlcUxxSUNnZjNVNjlSNE5tV19WbG1HbGtlMUlOeEpBUnR5cXJhbmpWc2MxS0M1a0hsM19ZUXZKUHJMb2xVMnZWamJBaDEtX0Q4Q3pITWc1QTNfd0xRZWtfemRkUHpVVk8ta3hmeDRfVWQtY2YtNmM?oc=5",
+      "source": "Sabah",
       "tag": "Türkiye",
-      "published": "2026-12-11T00:18+03:00"
+      "published": "2026-12-11T15:47+03:00"
     },
     {
-      "title": "HGS'de yeni dönem: Tüm geçişler tek işlemle ödenebilecek",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWUcyVFM4azNEb2xVUG1iLUczd1ZNTXBQbUJmX08zak1rOWhHaVVqSDdVRzhHdlBIZVQwSkxlN0VGQnZCeS1MNkxJaXhrNzI3eUpoUXdOa1ptcDJPa2FUNF9QblFiSW0wUTFBV3lWNzNvVmdNT2pvOUprVkE1cEl2dVZyQ0ZMWnNzMTR1bWVNSnkyUXZEUEZ4WNIBngFBVV95cUxPbFFrakdUdGl1OEhzQ2lIZzRSOGVBT19UbktlaDluSEh0NEVfQy1EOUxzSWxqaHVRSjFjem1GWE53dDdYRXdhUF93V2NTSVBFT0tYY3Y0TmZQb0NKN0VaaTV3UVFidklSQ2hCM2h3N0lsSFh3RGVSYy1nWXlDQ1dQLWVyMzlrcUQxcFVuR2czaHRoS2pvU0lCaENkT0VtUQ?oc=5",
-      "source": "NTV Haber",
+      "title": "Deniz Yavuzyılmaz'ın Yeni Parti'den istifasının arkasında ne var?",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaHdERlMtZzQxaXRUMXdHTEZSZTVoQ1B2NWg4R0ZBZzJCLW1yVF9oTGluWk8xVXNNVFloR3FERE93VzhrV3Z2Y2F5WlZLLS0ta19FeERWRTlQdExFbnlJU0dwLTV4QVY3aXlMWEJZMzFPclpTVU85c1IxUVZRY2tWM2tpcFMzQTk1YUQ3alZxU1LSAZABQVVfeXFMTUE5YWh3VVhPY1NKbV9tT1FPZU1ONEJvaWx4dl85X3N2RUd4WXdpNWtrZ3JfclR2cGVKX1BqZHZibURjeTE4SThkbXZyMUJNY0xVaS1Mc05jajNpcGpjSE9qc3pObUFHanRmZGZpMkhPTWdneEdRQVpaVFduYzBNZlExX3k3N1pxM1RzX0hfbUto?oc=5",
+      "source": "DW.com",
       "tag": "Türkiye",
-      "published": "2026-12-10T22:06+03:00"
+      "published": "2026-12-11T15:34+03:00"
     },
     {
-      "title": "Bekir Bozdağ'ın vefatının ardından yapılan paylaşımlara soruşturma: 69 hesap engellendi | Ankara Haberleri",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeExZb3U3am1uZlJBR3RNejJqOUx3TmRib0JzOGZqb3FPSWl0S3BienNka18tZ1ZyR2dYbGdiRUthUy13blFXVWRFQ054T0FTcXk0Qi1PNXdpNzRhRkZISDh0ZTZselIwSVRqNGQ2Y3Q2R2xQVWcyMGN1bDRHSmpPZUpiMTMwM1RCTHViY3YtTUxFMU8xYWZOcXRjelA5dVJxOEVxc3M5TEhDSUpuRWs3MU5nRV9INFJOOVdkcS1PUmJtSUk2?oc=5",
+      "title": "Türk yapay zekası 'BİLGE' kullanıma açıldı: Sohbet yok! Peki nasıl kullanılacak? | Yapay Zeka Haberleri",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRjh4bHVDUk5ha1NNR3VZU3JlUmlwbGYwMFJhNUZmYkFmSjZUVGpXSW1sZ1ZkdDlhVDJsYno3Y0tOUEtIQ2FFRlp1ajA5T2psVk1qQ3lJeWZ0RC1kNFE3V2pSRFRXV0ExOGRFZTl1NjE0Rk9MSWFOTGVXcGVwc2EwLVpUSFpOd0NrcDBlU0RaUExqNjhmVm1fbDNLX2tKdUdLS3p5UFJQX1E5TDNYMngyZUtRZkZwWVdLQTBj?oc=5",
       "source": "Yeni Şafak",
       "tag": "Türkiye",
-      "published": "2026-12-09T20:40+03:00"
+      "published": "2026-12-11T13:32+03:00"
     },
     {
-      "title": "Rize'de 6 gündür aranan cinayet zanlısı yakalandı - Gündem Haberleri",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYUE0TEJ0QXVKNHE2d3FfdEt3cnBXenZvbnlmWHBnQ0tGR0dNNndIZVdmUzJIcmZydTY4dE1IanlvVzZkUjZZRGhPTnRqMThVN05jLUZveDlMMURQUUVFWW9MMHNKLWdkX0tiQW1mQ3RxTWdZeG9SM0hSd1Vlbmt4ZXFGZ1RLME9oY2dwUHpvT3ktdw?oc=5",
-      "source": "Posta",
+      "title": "Sağlık çalışanlarını darp etmişti… AKP’li Karakeçili Belediye Başkanı Özçelik ve yakınları tahliye edildi",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOS2ktamg0U2Ywa0VnOTVRRzR5Xzh1MmhsSU91Y0FJRElYT2I2V2RiWm42VURCd045MzZOTUFsU1JMYlQyQ3J3Wk5XVnFsS1BEcG04STlQQ01Fam12Y3c1cnNQN29RSHJWcmN1cVhnTEdhNGk0TmdmUGtHM3R2SUpyY1htQTNwQW8temhielN5bWk1OUNmTUZoRWVNbklrbDVoTDdDLWVYSUdyOTRPb2I4c1RqaV9SY3J5VVNkUk1YTGZha0hiODVvVnA5QUczaEg5QnNzS2ZxRGY0b25MY3NzVXVjeFc?oc=5",
+      "source": "Cumhuriyet",
       "tag": "Türkiye",
-      "published": "2026-12-10T20:23+03:00"
+      "published": "2026-12-11T18:48+03:00"
     }
   ],
   "markets": {
     "usd": {
-      "v": 51.098,
+      "v": 51.207,
       "src": "api.frankfurter.app",
-      "t": "2026-12-11T06:55+03:00"
+      "t": "2026-12-11T23:41+03:00"
     },
     "eur": {
-      "v": 55.4666,
+      "v": 55.4064,
       "src": "api.frankfurter.app",
-      "t": "2026-12-11T06:55+03:00"
+      "t": "2026-12-11T23:41+03:00"
     },
     "bist": {
-      "v": 10839.46,
+      "v": 10775.95,
       "src": "Yahoo Finance",
-      "t": "2026-12-11T06:55+03:00"
+      "t": "2026-12-11T23:41+03:00"
     }
   },
   "world": {
     "date": "2026-12-11",
     "items": [
       {
-        "title": "İsrail'de Netanyahu dönemi sona erdi: Eisenkot başbakan oldu",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMC1mSnRmYjZ3SkxJYm1sOF9RaFFuU3VoUlVXc29qZzlwdDJQM1g0U1FSZGJ0TlMtR2ZMa01jM24xUGYtX1BFOWFhMmhIMFhndmliSE44ZFRLZFJLN040MzhIbTA5TUVYWmU5VVBmbUJLQTdfWU1fdTl3aUtpQjdOVWd5UEZBUlVvS0RpRjEwX01FQXF4OUpqeEI5dXRjaDA3QjYzUmZwajVaelU?oc=5",
-        "source": "TRT Haber",
+        "title": "Trump'tan Netanyahu değerlendirmesi: Artık zamanı gelmişti",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLVA2ZkVVT0s5ejZudGdZam45dHR1NDZBSVptWF9lMGVOODc0VzlHYkl6c2ZGemRrcFo1MTNDT3J6bkdVeTh5UFJ5X0J0UmYzVmV4Nkxpb0ZrVXpOT184aUQ4RnlMeGlLUldvMEE2TE9SX3haNnczdUdIX05LZFRyTnRvTHJDR2hGZFlROGRVbFJFQlBnN0RoRw?oc=5",
+        "source": "Bloomberght",
         "topic": "Dünya",
-        "seen": "2026-12-10T23:19+03:00"
+        "seen": "2026-12-11T15:01+03:00"
       },
       {
-        "title": "Hande Fırat Türkiye'nin F-35 yol haritasını anlattı",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWE5TOFVySXAyRWxKM2lsWUZ5QUo4d0FfRE5qazZTQ2pKTEprSEpGQlF2NWN6VTAwRTMwbkpDLVdsOXd3V0Q5Q1RfaUdFMDRDbzdtek1RNzVKUTBzN3E4ajJpLVBIMVROeF95ZldmRFV0QTVoQVpsZTVCN3AxbnNsSTZRWnptMENqOVBZbHJVN0xzOFhBUG5PTTZ3?oc=5",
-        "source": "Hürriyet",
-        "topic": "Dünya",
-        "seen": "2026-12-10T22:47+03:00"
-      },
-      {
-        "title": "Nobel Barış Ödülü sahibi Pillay'dan ABD ve Rusya'ya: UCM'ye yaptırımlar utanç verici",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaTBQNm43VWlFN1lsOW1DYkZkVHR2aFVpeUNpdlVXd2tqMjVDT2c1RzU3OGFsSmRBLTB6M1p5NlhaU1VheWt0cmF0VjhrZUlzM2ktaUJTU1ZwVnJxN3RPejZ6em1nYlBVTXEySldRc0FOVF9XNW5KeU5iTnBaV3pFbXpVa3VIdXVUZWlXWV9VTTNVSC16V0k1TnIyVnFmUHVxdzhQWGM4eGV1UQ?oc=5",
-        "source": "Diken",
-        "topic": "Dünya",
-        "seen": "2026-12-10T22:06+03:00"
-      },
-      {
-        "title": "İran duyurdu: Hürmüz Boğazı'nda 2 tankerde şiddetli patlama | Dış Haberler",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdlc5amdrc3owQUFqaDh3ekxaRjlrR0RPQ2JXbjExc0dVSFdnazhZd1ZuSm1rN2p2UllzdUxHQV81cjhNcHNIZTVuMGJBSTFKQWl0djVDVEFxVGp5Mzd5cE1VMW80YkpEdWU1MWdLSUMwa05UeWdrR0N2WXV6VkprdnVUQmtMajBlSHNzUnpYZHFkemlMOXhod0FNb2UtcWs?oc=5",
+        "title": "Rus ordusunun Zaporijya'da hedef aldığı otobüste 20 kişi öldü",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQW5FcVc1RXJzUlBKblc2TWFLcHRIUnViaHVCTzNGdXlrWWctMjVrcEp1WmxHZlpqSTFSZG9BaUdLcHMwNC15WHVUeVV5bXNBM2RpZ0EtckV4Y2VQZUJ2MHl4SlN2cDg0OVlUOHptYWRXV2J5TC1PdUlVZFFUSDMwTzZIdWE3Ni1lM0dEcFdDUGc1US1fa0V5cUE2cUVzWTJHYnhn?oc=5",
         "source": "Habertürk",
         "topic": "Dünya",
-        "seen": "2026-12-09T21:07+03:00"
+        "seen": "2026-12-11T18:39+03:00"
       },
       {
-        "title": "Macron: 5'inci savaş çağı başladı! Ordunun değişmesi hayati mesele!",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ1NtdzlRa0lSQjloaDdNa2c3SWI3dWk2LV9Ec1VFdVpsSGJsZmN5ekN2Vi1tVjZFal96MlZFZTB5VDFQUlpFekxYRFlwQjZjUHJlY192Q3FDZHFWeW45cFREZHdqN0Jfb1JwdGhZQVJEVDlMRXUtdGE2Nk9VYTZlcFFDWVRZZi1mZG5VVVJVWmg0REo3enNNdWItMlc0RGx5UHNuMGRXNNIBsgFBVV95cUxPclNRcGtmTDc2SElQWGpxZXFYV2d6RWhFaHhNNHZQMEY1bG43Rk5RRXhhTnc3UExUcEVDUjlZbklDZDgyMmRxUF9oMnRYelBWTHBYWFFyX2l3eXZyVFVtWXR6ZmpualppT053Q2pFaWtTUkR0NkN0QTFHdFdkc2pUY2J6S0NEQ2xVZ2p0Yk0yWkYzWDhuX09uY0VBcmlSMGlCazZKWjUzQkZLQ0o1TzE4X013?oc=5",
-        "source": "Haber7",
+        "title": "Dünya liderleri ve ünlülerin pasaport bilgilerinin sızdırıldığı iddia ediliyor",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBEZFdfcXNFUzI5YkVncmFyQ1cxXzU0elJ3UWxsODQxUmdHSVFud1p4NjJJalFYX1VEOVRQWnFYYlUzZzB3TGVHVlR0dmZxN25TZy0xeFhIdTlJUFNJa0HSAWNBVV95cUxObjViOE02OXZNNWEzRTRJNjNFVUxVMVprYkJwbjkxQThibGotVE1CS2R4Zk10TUF0TEZiQWE3Rzh5cUtPZHBEM0pRWVpqUkQtN0E0Vk1GLTQ5MkJ3TEFGNjBDbzQ?oc=5",
+        "source": "BBC",
         "topic": "Dünya",
-        "seen": "2026-12-11T06:23+03:00"
+        "seen": "2026-12-11T16:36+03:00"
       },
       {
-        "title": "Trump'ın başkanlıktan azledilmesi önergesi Kongre'de: Oylama sonuçlandı",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQmlDQXNkTHVua0YzSi16TzhVY2h0U3BZSFpiNWZ1NDAxZ3dGckFDaXBXWUxXVkdWY0ZNakRfWTVxM21sN3RnMzMtSGF1Tmo2ZUppUGR4VDF3T1A2TEdtNHZLX2hpYzhKdXpBNXZtTWVWMGN4ckhTZ1NCaU51TFQ3U3A2QU5wd3k5Qi00WUhmR3p0NXRFMTduNUhEdnRNTVNXSWVjZ1habzQtZDhiSzl1Vg?oc=5",
-        "source": "Hürriyet",
+        "title": "Suriye'nin Yeni Çalışma Bakanının Adındaki Mustafa Kemal Dikkat Çekti",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNEduOUotbXQxVHBTMW1YeUdOMXg5RGtCREpVM0RrZTNSLXB4Tjdybm1TUXFQaHlvQ0RBQ2lPVXA3ZkdSXzVubURNWGZTSmJScjVndEd2RDVaOWI4dkllclRYbWhkUm51WEZ4X2VDQUxmX09lNHY0aDVHU2lEX09xaER0VkM1YWhPZ21VR2x5WlpVa2RHSVVQdHlDS3A5UjJrNjMwMw?oc=5",
+        "source": "Onedio",
         "topic": "Dünya",
-        "seen": "2026-12-10T10:34+03:00"
+        "seen": "2026-12-11T21:13+03:00"
       },
       {
-        "title": "\"Ben herkesin elini sıkıyorum\": Aşırı sağcı Başbakan Siegmund'a Berlin'de soğuk karşılama",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWk1kWHliVE00eTREb1c3T0ZaeXAyZGRPMi1zbnd2bUdMNXBlSmJkNDRYOGxESTFrdUdqLXdaRG5PV2tvMTl3eVRZMnk3eC1oME9LRjc5ZzRhek82ZzVkVjlBOUpCZ25QTzg2Q0dmNWlLd3JsSFV6VDBxWHBqUktWMVVDNEdKVEstdm81NUhhT0FRWXB0c2V6eHVobWI3TjZINmFLd9IBpAFBVV95cUxPb2s5blVXTmVkQlpEaHFoQlZxcl9jMlE4RlZLb0RoblBJLTBvUHQ5U2Q0YndnNHVITnV5ZlViNUdJY1QxS0tBb3JOWFMzMmlFS09UaEE5QVVuNEtockEwVUltT2xEZFFhbjV4dm9RTG9MNGJIT2FLX2Z1M1hDOG41RWN5ZzZXcHVzU1Q0clNXN0liWkpKc3JEQWRVMWNnX242S3R0UQ?oc=5",
-        "source": "DW.com",
+        "title": "NYT: Raul Castro dahil Küba liderlerine Türkiye'ye sürgün baskısı",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYmtfdGd6clNwbnlJSmZCd0xKLWNRZ25iLVJ6VWtyY2QxWlB2RUFfX01pVnp0a2FxZDhQazdEZEtrUDJQb3AxX0ZkaW05Q3ItZFJxTWwyMHZpd2ttNEhYbzhTdC1kaUJDaXZvRG8tZVV1dzR2YWdIRmtyRUw3Rkl2YUFDUXY5OFhQbEI4dGRsczRrMmM?oc=5",
+        "source": "Diken",
         "topic": "Dünya",
-        "seen": "2026-12-10T17:32+03:00"
+        "seen": "2026-12-11T16:59+03:00"
+      },
+      {
+        "title": "Peluş orangutana sarılmasıyla tanınan maymun Punch hayatını kaybetti",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSkY1My1RR0xENThJSUpXUGp5R01pMTFRR1BrYWVSYVFGUTZqdFNYQ0NpY1VzUUdPajJKS25ac1VwQkhPSHpEUHdqVXE0MkR3M0dVWjgwbkFSUE1lMXZQWXI2dzF5aThQY1Y5QUh0OXZRWnhXeU9wNVFZWDdQeVdGWVh3eTdXc3Y4U3pDaEJoamx6aVRsOE9kRkNKZ2UwVTJzbl9NMTBRaVRibkZUSm8xRS1B?oc=5",
+        "source": "Cumhuriyet",
+        "topic": "Dünya",
+        "seen": "2026-12-11T12:52+03:00"
+      },
+      {
+        "title": "Uzak Doğu'da gerilim tırmanıyor! Japonya'nın hamlesi Rusya ve Çin'i aynı anda ayağa kaldırdı",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUi04aWtOam1VNXFKX29ibFdpTXNRZ2xZeGdYQUhRM0VrZnM5R05JaWR3eG85YXFXTUhRcThtaE9McTJnWTNWaWR2bWpvR2R0amlyN3diNzB1MUVmbnBkSWJiVXBYVENGaUdsaUF2cHFucm9WVGF5aWhVak0xR2hyT014aWpDMkJkb0VMejVNc0RjUG1yNk1hU210RHVhWFNUMnFxQmlnRS1od3NjTFhxZlM1dFFVQmtLREs5MXVDWDIwZw?oc=5",
+        "source": "Sözcü Gazetesi",
+        "topic": "Dünya",
+        "seen": "2026-12-11T20:38+03:00"
       }
     ],
     "hits": 7,
