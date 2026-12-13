@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-13T05:24+03:00",
+  "updated": "2026-12-13T19:40+03:00",
   "haber": [
+    {
+      "id": 6560,
+      "title": "373 Numaralı Otobüs Hattımız Normal Güzergâhına Dönmüştür.",
+      "link": "https://www.ego.gov.tr/tr/haber/6560/373-numarali-otobus-hattimiz-normal-guzergahina-donmustur",
+      "date": "2026-12-13"
+    },
+    {
+      "id": 6559,
+      "title": "373 Numaralı Otobüs Hattında Geçici Güzergâh Değişikliği",
+      "link": "https://www.ego.gov.tr/tr/haber/6559/373-numarali-otobus-hattinda-gecici-guzergah-degisikligi",
+      "date": "2026-12-13"
+    },
     {
       "id": 6558,
       "title": "Anadolu Meydanı’ndaki Etkinlik Nedeniyle Olası Trafik Kısıtlamaları ve Otobüs Güzergâhı Düzenlemeleri",
@@ -35,18 +47,6 @@
       "id": 6553,
       "title": "Kızılay–MTA Arasında Alternatif Otobüs İşletmesi",
       "link": "https://www.ego.gov.tr/tr/haber/6553/kizilaymta-arasinda-alternatif-otobus-isletmesi",
-      "date": "2026-12-09"
-    },
-    {
-      "id": 6552,
-      "title": "355, 374 VE 389 NUMARALI OTOBÜS HATLARI NORMAL GÜZERGÂHLARINA DÖNDÜ",
-      "link": "https://www.ego.gov.tr/tr/haber/6552/355-374-ve-389-numarali-otobus-hatlari-normal-guzergahlarina-dondu",
-      "date": "2026-12-09"
-    },
-    {
-      "id": 6551,
-      "title": "351 NUMARALI OTOBÜS HATTI NORMAL GÜZERGÂHINA DÖNDÜ",
-      "link": "https://www.ego.gov.tr/tr/haber/6551/351-numarali-otobus-hatti-normal-guzergahina-dondu",
       "date": "2026-12-09"
     }
   ],
@@ -91,78 +91,77 @@
     "usd": {
       "v": 51.207,
       "src": "api.frankfurter.app",
-      "t": "2026-12-13T05:24+03:00"
+      "t": "2026-12-13T19:34+03:00"
     },
     "eur": {
       "v": 55.4064,
       "src": "api.frankfurter.app",
-      "t": "2026-12-13T05:24+03:00"
+      "t": "2026-12-13T19:34+03:00"
     },
     "bist": {
       "v": 10775.95,
       "src": "Yahoo Finance",
-      "t": "2026-12-13T05:24+03:00"
+      "t": "2026-12-13T19:34+03:00"
     }
   },
   "world": {
     "date": "2026-12-13",
     "items": [
       {
-        "title": "Sırbistan'da mühimmat fabrikasındaki patlamada 11 kişi öldü, yaralı sayısı 1772'ye yükseldi",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONzByOXhWX2ZteTlIaHU0NjNUaEJWUlZhcTl0TTFENGxoZTFQU0hEcXFiY3dkdERLbTNkRU9DN2ItT2kwT0hzMnhTZmhpREdhaDAxbC1PSndfQUptZE4wTzJtbGJJVVNJX0ZHX3JtRTB5WFBqZmU4dDQ2LXV1S0p6dVJfWnctOFJxSnFxbF9lRTBYQTg4UHROS3J5MXJqM3RDSHU4TUhfamFyekN6cHFNby1jM2ZpTXVZRklJcXcwOEFLbGdENXc?oc=5",
-        "source": "Anadolu Ajansı",
-        "topic": "Dünya",
-        "seen": "2026-12-12T22:35+03:00"
+        "title": "Donald Trump erupt at Zelensky in tense 50 - minute phone call demanding go to Moscow",
+        "link": "https://www.aol.co.uk/articles/donald-trump-erupts-zelensky-tense-020303000.html",
+        "source": "aol.co.uk",
+        "topic": "Çatışma",
+        "seen": "2026-12-13T06:00+03:00"
       },
       {
-        "title": "Eisenkot’a karsı herkes temkinli! Netanyahu gitti, soru işaretleri kaldı",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYWdQNG01QzJKODJ4aklsQ1pQU2ZNNnNZSnZzNkhVN2poR0lpVlhRSExWRjRvZi1WM20yZ2c0OVZzeW5acUVBWjgxX2V1SWxldWJFUmVycGtDM2tqdGUzb3B1TnFMWGNabmtWUlpVYy0wemRjdHp4NThrdDhHM2xVWlQteHNQT3dPMVhRcC1HbDUwLXlQUVRma3NGRmdxXzJmeXhLd3ppME9oVGUtdWlMTkVR?oc=5",
-        "source": "Hürriyet",
-        "topic": "Dünya",
-        "seen": "2026-12-12T02:32+03:00"
+        "title": "Job numbers likely to further reflect weakening economy",
+        "link": "https://www.oberonreview.com.au/story/9408058/job-numbers-likely-to-further-reflect-weakening-economy/",
+        "source": "oberonreview.com.au",
+        "topic": "Ekonomi",
+        "seen": "2026-12-13T06:00+03:00"
       },
       {
-        "title": "ABD'de bir camiye düzenlenen silahlı saldırıda bir kişi hayatını kaybetti",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMTnNXbmNmZUdoSlRHYVAycEtxcnN5TnRQRUxBR1BWbUxmWDlkb1hDNTNPb1JMWTZyWDZUYi0ycEMtUHhHXzVkclhFTm5sNUU2VEhkby1IWTE5bnhpRlHSAWNBVV95cUxOaXZsak1GMTc2UnhaU3k5NG8wdXRyRWttM2s0X3VocUVlei1vZGNRS2ROa2JHRTZqS0ZhenZPQU51NEpqUUFtcTBDREhBTzZDZGV3MFBoNVd1RzRjenhlSThhQ1k?oc=5",
-        "source": "BBC",
-        "topic": "Dünya",
-        "seen": "2026-12-12T02:01+03:00"
+        "title": "Donald Trump erupts at Zelensky in tense 50 - minute phone call as he demands go to Moscow",
+        "link": "https://www.aol.co.uk/articles/donald-trump-erupts-zelensky-tense-014900000.html",
+        "source": "aol.co.uk",
+        "topic": "Çatışma",
+        "seen": "2026-12-13T06:00+03:00"
       },
       {
-        "title": "AK Parti Sözcüsü Çelik'ten İsrail'in Suriye'nin güneyine yönelik ihlallerine ve ABD'deki cami saldırısına tepki",
-        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNklMY1hwUk5FNTI4RHhTa2N3TVBXcDJrZWNpQjJzNHZoZ1NWT0FyTEllaGh1OVA2YmlsMHRFelZtUng1ZnlRMEhibURIZ05RUHJmNjUxcDVMVk9FRkZqRHRodEJYX0VJQ1NyRjFTc0VJSVlHaTBva2VUUGtNUW1ISGx5aW55X3pIRjNHeF9sWmdHb3pMQ2NoUFhGRlloMmlzb09vTkxDaUxwODROczZtS0JjM3lZdGx2LURIdWI3OGQxd2hBUzhVNjdKcVM2TkRLcWhGTk51SXZ3Z3VEZGFwbnNNZlhhQQ?oc=5",
-        "source": "Hürriyet",
-        "topic": "Dünya",
-        "seen": "2026-12-12T12:49+03:00"
+        "title": "Every Oil Shock Like This One Ended With Demand Breaking - And The Fed Just Hiked Into Another",
+        "link": "https://www.zerohedge.com/markets/every-oil-shock-one-ended-demand-breaking-and-fed-just-hiked-another",
+        "source": "zerohedge.com",
+        "topic": "Ekonomi",
+        "seen": "2026-12-13T06:00+03:00"
       },
       {
-        "title": "Almanya'da aşırı sağcı AfD siyasi dengeleri nasıl sarstı?",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jTUMxV2ZGUDhQRXBCQTBiR0VyeWEzeEI5OC1jYjhKYm5KZFdsNnAwM2VReXJsUXMtNllxdEhvVVFlbmc0VGxaangzTld6TUNCZWUxT0V5YWZJejVERlHSAWNBVV95cUxOTlNrVlFoaTVWVmdlNGx5OG5KajJPREhqU3k3a3cwdXR6cHMyWDlHQUV2eGRjbER4dVN3RC1mc0p0cExtZFNnaVM1SWxOLTJqWjRQUGF4cldKbWRqZS1iWkpYbHM?oc=5",
-        "source": "BBC",
-        "topic": "Dünya",
-        "seen": "2026-12-12T11:12+03:00"
+        "title": "Zelenskyy renews invitation for Trump to visit Ukraine as holiday ceasefires are set",
+        "link": "https://www.durangoherald.com/articles/associated-press/zelenskyy-renews-invitation-for-trump-to-visit-ukraine-as-holiday-ceasefires-are-set/",
+        "source": "durangoherald.com",
+        "topic": "Çatışma",
+        "seen": "2026-12-13T06:00+03:00"
       },
       {
-        "title": "Trump'ın Zelenskiy ile telefon görüşmesinde sesini yükselttiği öne sürüldü",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVlhSSV9XSkZpdjZEYXpwR29EYkFCN2pDV3E4NWNveWRIVjRQX3ZVVE5mNFlsSUFuenVra3psS0k5aFJsbXBLNEpCOGJ3MDNzajFtUzh3MUpwa0xrQmRBcGp2dnZ6TFh1dXY3eElMU1VoOFlITGdxb3pJTzM0SzB0QWNaSWZiOUllNUhkN1lRRU44WGFIaFBZVFE1NjJZeEd6NXJHeHpzQ1pST3VpRllUUTNTMG11MW1vRzNDMw?oc=5",
-        "source": "Cumhuriyet",
-        "topic": "Dünya",
-        "seen": "2026-12-12T20:26+03:00"
+        "title": "Modi: Idea born in Waterloo, take shape in Bengaluru: PM Modi lays out vision for India - Canada ties | India News",
+        "link": "https://timesofindia.indiatimes.com/india/idea-born-in-waterloo-take-shape-in-bengaluru-pm-modi-lays-out-vision-for-india-canada-ties/articleshow/136692581.cms",
+        "source": "timesofindia.indiatimes.com",
+        "topic": "Ekonomi",
+        "seen": "2026-12-13T06:00+03:00"
       },
       {
-        "title": "Belçika’da hükümet düştü: Kral Philippe istifayı kabul etti",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMHBqLUs2ZWdtcUhfeVBMWU0zeXJKdjF0RWMydzRpcHphMjNJREs1bmpMWjlDN1pxV1Q3S0stUmMzMS1JclNzdVdOdGVRaU9PeGxja3c0bnpnUmFNM0pmcHhMX0c2Wk5jVHpuRlZ0N212YWs4UW5ZZ05XaWltcjZpcVpCeFJMSXlnYzRibWg2VHJGQWFlY3c?oc=5",
-        "source": "Sözcü Gazetesi",
-        "topic": "Dünya",
-        "seen": "2026-12-12T18:31+03:00"
+        "title": "Daily World Briefing, Dec. 13",
+        "link": "http://www.asiabulletin.com/news/279500638/daily-world-briefing-dec-13",
+        "source": "asiabulletin.com",
+        "topic": "Çatışma",
+        "seen": "2026-12-13T06:00+03:00"
       }
     ],
-    "hits": 7,
-    "src": "rss"
+    "hits": 2
   },
   "ok": {
     "haber": true,
-    "news": true,
+    "news": false,
     "markets": true,
     "world": true
   }
