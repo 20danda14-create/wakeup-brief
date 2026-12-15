@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-15T05:50+03:00",
+  "updated": "2026-12-16T01:54+03:00",
   "haber": [
+    {
+      "id": 6565,
+      "title": "355, 374 VE 389 NUMARALI OTOBÜS HATLARIMIZ NORMAL GÜZERGÂHLARINA DÖNMÜŞTÜR.",
+      "link": "https://www.ego.gov.tr/tr/haber/6565/355-374-ve-389-numarali-otobus-hatlarimiz-normal-guzergahlarina-donmustur",
+      "date": "2026-12-15"
+    },
     {
       "id": 6564,
       "title": "ELEKTRONİK ÜCRET TOPLAMA SİSTEMİ’NDE PLANLI BAKIM ÇALIŞMASI",
@@ -42,119 +48,113 @@
       "title": "Anadolu Meydanı’ndaki Etkinlik Nedeniyle Olası Trafik Kısıtlamaları ve Otobüs Güzergâhı Düzenlemeleri",
       "link": "https://www.ego.gov.tr/tr/haber/6558/anadolu-meydanindaki-etkinlik-nedeniyle-olasi-trafik-kisitlamalari-ve-otobus-guzergahi-duzenlemeleri",
       "date": "2026-12-11"
-    },
-    {
-      "id": 6557,
-      "title": "AKM METRO İSTASYONU VE ANADOLU MEYDANI ANKARAY İSTASYONU’NDA GEÇİCİ GİRİŞ VE ÇIKIŞ DÜZENLEMESİ",
-      "link": "https://www.ego.gov.tr/tr/haber/6557/akm-metro-istasyonu-ve-anadolu-meydani-ankaray-istasyonunda-gecici-giris-ve-cikis-duzenlemesi",
-      "date": "2026-12-11"
     }
   ],
   "news": [
     {
-      "title": "Miami'de G20 Liderler Zirvesi başladı",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaW9aM0YzNTFFbXp0elNHYTlYTEFnQXFGdTJydTBKenFmZXc1cmo3ZGV3MFFEQklsS2ZOeTdpbDhlN1BxZDJfeHA4TXB4ZnJTM2h1b3ktRkw2TS1HOGNhQlNQempZcEdSc0NEdHpJVVZjUnJzNXpGT2xpcjE0cE1qQzdR?oc=5",
-      "source": "Anadolu Ajansı",
-      "tag": "Türkiye",
-      "published": "2026-12-14T21:55+03:00"
-    },
-    {
-      "title": "Eisenkot 'Geç kaldık' diyerek duyurdu: İsrail kabinesinden oybirliğiyle '7 Ekim' kararı",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNa1E3UkJRWHBOZnpDbVVpSXlFMEFzSS1Lc2YwejFjbmVfRGZBMDdTS1VVTzY0eC1XMGRweU42S0FtWTI0ZW9KOVJQT0dpa3ZaeEQtd3JkRmlCQWZfV0FrcEZsTThxdkFFS3NyTzlESWUyby1ZRzBUUWJ0NjNJQ1VmU0RaZ3dScXExUDJRY0FpNDk1VUtCcnFBV3JXd0NUd21RTUVKc2pOd19KSXlFUVp0RUY3dVpSZzJLSklsZm5LVQ?oc=5",
-      "source": "Yeni Şafak",
-      "tag": "Türkiye",
-      "published": "2026-12-14T13:08+03:00"
-    },
-    {
-      "title": "İkinci toplantı yarın: Asgari ücret için beklenen rakam hesaplandı",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUGhjTG1UYjBObFVXMWFvVFBJbjRiT21wNXhSZ0JUX0hBYVNSbElWRWRBODZJaVRxUVNXZlM4dVVibVQ1emN3X2J3X01RQmFoREtZdUlxZ2JFalpqMnBFanhOcmhXRGdBa2pzZ0JXX3E0YThFWjFUSjI0MURLakdtUUlZampfczF5TW1ZTDVEV0hXMktVQ09SZzlWdWhlczdmVF84?oc=5",
-      "source": "BirGün Gazetesi",
-      "tag": "Türkiye",
-      "published": "2026-12-14T15:32+03:00"
-    },
-    {
-      "title": "Endonezya'dan S-400 açıklaması",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9TZGYxejRzbkc2TDlCTmZiT2dJS1NJdXFHWjZvSGtMVFNXaFdfUFBkZXBfRTJTaUw3ZTBBQXZCd1hwNkt3VDBmYTJVRlhaQ3BEQWl0ZExQdWFWZUh5clRMWlF2XzFsMG04cHJxbkRLdy04YS1t?oc=5",
+      "title": "Erdoğan'dan G20'de 300 milyar dolarlık yatırım mesajı",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZTFmOWlqNkhmU3RDUFQ4b2lpa0Y4NUZrZENxOGgyMTZLdnJRTjItajJDbjdyZUJCXzQxSEFQb0xEZkU0T1hlN2ZTMnR3YkhoX1EtM0pXZ3hacmg4dVNZOVVDdkgtNTN1WVE0dkRLM1RWMFJUck55MWF3QXV5cHJ5OE55WVZIU1N5bC10eWpFQ0FVMDA?oc=5",
       "source": "Bloomberght",
       "tag": "Türkiye",
-      "published": "2026-12-14T14:18+03:00"
+      "published": "2026-12-15T21:18+03:00"
     },
     {
-      "title": "Denizlerimizde (Ege ve Doğu Akdeniz) Fırtına Bekleniyor!",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jVWJfSl9ETEoxeU9ZbFBnaUJ2c2c2bVlpQnp4SHV6T2RCR1ZPVHN3X3JMU0ZBNG52bE5sTi1RMEVKaDl4TmF1LXhIVElJRmNtcjkxZ29mSUQxaExld0QtOXJCcjg4QzA?oc=5",
-      "source": "MGM",
+      "title": "Son dakika... ABD Başkanı Trump: Erdoğan çok iyi bir lider... F-35 ve F-16'lar hazır",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWGxaaEg1RVNjR2VCSjNVY0QwRmNybEE3QUZQR2V3NENVMGtMRVRrb2ttLWpEZzJiWkpjRk9yOE9qY09MVVBZRnRqR0FieGtnb0xZeDNWTk03NWswY2tUMHpUVExZdUgzR3E0MGRwNmN5cFJxVkNtSzIySUltd3ZxLTZwYUJEWF9XVkNuLWRvaWhqY2xka2l1VHUtbmlud2ZCVFE0OVJB?oc=5",
+      "source": "Hürriyet",
       "tag": "Türkiye",
-      "published": "2026-12-15T00:24+03:00"
+      "published": "2026-12-15T19:49+03:00"
+    },
+    {
+      "title": "Murat Muratoğlu: Haberler iyi değil artık arabaya da vize var",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUjdZdmxnM2xNOG00dDlhR2NBazhiM1BibmhhNHNkU05qbjF4eGVyaW5Ta0x2WlFkU3BfZThMOC1nMTRfcnJzY3laeC1PeFdzZDYyeUJxU1c1YVllOXF2YnY1ejZ1UkJIaEE1TXg0aXVITlBuc25YSjc3M2piYmY4SDB4aEZtSGJSZV9ZWjBOQQ?oc=5",
+      "source": "Diken",
+      "tag": "Türkiye",
+      "published": "2026-12-15T07:53+03:00"
+    },
+    {
+      "title": "Asgari ücrette ikinci toplantı bitti: Kulislerden sızan rakam belli oldu",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ1FTb2UtOEVRcS1YalFBTXY5SUpVb3kzWXppeGlWcnYtb1I1b3NHVl9jWUh3LTJZVWt6Z0VZSGlBbU51cUd6RktnUGl2cndZcWd1MGdGMnVNcGRmSzFTRTVyV19lNlVPMm11OWFYTjJyekVUcUxxLUliUGpXcF9ZQnQybS1mMk9XTmIwRDZpTDkyd1FaamE0TmRTZk1UOU1YQm9fWTJfSdIBrAFBVV95cUxNa0liZ0p5OEZNc0NQTFRHdjJHejNNRURGTjFoNWlXd0ZvZ2k1Wm8yeGlsU0s0NkRYSTRpclM5YlF5S0lCZDlhTW1yS0JuWWVpQlNJYTFUQmFzOVBsaVVsMllGc2IzY1REWmpyVUdtdFZleml2akhjVm43RUJBUkZ5bUxDNTI0bVlqaU5NN1JKYWx1NjdhSUk3bTRpNlFjMzUyakRsVFVIRTlqTnlS?oc=5",
+      "source": "Sözcü Gazetesi",
+      "tag": "Türkiye",
+      "published": "2026-12-15T12:09+03:00"
+    },
+    {
+      "title": "Bakan Gürlek'ten fon soruşturmasıyla ilgili açıklama: Hiç kimsenin gözünün yaşına bakılmayacak",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQODBNbVVlY0k1T2VXNGg0bjVKamlpUnNBSjNfTWRGRU1fbVZFWHVsRFpHNmNmV3UyNDdJNTRRbFBHSEd3SEZoNU5XYnVsZW9hQWgxUTdyUDNVNVdlRnJidWFlSWl6ekxxbHZSV0p5dklXRlNJTmgxcU15MV9DMzhsUHdPZkcteUlGbVA2UXR3NFpiUdIBlwFBVV95cUxNLW1CV2RhUHBrNnNSZFZscWhjeUJZLVRVVmRBM2d5VjRha1BqdUM0ZnVOOGtZSXZNZlc2bnpBVkl5SHZNNWVlYjFuSU1tbDJLR0pLRGZ2NWpETjdEX3VqTWxQS3hJbVQxOXVLZzB6bWtRN1h0VjZZcUJ0c2h6RmpiajBnZWVPLXZiWlQxNE1HQnFWem0wWGJz?oc=5",
+      "source": "Sözcü Gazetesi",
+      "tag": "Türkiye",
+      "published": "2026-12-15T21:23+03:00"
     }
   ],
   "markets": {
     "usd": {
-      "v": 51.231,
+      "v": 51.25,
       "src": "api.frankfurter.app",
-      "t": "2026-12-15T05:50+03:00"
+      "t": "2026-12-16T01:54+03:00"
     },
     "eur": {
-      "v": 55.0944,
+      "v": 55.0071,
       "src": "api.frankfurter.app",
-      "t": "2026-12-15T05:50+03:00"
+      "t": "2026-12-16T01:54+03:00"
     },
     "bist": {
-      "v": 10888.3,
+      "v": 10896.56,
       "src": "Yahoo Finance",
-      "t": "2026-12-15T05:50+03:00"
+      "t": "2026-12-16T01:54+03:00"
     }
   },
   "world": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "items": [
       {
-        "title": "G-20 zirvesi: Putin 'Ukrayna Savaşı bir işgal değil' dedi",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1T1FfSzFhY2NtV1hXam5oazhaYnhvdERwaUV2UE9NUE1JNTlpNzVCMmVCM3dQYjI2dGNPNTltVUN6YU1hWWViUFZkSTRfM2ZROGhBWGlVZUxmZjBNWmfSAWNBVV95cUxQQnBGR0JNTkUwOFUzTTlLLWVRUFB0blp4SmlLZzJ4S0ZzZXJRVHc2aC1CWXhQSzNqMmZuVFI1Z1IxSXdtNWEwWUVpMld1eWRuNFZFWXhDdzdmOEtOWmZmbjYzZUE?oc=5",
+        "title": "Zengezur Koridoru imza töreninde Trump'tan 'F-35'ler teslime hazır' mesajı",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13M1VUWDVCek10OWFYS2xyTDJDRjdieG9ISUlQRWFpQWI2R0N4blJSbmJkQXdmeXBnX08xcUZWSlg1QTFHeUVia2tKTmJXbEs0QmZoc1Y5VFV4OGFyTGfSAWNBVV95cUxOZVhJRjBkR2RvR0pnajhnWjg2dC0tLVh0eUxDQmJGeWVmRm02Wm9veC1CN1BpaDM3dkJ3ZWRid3pueFRpVG5manF3c21fM3VqQXZrdkttV0FlTmx4Y3NGOHF3NDQ?oc=5",
         "source": "BBC",
         "topic": "Dünya",
-        "seen": "2026-12-14T23:34+03:00"
+        "seen": "2026-12-15T21:46+03:00"
       },
       {
-        "title": "Eisenkot hükümeti 7 Ekim için soruşturma komisyonunu onayladı",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeXZOU29NUEdnTlg1N05VdEY5RW1IZWdDY1FEcEdMWU9YVS1kSmFSQVBUNkVKeDd5eFBueTZ3OGFpYjk2MlRvZ092aDFGSUpvRXhsYUhsMllFVDdtNjN5VTVSZkM5ZnFiWnBneUUxWlVvOFNvOE9nbHU4bmN5ZG95SzJCMFdtYXY1dzVvODZyRzBjVndpUVE?oc=5",
-        "source": "Diken",
+        "title": "7 Ekim kayıtları soruşturması… Eisenkot, Netanyahu’nun eski özel kalem müdürünü görevden aldı",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRUhpVHkyWWFfZ0kwSUxMYkNGbzMxVWZOeUd0ZWtqY2xjR0k3WDRMMkphdl84dVJBZTkyMmhHZ2wzZW8wS01JRGtMbXkxdGhmUWM3WFpMdDE3a0UzTng0SGZhODY2MDc4Y3NIZ3ZJOWZ2NkwzZXBaMUVIUEJ0MzZodGd5MXdHRFFVa1lzd3U2b0QtYkh4QW95NEcteWt6SlRYMkZvT1l5ZTRoSURENFRPa2E1RVBvSG5taTc4a2dnTGlFaTBhaW1JS0V0VW5wOVdY?oc=5",
+        "source": "Cumhuriyet",
         "topic": "Dünya",
-        "seen": "2026-12-14T13:33+03:00"
+        "seen": "2026-12-15T19:28+03:00"
       },
       {
-        "title": "Suriyeli Kürtler'e vatandaşlık veriliyor",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbk4zTllzdGk4SG9UU1pTcVRPeXA4UGVHMlBfdTdpT0lLaFl2Q3VFcW9wVE1yelRFYXc2OUctNnJPdkFUS0c4eTFLVHF6REhjUEV6MGhXdk52NkJaclRXNFBRWFNlNmZZd0Z2WURtVGRtczJXR0M3Q3NpLXA4OXdtSzJaejNhbjA?oc=5",
-        "source": "Habertürk",
-        "topic": "Dünya",
-        "seen": "2026-12-15T01:48+03:00"
-      },
-      {
-        "title": "Rusya ile Ukrayna arasında geçici ateşkes anlaşması",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONkxUMGxBZnUwR0swbDhCUlNSOFp4ZmFRR2Z3ZmtJd1lLSG9mQ3VrTEpaa3ZrdThua0VtY3h2bWVkQnRLWTF6YlZKTnNpbGdWSVIxZThxSnNjREtLOEJ2a3Y1RGtLLTkycjdBb1ppR2pkSWg4TVF5X3pseGJqT0NOT1A5YU1OVURNVVh1dnRfSEgtS1NKSnJXUHBn?oc=5",
+        "title": "G20 Zirvesi’nde dikkat çeken detay: Cumhurbaşkanı Erdoğan ‘Türkiye’ tabelasını yanına aldı",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOR3Z6X1B1VFBWRzg1WnpvcDdMOTBUTDFmUHJnMWFoVFBaVHJmcktrOHprOVJFZk9YZUpNWFVRbERQcFpMVVdON2UzY3VXUkl1QUltcGFJTG9nd0Vwd0FnRVpTZWltOUZqWndrT2V4UDFRSnlkOTEyYW40M0dVOWxwcGFpQkZaalROaGNNTE40bHQzRGVvX1ZFVGJyRENhTW5MWmtyWTZabTVacWlqZW0xTjdfa3Exa25NbVlqb2htVVg0NnIxT25kOW5B?oc=5",
         "source": "Hürriyet",
         "topic": "Dünya",
-        "seen": "2026-12-14T16:40+03:00"
+        "seen": "2026-12-15T23:56+03:00"
       },
       {
-        "title": "Cumhurbaşkanı Erdoğan, Azerbaycan lideri Aliyev ile Ermenistan Başbakanı Paşinyan’ın sohbetine böyle katıldı",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNS3VVNFdRQTF3T0ZjaXNGQzhVNG9JR3NFZjgwZzQwc3VXWUNReDR6bW5pSi00WUxnUll6Y1FmalJGanlHbHJVVUdTT3lxRk04N0tzZkdQTzF6ZGR0b0dDTHRtekxCclllSnNzV0stMFBTUmR4VG5BRWlkdk5od1hia3pra3Y0djBtMlhpd3J4cF91TnRVT2s1dVF1TGFCT1k0cmEtSzI0ZjFOaDE3MkJWbEI5WTNwQ0tIYmtnT3k3Y2xIVUJYdjdBcWQ1a2PSAdIBQVVfeXFMUHpmd0ExY0hfRENEZHVNaDNwWUtiNG5rc053VEJXSEI2dUZUaVhxVXNCZGEwVll4UEktcjJMTEQ4NFVWa0NRa1Y5QmgwTldTRUdDZ2JUWmRvMWhRd2tkWmdSaEFMQzJMUTRlMkRlSWIwZmJmY2FEN19xRncxNFdLdFN6QlZqU1AtLWI4bHlVLUNnZ0l1UnhSR0ctY09JWE1kcUVJbEllWnlZdGZqcUFmZWEwNzVQc1NyNFBhbkZ5ajFieVhzekxfYVVlY1h1d2RiRXdB?oc=5",
+        "title": "Zelenskiy: Rusya savaşı durdurursa seçimde aday olmayacağım",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY1d0SUxENElaREdWRFhjbDRNWUJnNUVkcjFYRExjRjM3U1Y5TWNnTFUybTdxdGVFUHdiLVB5aHhxdEN0Vjg5ZHlSSWJhVHRXamxnM0lnOFdQMjJPSE81emp5UktObDZyYm90N21NNlRfWGxUR1hQM19kMVRlaDhtSlJzZXIyU05HdzZHc0c0dHVPTjFQSFJxUG9VS19KeS1iQ1E?oc=5",
+        "source": "Milliyet",
+        "topic": "Dünya",
+        "seen": "2026-12-16T00:04+03:00"
+      },
+      {
+        "title": "Son dakika... Zelenskiy: Putin savaşı bitirirse gelecek seçimde aday olmam",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRDFneFR3VUczd1FGUDJ5OUdxUmdfTV9fOTNfMEc5OXFUTVNoZ3ZfcG5fS3RiSlZvenRsSVBwRGM3QnNoNkFNckFTZm53Yi0xT1dHZ1JwaUptWDZTVVN2bDJfMkhhUl9jMTZ0dS1uU1NNbnh4SC1xRmJYU0VBNi1JLXR3cXZENUlmMjZuRGRoMWUyRkY3SThIYmkxUkVULTI1ZjlmNEZn?oc=5",
         "source": "Sözcü Gazetesi",
         "topic": "Dünya",
-        "seen": "2026-12-14T20:35+03:00"
+        "seen": "2026-12-15T23:57+03:00"
       },
       {
-        "title": "İsrail'in yeni Dışişleri Bakanı, Gazze'deki trajedi için tavrını belli etti",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWGlUbXRGdnhZcUVDdS1lZHZ2cG9wUWpxMEd5QkdUd3JsSDNxM2VvaERvZDZBMXR3d29wT3ZBYW5kbG1wWUFrUU5JMkhyYWFBU0l4cFc1SWQwWGRVNHp2U1ZNWUdHTXZzTmI2cUp1VkN5TDRhb1U4MnZSX0dONTNUNEhKTGxZTXYzelhmaEp2bDhIWGFmMm5iTGs0WDU3d9IBmgFBVV95cUxPQnVTMU1ucTFjbkNLRXdrel9jU09fMEhfbm1vR0RWUlF5QXJBa2k5d3ZOeGZ2ZmxBWGJaQlJyV3VCY0p5NTBXazJ1N3l3TVpac0tGbmZYdElUSXNrdUlSdkRESS1RNk5hRTZLOWJXSmpMR0dlSXBUU1FkOTdBdl92R2x4ZFBSOFN4bXRLbXUzdkNuaHNzSDh0Mk1R?oc=5",
-        "source": "Haberler",
+        "title": "Her 3 saatte 1 kişi öldü: İsrail'de hükümet değişti, Gazze'de zulüm değişmedi",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa1BKMGNEcUh2TktOTHk5dXI4RE1VQ1ZFR09jRTZ5R21YUVlwQ3lhTmZlc2p3U0VKSW82SEJ5MHZLTlg1NHRfc19PMHpweGU2SnBNWVd2SWdhV2J4cVJJdnNoQklISXcxUjRRVEJVQTQ0MnFqdHRESExmZS15MXItZjBZakVNMUdWQWxGMzV4b1UxbDVhY084Y3hvVEdBVzVmQU5ZM0FSLUxPdDE4?oc=5",
+        "source": "Sözcü Gazetesi",
         "topic": "Dünya",
-        "seen": "2026-12-14T14:13+03:00"
+        "seen": "2026-12-15T15:33+03:00"
       },
       {
-        "title": "Türkiye dahil 8 ülkeden katil İsrail'e tepki",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUmRBSVJjVVBrcGhtWGpXeF9ubF9Ka2JCLU1jejN0VF9PeDktdDQ1YW5GUFhxYUFmRE83Sm0xdnloTzBWLUhCTXFua2RZQU40OHEwdDU2XzA2eUlHWXJ6WHpjTExGa2M0Wld1NlhQUjg2ZEhQenBScjJIREstWjZQZ01KZnRZaE11TzJVUkRhV09fYmx6R0VybA?oc=5",
-        "source": "TRT Haber",
+        "title": "Komşu ülkeden İran'a büyük şok! Başbakandan orduya talimat! 72 saat süre verildi",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTWlZZnQ0VUZBYUNiU3pScnNFU0JXTjF1Vlg4MXJ4bU45TjFNRkRqOWYtbW9LcmNSWU44bEREeG5fTHFSYVFndk5JTGtJRU1JUmdwT2NIR2l1RzhxTkpzLV9wajN4Wkx1U0VHclpyZlYtczRCekxlMWs2WlJGVFdIZFp4T2M1ZV9ObXR2OFl4UTUwUU1zcHg4YzVEd3c0WG1KTWoyMC1YbEFib2dDMGxTS3U3cVQwMGZSTHfSAcQBQVVfeXFMTU1nbmx6Sm9EbE51TWg2Y3hvWEJYNVltUWhCQUVzeEp1UEh4bG9JUXY3ekw1blB2Vy12bTVwbWpNN2Z6LVc5OEI3amZPQXVJZlJrZkpNdTlQSGpiNHRvTFMzYUpCVWdZVG1tRE9ObUxGQnZYMXEweXNyWlpJeGpyZVJ1WmVyWWNYTHJUSWxrUVNqT3U4SHJSS002YV9xTTNjTmlxLUllTW5vVE9PRVhXUmdyUzNsWXFvMTVSMHV3NDJUVmhBZQ?oc=5",
+        "source": "Haber 7",
         "topic": "Dünya",
-        "seen": "2026-12-13T20:08+03:00"
+        "seen": "2026-12-15T21:58+03:00"
       }
     ],
     "hits": 7,
