@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-14T09:44+03:00",
+  "updated": "2026-12-15T05:50+03:00",
   "haber": [
+    {
+      "id": 6564,
+      "title": "ELEKTRONİK ÜCRET TOPLAMA SİSTEMİ’NDE PLANLI BAKIM ÇALIŞMASI",
+      "link": "https://www.ego.gov.tr/tr/haber/6564/elektronik-ucret-toplama-sisteminde-planli-bakim-calismasi",
+      "date": "2026-12-14"
+    },
+    {
+      "id": 6563,
+      "title": "258 NUMARALI OTOBÜS HATTINDA GÜZERGÂH DÜZENLEMESİ",
+      "link": "https://www.ego.gov.tr/tr/haber/6563/258-numarali-otobus-hattinda-guzergah-duzenlemesi",
+      "date": "2026-12-14"
+    },
+    {
+      "id": 6562,
+      "title": "528 NUMARALI OTOBÜS HATTINDA GEÇİCİ GÜZERGÂH DEĞİŞİKLİĞİ",
+      "link": "https://www.ego.gov.tr/tr/haber/6562/528-numarali-otobus-hattinda-gecici-guzergah-degisikligi",
+      "date": "2026-12-14"
+    },
+    {
+      "id": 6561,
+      "title": "355, 374 ve 389 Numaralı Otobüs Hatlarında Geçici Güzergâh Değişikliği",
+      "link": "https://www.ego.gov.tr/tr/haber/6561/355-374-ve-389-numarali-otobus-hatlarinda-gecici-guzergah-degisikligi",
+      "date": "2026-12-14"
+    },
     {
       "id": 6560,
       "title": "373 Numaralı Otobüs Hattımız Normal Güzergâhına Dönmüştür.",
@@ -24,102 +48,106 @@
       "title": "AKM METRO İSTASYONU VE ANADOLU MEYDANI ANKARAY İSTASYONU’NDA GEÇİCİ GİRİŞ VE ÇIKIŞ DÜZENLEMESİ",
       "link": "https://www.ego.gov.tr/tr/haber/6557/akm-metro-istasyonu-ve-anadolu-meydani-ankaray-istasyonunda-gecici-giris-ve-cikis-duzenlemesi",
       "date": "2026-12-11"
-    },
-    {
-      "id": 6556,
-      "title": "558 NUMARALI OTOBÜS HATTI 14 ARALIK’TAN İTİBAREN 239 NUMARASIYLA HİZMET VERECEK",
-      "link": "https://www.ego.gov.tr/tr/haber/6556/558-numarali-otobus-hatti-14-araliktan-itibaren-239-numarasiyla-hizmet-verecek",
-      "date": "2026-12-10"
-    },
-    {
-      "id": 6555,
-      "title": "​KAMUOYUNA AÇIKLAMA",
-      "link": "https://www.ego.gov.tr/tr/haber/6555/kamuoyuna-aciklama",
-      "date": "2026-12-10"
-    },
-    {
-      "id": 6554,
-      "title": "METRO SEFERLERİ NORMAL İŞLETME DÜZENİNE DÖNDÜ",
-      "link": "https://www.ego.gov.tr/tr/haber/6554/metro-seferleri-normal-isletme-duzenine-dondu",
-      "date": "2026-12-09"
-    },
-    {
-      "id": 6553,
-      "title": "Kızılay–MTA Arasında Alternatif Otobüs İşletmesi",
-      "link": "https://www.ego.gov.tr/tr/haber/6553/kizilaymta-arasinda-alternatif-otobus-isletmesi",
-      "date": "2026-12-09"
     }
   ],
   "news": [
     {
-      "title": "WhatsApp, Instagram ve Facebook çöktü mü? Meta platformlarında erişim sorunu!",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQl9tdTFBMUVwclE2QjdWbkhCYWd4Zko4ZnJPaUJDMXB0S05HdHpxU2Ezd3k2N3ZsclVfMkw4anBhLTk3M09fZ2pSekQ2QXlGU25CV2lUckhMR0FTVTg2V00xOGJCNFJNLW9xeUFJMTFMRFJJRmhCdnkycFZzTmQ4aEEta3FmS3p6S2JiYVpUdzBXTXh3eDExUkpHMjlsMjRSS2pnbElBalhSQkkzZ3pkZ0VINlZVLVVjTVE?oc=5",
-      "source": "Hürriyet",
-      "tag": "Türkiye",
-      "published": "2026-12-14T09:21+03:00"
-    },
-    {
-      "title": "Cumhurbaşkanı Erdoğan ABD'ye gitti",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5VQkk2YlZlV1lfQ0lFalVDUVhHQWdDai1aN0JicHp2cFJ2UTlJVXdsX25lX0Z6QXR1SVFESktlcmg3R1pYRmgtTmEzSDA5MTVfd2h6dDhwYXA3eXVPd2ZjNTg1cmw1YTh1Mld3UVBmRW9yMWNfdEk1Mk9Ic3AxQQ?oc=5",
+      "title": "Miami'de G20 Liderler Zirvesi başladı",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaW9aM0YzNTFFbXp0elNHYTlYTEFnQXFGdTJydTBKenFmZXc1cmo3ZGV3MFFEQklsS2ZOeTdpbDhlN1BxZDJfeHA4TXB4ZnJTM2h1b3ktRkw2TS1HOGNhQlNQempZcEdSc0NEdHpJVVZjUnJzNXpGT2xpcjE0cE1qQzdR?oc=5",
       "source": "Anadolu Ajansı",
       "tag": "Türkiye",
-      "published": "2026-12-14T00:23+03:00"
+      "published": "2026-12-14T21:55+03:00"
     },
     {
-      "title": "Küçükçekmece'de 10 katlı binada yangın",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNak9ER0UzeVdkZTdTYjR4c0pzQ2dmeWVOc3d1MkU2ZF9qWE04d09rQnFON3E0MHV4Q2cwNlAyNGp2Yjk1MmRDRG1Mc2hzZGRSR3dNOVRzeGJZbXBuc05tU3VfTi15ZFc1dURPSGlidjh6QTVIZU9iUy02ME56VTdDVVRDaHBzaGI3?oc=5",
-      "source": "Hürriyet",
+      "title": "Eisenkot 'Geç kaldık' diyerek duyurdu: İsrail kabinesinden oybirliğiyle '7 Ekim' kararı",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNa1E3UkJRWHBOZnpDbVVpSXlFMEFzSS1Lc2YwejFjbmVfRGZBMDdTS1VVTzY0eC1XMGRweU42S0FtWTI0ZW9KOVJQT0dpa3ZaeEQtd3JkRmlCQWZfV0FrcEZsTThxdkFFS3NyTzlESWUyby1ZRzBUUWJ0NjNJQ1VmU0RaZ3dScXExUDJRY0FpNDk1VUtCcnFBV3JXd0NUd21RTUVKc2pOd19KSXlFUVp0RUY3dVpSZzJLSklsZm5LVQ?oc=5",
+      "source": "Yeni Şafak",
       "tag": "Türkiye",
-      "published": "2026-12-14T08:31+03:00"
+      "published": "2026-12-14T13:08+03:00"
     },
     {
-      "title": "İsrail'de yeni hükümete karşı protestolar",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1uempiSmxiZjBKY3Y5Mmc4bjlXX0FmSGRyVk84Yzlyd2VEQXlJMF95bXFqMmdIZkdtUGlMU2dxbHBIc19Fd3h5Qm91MHFyWk4yaDRaTkc3Um1JSVFSN1HSAWNBVV95cUxPeHpiNG5ER2dQU1hDeWlTYlFmT2hfVno3Y3E5U1hQRXg4X21aZmVNOEZ6aDd4SFJhUFVVLVV3S0JpR3BSRDFsRHQ4eUxveU9TaERNWWs5cDQ2S2ljX2duU0cwN2M?oc=5",
-      "source": "BBC",
+      "title": "İkinci toplantı yarın: Asgari ücret için beklenen rakam hesaplandı",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUGhjTG1UYjBObFVXMWFvVFBJbjRiT21wNXhSZ0JUX0hBYVNSbElWRWRBODZJaVRxUVNXZlM4dVVibVQ1emN3X2J3X01RQmFoREtZdUlxZ2JFalpqMnBFanhOcmhXRGdBa2pzZ0JXX3E0YThFWjFUSjI0MURLakdtUUlZampfczF5TW1ZTDVEV0hXMktVQ09SZzlWdWhlczdmVF84?oc=5",
+      "source": "BirGün Gazetesi",
       "tag": "Türkiye",
-      "published": "2026-12-13T15:25+03:00"
+      "published": "2026-12-14T15:32+03:00"
     },
     {
-      "title": "Bakan Gürlek: Dört faili meçhul cinayet daha aydınlatıldı",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOUNjUEV6LWkyX3lKQXRSMUhLN054OS14VnVubzlJRkhnVkwwVWd6T3JHbC1uUWtjTG1nMElfdWtGdXN4SmxQbkN0S2FXMVQ1NnBHRDlEdDVCV1k2NHB5VFNSc2dJSjNLNnR6NndIUEFTY2F6WUNtZU1CbDNWMWFjTVhtTzM3SEozeGhoQkFrRE5QbWZ0V1ZNSmhDc3BzMmNYNS1VazFxZGU3Zw?oc=5",
-      "source": "TRT Haber",
+      "title": "Endonezya'dan S-400 açıklaması",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9TZGYxejRzbkc2TDlCTmZiT2dJS1NJdXFHWjZvSGtMVFNXaFdfUFBkZXBfRTJTaUw3ZTBBQXZCd1hwNkt3VDBmYTJVRlhaQ3BEQWl0ZExQdWFWZUh5clRMWlF2XzFsMG04cHJxbkRLdy04YS1t?oc=5",
+      "source": "Bloomberght",
       "tag": "Türkiye",
-      "published": "2026-12-13T18:05+03:00"
+      "published": "2026-12-14T14:18+03:00"
+    },
+    {
+      "title": "Denizlerimizde (Ege ve Doğu Akdeniz) Fırtına Bekleniyor!",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jVWJfSl9ETEoxeU9ZbFBnaUJ2c2c2bVlpQnp4SHV6T2RCR1ZPVHN3X3JMU0ZBNG52bE5sTi1RMEVKaDl4TmF1LXhIVElJRmNtcjkxZ29mSUQxaExld0QtOXJCcjg4QzA?oc=5",
+      "source": "MGM",
+      "tag": "Türkiye",
+      "published": "2026-12-15T00:24+03:00"
     }
   ],
   "markets": {
     "usd": {
-      "v": 51.207,
+      "v": 51.231,
       "src": "api.frankfurter.app",
-      "t": "2026-12-14T09:44+03:00"
+      "t": "2026-12-15T05:50+03:00"
     },
     "eur": {
-      "v": 55.4064,
+      "v": 55.0944,
       "src": "api.frankfurter.app",
-      "t": "2026-12-14T09:44+03:00"
+      "t": "2026-12-15T05:50+03:00"
     },
     "bist": {
-      "v": 10775.95,
+      "v": 10888.3,
       "src": "Yahoo Finance",
-      "t": "2026-12-14T09:44+03:00"
+      "t": "2026-12-15T05:50+03:00"
     }
   },
   "world": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "items": [
       {
-        "title": "İsrail'de yeni hükümete karşı protestolar",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1uempiSmxiZjBKY3Y5Mmc4bjlXX0FmSGRyVk84Yzlyd2VEQXlJMF95bXFqMmdIZkdtUGlMU2dxbHBIc19Fd3h5Qm91MHFyWk4yaDRaTkc3Um1JSVFSN1HSAWNBVV95cUxPeHpiNG5ER2dQU1hDeWlTYlFmT2hfVno3Y3E5U1hQRXg4X21aZmVNOEZ6aDd4SFJhUFVVLVV3S0JpR3BSRDFsRHQ4eUxveU9TaERNWWs5cDQ2S2ljX2duU0cwN2M?oc=5",
+        "title": "G-20 zirvesi: Putin 'Ukrayna Savaşı bir işgal değil' dedi",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1T1FfSzFhY2NtV1hXam5oazhaYnhvdERwaUV2UE9NUE1JNTlpNzVCMmVCM3dQYjI2dGNPNTltVUN6YU1hWWViUFZkSTRfM2ZROGhBWGlVZUxmZjBNWmfSAWNBVV95cUxQQnBGR0JNTkUwOFUzTTlLLWVRUFB0blp4SmlLZzJ4S0ZzZXJRVHc2aC1CWXhQSzNqMmZuVFI1Z1IxSXdtNWEwWUVpMld1eWRuNFZFWXhDdzdmOEtOWmZmbjYzZUE?oc=5",
         "source": "BBC",
         "topic": "Dünya",
-        "seen": "2026-12-13T15:25+03:00"
+        "seen": "2026-12-14T23:34+03:00"
       },
       {
-        "title": "Çin'de deprem felaketi! En az 61 kişi hayatını kaybetti",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ0p3YjNrZENCdl9fT2ZobnpoYmJOd3FrOGJETXBfcUExT1dHV2hyclBvQUFEVzBZcVlBcWFJMXdBOElER3ZXejNqMWk0LWNpM3JBUDd5Um0wajNreWd0YnlrMk00V0ZwaUQ0TGJrT3pUZW41UUZXQWw4RjlJLWhuQ3Zld0lCQWp6NGktN0ZqUjU3QTFKWmExS0d0Mk8?oc=5",
+        "title": "Eisenkot hükümeti 7 Ekim için soruşturma komisyonunu onayladı",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeXZOU29NUEdnTlg1N05VdEY5RW1IZWdDY1FEcEdMWU9YVS1kSmFSQVBUNkVKeDd5eFBueTZ3OGFpYjk2MlRvZ092aDFGSUpvRXhsYUhsMllFVDdtNjN5VTVSZkM5ZnFiWnBneUUxWlVvOFNvOE9nbHU4bmN5ZG95SzJCMFdtYXY1dzVvODZyRzBjVndpUVE?oc=5",
+        "source": "Diken",
+        "topic": "Dünya",
+        "seen": "2026-12-14T13:33+03:00"
+      },
+      {
+        "title": "Suriyeli Kürtler'e vatandaşlık veriliyor",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbk4zTllzdGk4SG9UU1pTcVRPeXA4UGVHMlBfdTdpT0lLaFl2Q3VFcW9wVE1yelRFYXc2OUctNnJPdkFUS0c4eTFLVHF6REhjUEV6MGhXdk52NkJaclRXNFBRWFNlNmZZd0Z2WURtVGRtczJXR0M3Q3NpLXA4OXdtSzJaejNhbjA?oc=5",
+        "source": "Habertürk",
+        "topic": "Dünya",
+        "seen": "2026-12-15T01:48+03:00"
+      },
+      {
+        "title": "Rusya ile Ukrayna arasında geçici ateşkes anlaşması",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONkxUMGxBZnUwR0swbDhCUlNSOFp4ZmFRR2Z3ZmtJd1lLSG9mQ3VrTEpaa3ZrdThua0VtY3h2bWVkQnRLWTF6YlZKTnNpbGdWSVIxZThxSnNjREtLOEJ2a3Y1RGtLLTkycjdBb1ppR2pkSWg4TVF5X3pseGJqT0NOT1A5YU1OVURNVVh1dnRfSEgtS1NKSnJXUHBn?oc=5",
         "source": "Hürriyet",
         "topic": "Dünya",
-        "seen": "2026-12-14T08:39+03:00"
+        "seen": "2026-12-14T16:40+03:00"
+      },
+      {
+        "title": "Cumhurbaşkanı Erdoğan, Azerbaycan lideri Aliyev ile Ermenistan Başbakanı Paşinyan’ın sohbetine böyle katıldı",
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNS3VVNFdRQTF3T0ZjaXNGQzhVNG9JR3NFZjgwZzQwc3VXWUNReDR6bW5pSi00WUxnUll6Y1FmalJGanlHbHJVVUdTT3lxRk04N0tzZkdQTzF6ZGR0b0dDTHRtekxCclllSnNzV0stMFBTUmR4VG5BRWlkdk5od1hia3pra3Y0djBtMlhpd3J4cF91TnRVT2s1dVF1TGFCT1k0cmEtSzI0ZjFOaDE3MkJWbEI5WTNwQ0tIYmtnT3k3Y2xIVUJYdjdBcWQ1a2PSAdIBQVVfeXFMUHpmd0ExY0hfRENEZHVNaDNwWUtiNG5rc053VEJXSEI2dUZUaVhxVXNCZGEwVll4UEktcjJMTEQ4NFVWa0NRa1Y5QmgwTldTRUdDZ2JUWmRvMWhRd2tkWmdSaEFMQzJMUTRlMkRlSWIwZmJmY2FEN19xRncxNFdLdFN6QlZqU1AtLWI4bHlVLUNnZ0l1UnhSR0ctY09JWE1kcUVJbEllWnlZdGZqcUFmZWEwNzVQc1NyNFBhbkZ5ajFieVhzekxfYVVlY1h1d2RiRXdB?oc=5",
+        "source": "Sözcü Gazetesi",
+        "topic": "Dünya",
+        "seen": "2026-12-14T20:35+03:00"
+      },
+      {
+        "title": "İsrail'in yeni Dışişleri Bakanı, Gazze'deki trajedi için tavrını belli etti",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWGlUbXRGdnhZcUVDdS1lZHZ2cG9wUWpxMEd5QkdUd3JsSDNxM2VvaERvZDZBMXR3d29wT3ZBYW5kbG1wWUFrUU5JMkhyYWFBU0l4cFc1SWQwWGRVNHp2U1ZNWUdHTXZzTmI2cUp1VkN5TDRhb1U4MnZSX0dONTNUNEhKTGxZTXYzelhmaEp2bDhIWGFmMm5iTGs0WDU3d9IBmgFBVV95cUxPQnVTMU1ucTFjbkNLRXdrel9jU09fMEhfbm1vR0RWUlF5QXJBa2k5d3ZOeGZ2ZmxBWGJaQlJyV3VCY0p5NTBXazJ1N3l3TVpac0tGbmZYdElUSXNrdUlSdkRESS1RNk5hRTZLOWJXSmpMR0dlSXBUU1FkOTdBdl92R2x4ZFBSOFN4bXRLbXUzdkNuaHNzSDh0Mk1R?oc=5",
+        "source": "Haberler",
+        "topic": "Dünya",
+        "seen": "2026-12-14T14:13+03:00"
       },
       {
         "title": "Türkiye dahil 8 ülkeden katil İsrail'e tepki",
@@ -127,34 +155,6 @@
         "source": "TRT Haber",
         "topic": "Dünya",
         "seen": "2026-12-13T20:08+03:00"
-      },
-      {
-        "title": "Sırbistan'da mühimmat fabrikasındaki patlamada 11 kişi öldü, yaralı sayısı 1772'ye yükseldi",
-        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSU5HdlFGaFJ2ZXI0bEpqWHVPVGdnbkNNa0VycUdzNHA4ZUVDa0hUa015c1Vyd1JtaDVQRTMydmJONWpWQm84RzJreDN2dG1HLUQwMG9wTzZWUUhXc2NMYU5XeE1MTXZ0NXZ3UHNjZ3IwS0d5WVdjYU0zZE9sajJiZmFlR05BUl9jWWVCcnJEWWdoMVVDZ19sUElWaFpNRjhHZ0Rka0FVUkRGZE5udUlMUFBzUlBKMmpfOFoza01ZY1JpcU9KWEtqckYwOXhpOFBPdjVUX3JsQlZYaVBxaXRzQ3J3?oc=5",
-        "source": "Anadolu Ajansı",
-        "topic": "Dünya",
-        "seen": "2026-12-12T22:35+03:00"
-      },
-      {
-        "title": "Trump, Miami'yi nasıl dünya siyasetinin merkezi haline getirdi?",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAwZmwyUnE2dWFSbXVsa0R5U2IwMXpkV2NsZ0JJVExsVWtPWkprM3F4TDh5R0lXT2Z5SGZ4bzQzdlRjcW1KYzdUWGpRT0pCRFhhWXc1WVowM3NRUENyWXfSAWNBVV95cUxPelNXOWVCQUIySGtLRkhNVVp0MFhUaTI1Ukc3QVVad21EQ3gyT0JtOWYwZlFZYUQybGI0bWJrczNSMVYzTTAwTHN4aGJfaEVfU0cyU3JQMzdLQXE4cE9PSHh1X0U?oc=5",
-        "source": "BBC",
-        "topic": "Dünya",
-        "seen": "2026-12-13T22:27+03:00"
-      },
-      {
-        "title": "İran: Hürmüz Boğazı'nda ABD'ye ait 1 İHA ele geçirdik",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZnJMS01FMkV3TzA1V3FJLVN1V0w2VG5FZzhZNlBRemoyN1RCZUNsR09WLTZjaVgzU3JzVU00RTVSQ05yRVlsQWVoRmQ5S28zM0pldnNRODgybGVSVFptMG1qT0thd3NfVmZ6YzJ0UVo2WTFmeFJsbUYzdGdjbHdfWGs2c1YtM2JLTXNuVkd3TXVMTnBrOVVR?oc=5",
-        "source": "Habertürk",
-        "topic": "Dünya",
-        "seen": "2026-12-13T20:24+03:00"
-      },
-      {
-        "title": "'Güvenliğimiz için bir tehdit' dediler! 'Türkiye arka bahçemizde ilerliyor'",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZFBMT0IyRkYzS0ZxOVVrRV9SNGhJeDh0R0ZqRmVSU003X3lpLVgtOVpxZFJ3YWVUSmN2aVlJQnZOU2EtMmVmZ1F1cU9tVURmbTNfamxYbnRzYWRPU0k3MUF1dnRPVkx5dUh0bDYzVkowTUhUb29pTlo1ZUdFSkZSRUQxS3VxWVdLcXZxc3llQmFIN0NYTk4tVklfNE5WR2RVNE9HNHRwczI2Ml8xamZSR9IBuwFBVV95cUxQTFp1V1VxWmdZMl9sNG1MNlRDZ3k2Qm1DT3hrZEFCXzkzZHFnaDdyQUZqaWtPWW5URmxRQWVwb1dqRnYzcHpFMk1NQXlCdHlHNjZfOGlGNHUtc2NuR2lVcUE0c2xEZ3FReGZVbHppRzNXcXlrZkgxdi1obi1EN0JEdEV0cjVjQXRqaldoMUZFcW1LZnlBd3lhcm1OTUFIeTJyTjk4ejZZM2s2MHowMGh0aEpoQ3NmVXNQZk1R?oc=5",
-        "source": "Haber 7",
-        "topic": "Dünya",
-        "seen": "2026-12-14T03:01+03:00"
       }
     ],
     "hits": 7,
