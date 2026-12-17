@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-17T17:39+03:00",
+  "updated": "2026-12-17T22:24+03:00",
   "haber": [
+    {
+      "id": 6569,
+      "title": "373 Numaralı Otobüs Hattımız Normal Güzergâhına Dönmüştür",
+      "link": "https://www.ego.gov.tr/tr/haber/6569/373-numarali-otobus-hattimiz-normal-guzergahina-donmustur",
+      "date": "2026-12-17"
+    },
+    {
+      "id": 6568,
+      "title": "Necatibey Metro İstasyonu A Girişi Geçici Olarak Kapatılacaktır",
+      "link": "https://www.ego.gov.tr/tr/haber/6568/necatibey-metro-istasyonu-a-girisi-gecici-olarak-kapatilacaktir",
+      "date": "2026-12-17"
+    },
+    {
+      "id": 6567,
+      "title": "​447, 492, 493 ve 494 Numaralı Otobüs Hatlarında Durak Düzenlemesi",
+      "link": "https://www.ego.gov.tr/tr/haber/6567/447-492-493-ve-494-numarali-otobus-hatlarinda-durak-duzenlemesi",
+      "date": "2026-12-17"
+    },
     {
       "id": 6566,
       "title": "373 NUMARALI OTOBÜS HATTINDA GEÇİCİ GÜZERGÂH DEĞİŞİKLİĞİ",
@@ -30,54 +48,29 @@
       "title": "528 NUMARALI OTOBÜS HATTINDA GEÇİCİ GÜZERGÂH DEĞİŞİKLİĞİ",
       "link": "https://www.ego.gov.tr/tr/haber/6562/528-numarali-otobus-hattinda-gecici-guzergah-degisikligi",
       "date": "2026-12-14"
-    },
-    {
-      "id": 6561,
-      "title": "355, 374 ve 389 Numaralı Otobüs Hatlarında Geçici Güzergâh Değişikliği",
-      "link": "https://www.ego.gov.tr/tr/haber/6561/355-374-ve-389-numarali-otobus-hatlarinda-gecici-guzergah-degisikligi",
-      "date": "2026-12-14"
-    },
-    {
-      "id": 6560,
-      "title": "373 Numaralı Otobüs Hattımız Normal Güzergâhına Dönmüştür.",
-      "link": "https://www.ego.gov.tr/tr/haber/6560/373-numarali-otobus-hattimiz-normal-guzergahina-donmustur",
-      "date": "2026-12-13"
-    },
-    {
-      "id": 6559,
-      "title": "373 Numaralı Otobüs Hattında Geçici Güzergâh Değişikliği",
-      "link": "https://www.ego.gov.tr/tr/haber/6559/373-numarali-otobus-hattinda-gecici-guzergah-degisikligi",
-      "date": "2026-12-13"
     }
   ],
   "news": [
     {
-      "title": "AP, 'Made in Europe' için müzakere yetkisini onayladı",
+      "title": "AP 'Made in Europe' için müzakere yetkisini onayladı",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQc2pKeW9NRXRhTUtWR1lVeU5Ycm5qUmJoVTU2T2xSbS03LUVYbUY5eUE1ZnlGd2F0SXRkUGszdHBFRjlzNlNiTnExOGF3eXJLcVAyYnI5Nzc3eW5saXNqdHVTVmJ3THVRR0dyandaZXcxUFI1dmNyQXlqX0pNd09OY0tRaUg?oc=5",
       "source": "Bloomberght",
       "tag": "Türkiye",
       "published": "2026-12-17T14:29+03:00"
     },
     {
-      "title": "İmamoğlu'nun Belçika'dan aldığı diploma soruşturmasında yeni gelişme",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQlAzLTBQUlhwSURlaVQ3dGZsZW0xYjdZVjM5RDFJbGxyUkVLSF8yUUpfYnROSTdfUGZUZDZISVZsVWZ6MVJCdjJpMUtBLWR5UE1tNGNsUzV4aVgzM3dNbFM4VHVPTUd1U2RyTEhlNFkwcVQ4NEo4N3c1WmZ3ZnJjRjltSkdaVGhCSkg2VURJNllZaTh4R25mbW1rSDl1TlM4dVNzLVFpRQ?oc=5",
-      "source": "BirGün Gazetesi",
+      "title": "İstanbul'da aylık öğrenci abonman ücreti 200 liraya düşürüldü",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLXR3cWhoblFSZ1BVbGNJV0Q4NGxqa19OanZOOEhrLVdtZDZYVmVRNkNJeGt4NmVvSVVueWhNc2pGTnU3QWRRYjR2SXluaXo0b0h1Q04zeUxLeEVpRjdrOXNseUFzNGxJZ09KSHkxUmR1M1UxVlZNYkxTLXRyUUdSQlNhel9ZQW8xeDBUY21lUXI2YjRFUEtBeHU5Z3NaT284ckVjd2tpWUh2M1E?oc=5",
+      "source": "Cumhuriyet",
       "tag": "Türkiye",
-      "published": "2026-12-17T14:28+03:00"
+      "published": "2026-12-17T20:09+03:00"
     },
     {
-      "title": "AKP'den seçim açıklaması: Tarih verildi",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ya3BlRjFwcENSUVFlRjI1MndneHNYOWVIUTJxVkZWWlFzY2FEcVBaVjV1V1hWT1V2enNPMVI4Rkx5ZGFXZ0dZdVBXNjFjMkNFcHBZTGRNRThjUDRHYzZQQXBZc1VfNjVQaXVlNnRhcGtCN0dYMWljRzAwaXMybWM?oc=5",
-      "source": "BirGün Gazetesi",
+      "title": "MHP rakam verdi: Asgari ücrette sınır çizdi, emeklilere refah payı talep etti...",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWm9zcUpEYVdwREJzZ2xpNkVZQ2RVNXZpOHNUVS1kSmtKX0dTVDlTYlhud1R5MWVIWmJObWlfSXFkbjltT2ZFYkFzRUxGNG1hblBsY1E1TS1LWElIejl6OUZxb2JvaXFPX1VtOXBKeF8xV1VYYk01THBReklabF9oNnU0R3ZpVDZOT2Flc1doSDU5NE1GczBRbzZOcnB6c0twb1RnTzNoVm1qSWJX0gGyAUFVX3lxTE5ER2N5dVRuVE1oY2pxOWN0LXVac253ZjJmMldBM2JHNmJCbGRkajk4aUhNcnQzdWxhMXF6LVp3M2x5RVd4YVlsZ2RTSldwcnpMVTVTZHlXbW1PUUxqMVBiRktLTGxScF85bjhnUHc3RVNTRndPSjRqTFNkRFZuRlhtZURuSlV6Ulcxek04QmxObmUyaUJJRk5HY2Vqa0sydVRTNU1aa0R4SHJJYnRDX0VGeEE?oc=5",
+      "source": "Sözcü Gazetesi",
       "tag": "Türkiye",
-      "published": "2026-12-17T16:23+03:00"
-    },
-    {
-      "title": "MSB'den S-400 ve F-35 açıklaması",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tbzFxUjY1NFRybGRwRFUtNG1qT1lGbXRXTDFDWV9nWGFuaGJQNWJSeEhhelI0X1g0RFZQR3NqRXBBVUtDZ21XSEY3eGNrMy04VWJJd1lETUpQOUVKcHlDal9qT25PSlZTZ3VGSkJwZ2hOaDROX2NB?oc=5",
-      "source": "Bloomberght",
-      "tag": "Türkiye",
-      "published": "2026-12-17T12:23+03:00"
+      "published": "2026-12-17T10:09+03:00"
     },
     {
       "title": "İsrail, Suriye'de BM tesisini vurdu: 4 barış gücü askeri hayatını kaybetti",
@@ -85,23 +78,30 @@
       "source": "NTV Haber",
       "tag": "Türkiye",
       "published": "2026-12-16T18:17+03:00"
+    },
+    {
+      "title": "Cevdet Yılmaz Meclis’te konuştu: Emeklileri ilgilendiren açıklama",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTWFJSzllMEZuVkxieGdIWDhXNV9ybnlJbzFOeG9haDBrdjVFYUx2eFlGelpXdzVHVmMzMkdOQkFXV1dZOVY0RmJFNlNOc0lrTnA2aTNjQ3pyQ0tsLUQ2V09sWXRNV1ZSLTAtNGdyU3hBQUJmbm5ZTmhWWlZYcklRcDh0MDhOZG14TUI5MmFkYWpHd0ZaUlVfTDB6R3EyVF93?oc=5",
+      "source": "BirGün Gazetesi",
+      "tag": "Türkiye",
+      "published": "2026-12-17T12:51+03:00"
     }
   ],
   "markets": {
     "usd": {
-      "v": 51.283,
+      "v": 51.307,
       "src": "api.frankfurter.app",
-      "t": "2026-12-17T17:39+03:00"
+      "t": "2026-12-17T22:24+03:00"
     },
     "eur": {
-      "v": 54.8929,
+      "v": 54.9552,
       "src": "api.frankfurter.app",
-      "t": "2026-12-17T17:39+03:00"
+      "t": "2026-12-17T22:24+03:00"
     },
     "bist": {
-      "v": 10908.09,
+      "v": 10891.46,
       "src": "Yahoo Finance",
-      "t": "2026-12-17T17:39+03:00"
+      "t": "2026-12-17T22:24+03:00"
     }
   },
   "world": {
@@ -115,13 +115,6 @@
         "seen": "2026-12-16T19:42+03:00"
       },
       {
-        "title": "Tel Aviv ve Atina’yı F-35 korkusu sardı",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVUN5ZDlpeUUyNGNKNUZlanloWXhRVHR1dW5XS0pBcWplam5JN1lIeTZoNDBSMEN0WVhLdkozSEVieE40dDUtdXE3RWh0OTFNVnJwazNFYjZWbS15SklqYm5mOUdXMDRCWVJwUEllTld0amxOVGpWbzREQ0FPaFd5TWRpbi15VDFW?oc=5",
-        "source": "Hürriyet",
-        "topic": "Dünya",
-        "seen": "2026-12-17T02:39+03:00"
-      },
-      {
         "title": "MSB'den S-400 ve F-35 açıklaması",
         "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tbzFxUjY1NFRybGRwRFUtNG1qT1lGbXRXTDFDWV9nWGFuaGJQNWJSeEhhelI0X1g0RFZQR3NqRXBBVUtDZ21XSEY3eGNrMy04VWJJd1lETUpQOUVKcHlDal9qT25PSlZTZ3VGSkJwZ2hOaDROX2NB?oc=5",
         "source": "Bloomberght",
@@ -129,11 +122,18 @@
         "seen": "2026-12-17T12:23+03:00"
       },
       {
-        "title": "Filistin halkının kendi kaderini tayin hakkı kabul edildi",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSjlLQ2dEQ0N5ckxzc2xkbzZkWF9QQVU1RHoybmNGdHRVU0VrTFlSNk1DeU5BTDZaZXA4NndvSGI0RGpqRlhOR20xMXdsNUV5b1ZqNzZVeXdMU0FzczRIRlNJd2xyOTdnWkJ3bGc2QmlWQXlEQnM4LU52ZzhBR2RBZjhtdnNHbEFhdDlwRnJuNk5Rdw?oc=5",
-        "source": "Diken",
+        "title": "Kritik tarih belli oldu! Eisenkot, Trump'tan ne isteyecek? F-35 sonrası İsrail'den şaşırtam hamle",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaXNHX19iQnRwT2R2YkxzZTBNSi1HM242bEVMNnVoNWdRRXo1V2VKclZIUXk1Nzk4dW1zbEkyczdaLTN5clBnRkF4ZEJWZWhpYV9NWWNtanJVNkRTYnJRWlFadmpzTENrT0pEOG5KdkdlWDNNUlF6dS1HMHV4Wm1aa2dTSlFDOUItYXhFMWlXekEwRTYxUXloemFKeVl4ODhfS2M1elNrRHNLdWdjS1JqMDhkbm9IV3pxTk1sTUdiUjVCWTZGNE5MYmpWMTBhbHJZ?oc=5",
+        "source": "Hürriyet",
         "topic": "Dünya",
-        "seen": "2026-12-17T08:25+03:00"
+        "seen": "2026-12-17T13:46+03:00"
+      },
+      {
+        "title": "Epstein belgeleri: Trump tasarıyı son dakika veto etti",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FZGxqdm92TGUxdUZWNG1lM0k4Sjl0VG1HejgzLXNERnVhazlPQW4wV1dTOTV4bXVmVE1nN3k5S2Z2MmRhR1BIWS01dFkyUHlpQWk2c2tGX213azd1N2fSAWNBVV95cUxQNnpYWXBGVlZpVjV5c0htZjlQdk14Q1I2RThORldZeE03dDFMaVRicmNxTmloa3ZORjVoZW5tMXVhRnRqRzUyd1J4OXR3NVFVbDY4QndlcnJCZGVMUmpaRVRzVm8?oc=5",
+        "source": "BBC",
+        "topic": "Dünya",
+        "seen": "2026-12-17T09:50+03:00"
       },
       {
         "title": "AB ve Hindistan'ın ticaret anlaşması imzalaması neden önemli?",
@@ -143,18 +143,18 @@
         "seen": "2026-12-17T10:51+03:00"
       },
       {
-        "title": "Zelenski, Putin'in Moskova davetini reddetti",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNa21ZMEI2a01HY1pUX3Z2ZHQ2Z2JjYnZRaUIySENqaEpBdzJJMHR3ZzFEOGZhelhLT3lNMXBSV3hyNTdUU3VjVmFfLTBhaXhqa2s0VkFFeU5EdWI4OEVibGJpaGtiVTk4UkJFaHU3bE1KcXdiUFdIWHplWFY1cXFsTGVIU3ZhZ9IBiwFBVV95cUxNVERDVWM5dkcwUnB1aDc5ZHBkRVVITEd6QXB2OUM0dWdaNWpxdERLekMyUTREY2d4SmlXRElEZlNVNk80UWtmVFpTTzRlaERucXFTSXpHZXNQRTZDZFJWaDZ4U0lsYVNoZ2N4bFFNRk5kZUZDdEVKVXVxeUV1X1FLR1lob0hxUkh5aUxZ?oc=5",
-        "source": "NTV Haber",
+        "title": "Birleşik Krallık, Lordlar Kamarası'nı kaldırarak yerine Senato getirmeyi planlıyor",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdHVGOUN4Y0FCSkhUTUZpMFNaM0I5SDdiNG9fdDVYVENudHdQS1ZiNU15VWxwaTNfX3VMNE1RbGtRa1hodHFZME9IYVJKYXRFUVBDSzBBLWR1bGZLaHNjQWd2bzNhM2FKYVpNN3gzYS1IREI1LXBLNmNkeUx4MFh5bTdjOEFaX1VHdDNNVUplVXBaTm44S1I3VmJ4Z3NMSFlHTktDYU9CeXMwT1dtTU01dkZPSnNOX3Bqamd5RU1R?oc=5",
+        "source": "Habertürk",
         "topic": "Dünya",
-        "seen": "2026-12-17T02:53+03:00"
+        "seen": "2026-12-17T15:42+03:00"
       },
       {
-        "title": "TasteAtlas Dünyanın En İyi Yemeği Hangi Türk Yemeği? Türk Mutfağı Kaçıncı Sırada",
-        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUFVBaU83S1pBbTcwOG9FdUsxTmxxd0gySTBucE9GLTZZWTlUZlBCcjVxc2k3TEZ2WnNnTTJEZ1BJWGpSbFA3VHRETU1EMU9IWk03OWpWYktwZFVFelRBWkJ0ZzB5TnV6cFhZTEtma2ZwdVlhNTNXYzdFVEdLNG5FNjlNQzhpbFhYQ0RvaGlYeEhIQ0tRb2RnNDljeGdMSVVXNmU4RDdTWmhsTWZDUDFscVNHWXpXZ290RV9aTjZkYWwwb3BOX1FCSWo0a1VRbHBLWUUxQlB0TjlXNnFRNzJiODhJdVk5cUg1eEtSWVlEYw?oc=5",
-        "source": "Hürriyet",
+        "title": "ABD'nin yeni Doğu Akdeniz planı Türkiye için ne anlama geliyor?",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQanBkTW9GQWZvMTRTenFrRUdCRk92clVTVmkzcWhIUU8zUEk4S2Y1czlqRWhCUThhODh2bU92cFVKQ0hpVmUxWDZVTjZrZk1QMng2RzVVcVMtTk1EUzhpcEpLTU1hZV90dEFMdFZlRUF4cG1NSWRrNmlxTG5JamlyeFhTR01XOVZZLXZ4dmVtcmt0U0lSSmxLclBUbnBMMnR3cDc3cjdaUkXSAagBQVVfeXFMTVQtM05VUVpZQ0JUMzhIeV9vTGxWajRKTE5ZY0xNUFZSQ0pPSFBwRjB1N19HeUR6NjlTM0JObUg4ZUdEUUl5M0Uyd3Z6SXo0WGdoVEpfaHdIUDNVUjB6U0RCS1JHN1lQLWlwalNQVmpfUW5uNzltUTM0bm5xc0FOUERKWmpjeWREVEFXQmJLVk5zblNUTlExYWVHOTlHTzZRSjZ3dXFkTDJj?oc=5",
+        "source": "DW.com",
         "topic": "Dünya",
-        "seen": "2026-12-17T13:00+03:00"
+        "seen": "2026-12-17T15:03+03:00"
       }
     ],
     "hits": 7,
