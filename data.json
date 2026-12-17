@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-17T10:42+03:00",
+  "updated": "2026-12-17T17:39+03:00",
   "haber": [
+    {
+      "id": 6566,
+      "title": "373 NUMARALI OTOBÜS HATTINDA GEÇİCİ GÜZERGÂH DEĞİŞİKLİĞİ",
+      "link": "https://www.ego.gov.tr/tr/haber/6566/373-numarali-otobus-hattinda-gecici-guzergah-degisikligi",
+      "date": "2026-12-17"
+    },
     {
       "id": 6565,
       "title": "355, 374 VE 389 NUMARALI OTOBÜS HATLARIMIZ NORMAL GÜZERGÂHLARINA DÖNMÜŞTÜR.",
@@ -42,91 +48,99 @@
       "title": "373 Numaralı Otobüs Hattında Geçici Güzergâh Değişikliği",
       "link": "https://www.ego.gov.tr/tr/haber/6559/373-numarali-otobus-hattinda-gecici-guzergah-degisikligi",
       "date": "2026-12-13"
-    },
-    {
-      "id": 6558,
-      "title": "Anadolu Meydanı’ndaki Etkinlik Nedeniyle Olası Trafik Kısıtlamaları ve Otobüs Güzergâhı Düzenlemeleri",
-      "link": "https://www.ego.gov.tr/tr/haber/6558/anadolu-meydanindaki-etkinlik-nedeniyle-olasi-trafik-kisitlamalari-ve-otobus-guzergahi-duzenlemeleri",
-      "date": "2026-12-11"
     }
   ],
   "news": [
     {
-      "title": "Bakan Işıkhan'dan asgari ücret ve emekli aylıkları açıklaması",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUGE5RkVJTnpvdkdtX3J6d0dKWmNiTHlmZmFiRnpScENaaXhhbnUzNVlFc0EwbUUxanktQVp4a2Rmemh4aV83VlJWeDRvTmc2LVlicVc2Y01tQUt5dFVJNGF3bU5MVl9wY1ZtMjFMUTFRN2JBQTFxUG4yYkhTQmhRZXJzanlZTU1pTTVUUzd1c1dET3VVSnRHeHdaUGhXQQ?oc=5",
+      "title": "AP, 'Made in Europe' için müzakere yetkisini onayladı",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQc2pKeW9NRXRhTUtWR1lVeU5Ycm5qUmJoVTU2T2xSbS03LUVYbUY5eUE1ZnlGd2F0SXRkUGszdHBFRjlzNlNiTnExOGF3eXJLcVAyYnI5Nzc3eW5saXNqdHVTVmJ3THVRR0dyandaZXcxUFI1dmNyQXlqX0pNd09OY0tRaUg?oc=5",
       "source": "Bloomberght",
       "tag": "Türkiye",
-      "published": "2026-12-16T21:35+03:00"
+      "published": "2026-12-17T14:29+03:00"
     },
     {
-      "title": "Sivas'ta kadın cinayeti: Başsavcı, asistan doktor Nazlı Can Eroğlu'nu öldürüp intihar etti",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQmVFdS1EMUthdEdpRWUtSjVpdm9rT2l1ZDRZUnRRME53TVhVZE15RURBcUV0WElBX01zNmRxUVhHN2xlWkpOdFo3c2hpWl92eG1CcWx2S1RUTWtMd3lScThQZW1sN19EXzNuTmhpOEVWODNzUWtYdl9Kb3o5UUswYWlxNmYyNzZ4YlFES2ZmWXlBWkhsNm1mOGw2V1dvdWdNRUpZQTlFbmQ0M0hWQWJISTdQMWV1WWYzNk5iZ1VXYWlJQXJzTFE?oc=5",
-      "source": "Evrensel",
-      "tag": "Türkiye",
-      "published": "2026-12-17T05:44+03:00"
-    },
-    {
-      "title": "Zengezur Koridoru’nda 6 lider imza attı... Erdoğan: Bilfiil katkı sunmaya hazırız",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOX2pJMHd6QnB3X2J3dUdfc0JSS1BDVE1WOEJtU0R0cDFmT0dNdWNPcFo5d0hnb3phNFFHQTlXa2JodmV6anB1N3J2MDlWajctTl9JT1hwaVVLdE5sMy10eDVQSkc1WnVjc3lqMHJBQ1VrUW1fdUhMYVZ2ejNndUltR0ZWeEtHbDhSVjhzc1J4NTBNRU53LWJNVGZjYkc2R0tpYWxsWG9sTjNJaGhCbElHRU9nbUs5bG41eXRqag?oc=5",
-      "source": "Hürriyet",
-      "tag": "Türkiye",
-      "published": "2026-12-16T07:52+03:00"
-    },
-    {
-      "title": "Erdoğan'dan \"S-400'ler nereye gidecek?\" sorusuna yanıt; “ABD ile ilişkileri güçlendirme” mesajı",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNekJJdXRjSEptbXAtR2ZocHFudGFHMjVEbnFVdllFOTlyTXRxVlBzaUdNSHBrb09aTmpnWktuSkQ1aXZiZzlUdVk2b2kzc3I2a1NGcGZuRjg2SURyR3NmWmRzUUVEbk5haFJtcnBUTjdiODAwdHdFaDFFNlFCXy1zLTZTQVdoTXlLdml5X25HemRUT2x4OTNTOTVQWWpiRm14LU9FTEl6eEpSRGhlc3RCUTFXcENBMlR4SldhQkx2X1NTR0E?oc=5",
+      "title": "İmamoğlu'nun Belçika'dan aldığı diploma soruşturmasında yeni gelişme",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQlAzLTBQUlhwSURlaVQ3dGZsZW0xYjdZVjM5RDFJbGxyUkVLSF8yUUpfYnROSTdfUGZUZDZISVZsVWZ6MVJCdjJpMUtBLWR5UE1tNGNsUzV4aVgzM3dNbFM4VHVPTUd1U2RyTEhlNFkwcVQ4NEo4N3c1WmZ3ZnJjRjltSkdaVGhCSkg2VURJNllZaTh4R25mbW1rSDl1TlM4dVNzLVFpRQ?oc=5",
       "source": "BirGün Gazetesi",
       "tag": "Türkiye",
-      "published": "2026-12-16T16:38+03:00"
+      "published": "2026-12-17T14:28+03:00"
     },
     {
-      "title": "Sağlık Bakanlığı'na 38 bin personel alınacak",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa2taUENkV3FhR3lXR0szSUNsaUpqLThjUDJWLVV0VGVYNnU3WTQ5RkI1a1FtUmFGQ0loZUwwLUtNM3A0V2Z0WUVjSU5DUmVNMXBma3Zmdk1SMUlZc19LLUFGbGoyM0xJZWpidDZsOTRwS3k4TlhrMmdrM2ZZdkxYTHdjWHNENDhXYUdoWTdrVFVad1haMGxYQQ?oc=5",
-      "source": "TRT Haber",
+      "title": "AKP'den seçim açıklaması: Tarih verildi",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ya3BlRjFwcENSUVFlRjI1MndneHNYOWVIUTJxVkZWWlFzY2FEcVBaVjV1V1hWT1V2enNPMVI4Rkx5ZGFXZ0dZdVBXNjFjMkNFcHBZTGRNRThjUDRHYzZQQXBZc1VfNjVQaXVlNnRhcGtCN0dYMWljRzAwaXMybWM?oc=5",
+      "source": "BirGün Gazetesi",
       "tag": "Türkiye",
-      "published": "2026-12-16T13:01+03:00"
+      "published": "2026-12-17T16:23+03:00"
+    },
+    {
+      "title": "MSB'den S-400 ve F-35 açıklaması",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tbzFxUjY1NFRybGRwRFUtNG1qT1lGbXRXTDFDWV9nWGFuaGJQNWJSeEhhelI0X1g0RFZQR3NqRXBBVUtDZ21XSEY3eGNrMy04VWJJd1lETUpQOUVKcHlDal9qT25PSlZTZ3VGSkJwZ2hOaDROX2NB?oc=5",
+      "source": "Bloomberght",
+      "tag": "Türkiye",
+      "published": "2026-12-17T12:23+03:00"
+    },
+    {
+      "title": "İsrail, Suriye'de BM tesisini vurdu: 4 barış gücü askeri hayatını kaybetti",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQd0Q4NnFPRWhna3VkUnpXUmlWcWhkMGR6SjVvNHphOHFpUlpJam1xaDlJRDRrYUtVSlJQN21YNGFwRF9wZjg4VVlIWXpOLUJ5RnVXLUxnZE54cDRoT1A1Nk5NNUVIdUs1eDNlM2x2LWw4LW95Y3lsM0doOHIwS3lycmY5a1N2UGgwelAxVkg0T081ZjItTExnU0tkblNFXzR0cDU3bTBiM0NxZ0Z4SUU40gG0AUFVX3lxTE1lcG05T3JZazQ4M1NjYmcydUZlRV9QODRPWU05QVZ6Y21CRGNTZVprN2Z5SXFOcXFpYk9xek16Y0RZNmhvdzlXZkF3aklQeUlYOVZ5b05uNENBRVRGRXJWUHFVOURzN3JJZjNQTUZIdHlieGp1Z0IwU25RdDk3TVZjME5TMEhQRkNHc3AzcEs2MVk5V0Qtb2UzNUJ3RWhKWFc5dloxOE9kc0JibHA3YUFDTTk0MQ?oc=5",
+      "source": "NTV Haber",
+      "tag": "Türkiye",
+      "published": "2026-12-16T18:17+03:00"
     }
   ],
   "markets": {
     "usd": {
       "v": 51.283,
       "src": "api.frankfurter.app",
-      "t": "2026-12-17T10:42+03:00"
+      "t": "2026-12-17T17:39+03:00"
     },
     "eur": {
       "v": 54.8929,
       "src": "api.frankfurter.app",
-      "t": "2026-12-17T10:42+03:00"
+      "t": "2026-12-17T17:39+03:00"
     },
     "bist": {
-      "v": 10827.16,
+      "v": 10908.09,
       "src": "Yahoo Finance",
-      "t": "2026-12-17T10:42+03:00"
+      "t": "2026-12-17T17:39+03:00"
     }
   },
   "world": {
     "date": "2026-12-17",
     "items": [
       {
-        "title": "Filistin halkının kendi kaderini tayin etme hakkı kabul edildi",
+        "title": "Katil İsrail, Suriye’nin güneyinde BM tesisini \"yanlışlıkla\" vurdu: Ölen asker sayısı 4'e çıktı",
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQWhwM0k2WlF0RFZaeGxfRVNRX193c3k1ODhoeG9CXzFZX0xnSkhyZ0ZtTGlTVkxHSmhwREM5S29qcFlGUlpWZDNibDE4SXdtMWVxYmF4UFpUeWl4b3RjOUEySjFLRThzNWZfRk5VNmZ0SEdHYUF2c2lXb0Nma0w4THd0YnZYaHQ2d2NtbjFiUXp4QTl1TkxWbUhlRUF6RVNGb3BjbVlhdGhxeU9peG52VmpaRjFWcmU4LXJid1Q5LWdhdmxXNVBSTE5aclRQd0hySWZDVQ?oc=5",
+        "source": "TRT Haber",
+        "topic": "Dünya",
+        "seen": "2026-12-16T19:42+03:00"
+      },
+      {
+        "title": "Tel Aviv ve Atina’yı F-35 korkusu sardı",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVUN5ZDlpeUUyNGNKNUZlanloWXhRVHR1dW5XS0pBcWplam5JN1lIeTZoNDBSMEN0WVhLdkozSEVieE40dDUtdXE3RWh0OTFNVnJwazNFYjZWbS15SklqYm5mOUdXMDRCWVJwUEllTld0amxOVGpWbzREQ0FPaFd5TWRpbi15VDFW?oc=5",
+        "source": "Hürriyet",
+        "topic": "Dünya",
+        "seen": "2026-12-17T02:39+03:00"
+      },
+      {
+        "title": "MSB'den S-400 ve F-35 açıklaması",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tbzFxUjY1NFRybGRwRFUtNG1qT1lGbXRXTDFDWV9nWGFuaGJQNWJSeEhhelI0X1g0RFZQR3NqRXBBVUtDZ21XSEY3eGNrMy04VWJJd1lETUpQOUVKcHlDal9qT25PSlZTZ3VGSkJwZ2hOaDROX2NB?oc=5",
+        "source": "Bloomberght",
+        "topic": "Dünya",
+        "seen": "2026-12-17T12:23+03:00"
+      },
+      {
+        "title": "Filistin halkının kendi kaderini tayin hakkı kabul edildi",
         "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSjlLQ2dEQ0N5ckxzc2xkbzZkWF9QQVU1RHoybmNGdHRVU0VrTFlSNk1DeU5BTDZaZXA4NndvSGI0RGpqRlhOR20xMXdsNUV5b1ZqNzZVeXdMU0FzczRIRlNJd2xyOTdnWkJ3bGc2QmlWQXlEQnM4LU52ZzhBR2RBZjhtdnNHbEFhdDlwRnJuNk5Rdw?oc=5",
         "source": "Diken",
         "topic": "Dünya",
         "seen": "2026-12-17T08:25+03:00"
       },
       {
-        "title": "Irak’ta askeri hareketlilik: Kritik bölge için orduya 'ilerle' talimatı",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUWt2Tk9XWXNIeHE5Y19LN0RxYV9ncDVHT3JVdE91bGRvUWtzVmZKNU5fUmpzQWg3Z3FzczRWazR0WGkzdTNsb2hacVhzdjRiZzhwSVlBYW5QQW9GTGtRd0NROFpKaWloNk9IMER6VjhFalBKNjFmM1AzTWdMMFFzNmJaYXZ4eWc5bVhUcktRc184S2ZsT09MaGdQTTFYd0FrYzdsV012WWFOTEkwNEUxSkhUZ0dDV2M?oc=5",
-        "source": "Cumhuriyet",
+        "title": "AB ve Hindistan'ın ticaret anlaşması imzalaması neden önemli?",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBLTFNwY0wxelRGZHREcnBOaHRyeHZKOFU0enFzSmp6YVVJVVNuMlJ4VVlnWkNUWTJvQ3EySGRJbk5Mb1lPRXQ2LU85cTd6NTBRZzg0SGZhWUxJZTYyQXfSAWNBVV95cUxPcnZwNExhQlRwNm5XM2ZhMzlFVnpWOENQdUtRMkNUNDZOeE85djJqTnJmNXV6TTRPc0lobFF0UXlEZnI0TTlWSUJjN3J0NDl0a2Z1U2VxbWt2c2FsenVWbFd3Z28?oc=5",
+        "source": "BBC",
         "topic": "Dünya",
-        "seen": "2026-12-17T00:24+03:00"
-      },
-      {
-        "title": "BM Genel Sekreteri Guterres, uluslararası hukukun saldırı altında olduğunu söyledi",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcFlZbEhkT2pfNkFsVlFZMDh3V2NvZ3drcTJtdjBXRHAyTWwwNGtzZE1YU2pkbkY1cGJWYjFDeWE5YkxzQjFQMWpTMDY0QXctOFRjdU4yLWktbUxldVAwSjMxM0o4dGppcksyMVk2bGtTd19pTzJFZGhaT0lHQWFVWUVsOGRMRkNVZjBFVnV4OXdlcW5QRm9PajlEbFlpLWNLbEUtVXNGQXBsNnYyaVdCLVhNRHdyNy0zLTctSUF3?oc=5",
-        "source": "Habertürk",
-        "topic": "Dünya",
-        "seen": "2026-12-16T21:41+03:00"
+        "seen": "2026-12-17T10:51+03:00"
       },
       {
         "title": "Zelenski, Putin'in Moskova davetini reddetti",
@@ -136,25 +150,11 @@
         "seen": "2026-12-17T02:53+03:00"
       },
       {
-        "title": "Suriye'nin güneyindeki İsrail saldırısında dört BM barış gücü askeri öldürüldü",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5qQVBqcFBVc202WFVYWHhJRkp1TklpMy1ha3NQaXhMamdVVi10a0V3MEp2ZlhQeHJPVTBDNUhXdDMxNWlQaVZoQWtUTnJ1X1d4U0t2cUVhOENrcDdEX2fSAWNBVV95cUxQcm1LeUZwMHlkUlladXJrWUl5clpybUFrbWp6dFU5czdSMTQ3bm10Ri1ZTkZzcjFRUkJ1VUxEM1Iwd184MTd0Tktwc3BwRkJTRmMxWXJKenpCWDhuNFVOMHpaN3c?oc=5",
-        "source": "BBC",
+        "title": "TasteAtlas Dünyanın En İyi Yemeği Hangi Türk Yemeği? Türk Mutfağı Kaçıncı Sırada",
+        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUFVBaU83S1pBbTcwOG9FdUsxTmxxd0gySTBucE9GLTZZWTlUZlBCcjVxc2k3TEZ2WnNnTTJEZ1BJWGpSbFA3VHRETU1EMU9IWk03OWpWYktwZFVFelRBWkJ0ZzB5TnV6cFhZTEtma2ZwdVlhNTNXYzdFVEdLNG5FNjlNQzhpbFhYQ0RvaGlYeEhIQ0tRb2RnNDljeGdMSVVXNmU4RDdTWmhsTWZDUDFscVNHWXpXZ290RV9aTjZkYWwwb3BOX1FCSWo0a1VRbHBLWUUxQlB0TjlXNnFRNzJiODhJdVk5cUg1eEtSWVlEYw?oc=5",
+        "source": "Hürriyet",
         "topic": "Dünya",
-        "seen": "2026-12-16T22:43+03:00"
-      },
-      {
-        "title": "İsrail ve ABD'den İran görüşmesi",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5zRXQyN2dJM0ppTnJ3UFRJZi16aGF1bm9EdW85M05aTXIwNWVESjdwX3NoRkFGdXBkeUxPMmNqN0dVZ2NQN2pZdEh5UWJJZzhxSTlwM2xzWkF2aXVSU1JsbDBOZnhpYUZnZ3hCOG1IV1N3NEpHTm9fMzdUUDQ?oc=5",
-        "source": "Habertürk",
-        "topic": "Dünya",
-        "seen": "2026-12-17T02:34+03:00"
-      },
-      {
-        "title": "Bir bağımlılık ilişkisi S-400’ler - İbrahim Varlı yazdı",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9sM0llUm42RldGTkNGakV5eUNLdE52ZURheDBKNmR1a0J3NWtzZE9kOXRJYS13Q3AxZFhpV0RDdjV5bmJzZ0t3ci1FTjZnQmxMVkJjMkxtdWt5eHhMdy1PVF9tYTBERTMzcWRocGQybjUwTEhfaXZoZQ?oc=5",
-        "source": "BirGün Gazetesi",
-        "topic": "Dünya",
-        "seen": "2026-12-17T05:00+03:00"
+        "seen": "2026-12-17T13:00+03:00"
       }
     ],
     "hits": 7,
