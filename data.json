@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T05:03+03:00",
+  "updated": "2026-12-18T11:10+03:00",
   "haber": [
     {
       "id": 6569,
@@ -91,78 +91,77 @@
     "usd": {
       "v": 51.307,
       "src": "api.frankfurter.app",
-      "t": "2026-12-18T05:03+03:00"
+      "t": "2026-12-18T11:03+03:00"
     },
     "eur": {
       "v": 54.9552,
       "src": "api.frankfurter.app",
-      "t": "2026-12-18T05:03+03:00"
+      "t": "2026-12-18T11:03+03:00"
     },
     "bist": {
-      "v": 10891.46,
+      "v": 10887.3,
       "src": "Yahoo Finance",
-      "t": "2026-12-18T05:03+03:00"
+      "t": "2026-12-18T11:03+03:00"
     }
   },
   "world": {
     "date": "2026-12-18",
     "items": [
       {
-        "title": "SON DAKİKA | AK Parti Sözcüsü Ömer Çelik'ten Katil İsrail'e tepki: Suriye’nin egemenliğine dönük saldırılar kabul edilemez",
-        "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPWWc1c3A0cGNiV2V1LXlpT1NQVWtpaFVDbGw2bWg0WndWMkY4V3lkVlV5aXVOU3U1aTVrSHU3Z1pWRDA2NWFMZ18yTHNqRVVoNzQ3TnpuNHZBWFctajFNbkxQMkFKTDl6NlI3Q1ZRMlpxVFBhZ3FXcVM3S1lWUTZsVVRjS2lfTFFna0FMMHQwYVI2dk5iRGY5OEpUNE5fSXphQ0hnOWhWRGZhV2k1anlCdEV1TnV1OWxOc0JxWUJQRWtUUnNLa0l5OW4xdGZfM1E3R0FkX29iWDZWVVhKNVNtWWtQejFwYXN4di15eENRZ1PSAfMBQVVfeXFMTnNsX3p0MVUzdHpna0k1czBMb0xTZk84WnNZaWRnWjNzWmFuTm1JZVc5enVZLWU5YU5hal9PbzM2a0JUQnRfVkZSMllCV250LVZaU1hQS0FFbDRXWGgwb2RBMUV0a0tDR1luS3VwV3VpNGpBWnB2eFo4WGpmYndfY1gzekxfRDFFc0w4NEU3Z0stRzBBcWNSdnY0bWxhalEzVnRVUUc0R2l1Rkh0QTJWU3dvMHV5X2FROUNYOVFKVXhyaUtFbUxqNWhUblB4YmE0STI5RDg3VnpjbFFoek1ZUnVEZXhKeFVKbFpMNDktalR6a2Iw?oc=5",
-        "source": "Sabah",
-        "topic": "Dünya",
-        "seen": "2026-12-17T10:18+03:00"
+        "title": "Japan new $50 Billion long range missile deal puts North Korea, China, and Russia on high alert – NaturalNews. com",
+        "link": "https://www.naturalnews.com/2026-12-16-japans-new-long-range-missile-countries-high-alert.html",
+        "source": "naturalnews.com",
+        "topic": "Çatışma",
+        "seen": "2026-12-17T13:00+03:00"
       },
       {
-        "title": "MSB'den S-400 ve F-35 açıklaması",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tbzFxUjY1NFRybGRwRFUtNG1qT1lGbXRXTDFDWV9nWGFuaGJQNWJSeEhhelI0X1g0RFZQR3NqRXBBVUtDZ21XSEY3eGNrMy04VWJJd1lETUpQOUVKcHlDal9qT25PSlZTZ3VGSkJwZ2hOaDROX2NB?oc=5",
-        "source": "Bloomberght",
-        "topic": "Dünya",
-        "seen": "2026-12-17T12:23+03:00"
+        "title": "PRESS RELEASE: UNMISS documents increase in civilian harm in South Sudan",
+        "link": "https://unmiss.unmissions.org/en/press-releases/press-release-unmiss-documents-increase-in-civilian-harm-in-south-sudan",
+        "source": "unmiss.unmissions.org",
+        "topic": "Çatışma",
+        "seen": "2026-12-17T13:00+03:00"
       },
       {
-        "title": "Kanada Başbakanı Carney, halkı siber saldırılara karşı nakit para tutmaya çağırdı",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOX0tCcGJZdDlOTFd3YlVmMG1ScUFOSFhqcXpMYWlkTkFuTldDV2FxSHlWcTVXTklZcEJTV0l5TEpMUDlqZkJfZlhiU3I3VjYtcW1TcWhyZ2s0U1pVWWJBQkNBV0ptRFdxSEJDYmpqMk1IYWhISnUtOTVMNDFKTVJvZjJrNlRITVg2NGJoSFlZb19MaHowaWV0SnVDRzDSAZgBQVVfeXFMTWlUN1F0b1k5Nk5LYVllTVE2OU43bG5zZlpwZHFKbHV4S2JTMldiSEpZVkVpa1d3VGVlQjk0UklZZXJRSXdKYkY1aDR3VjhydnlROXNhdkJlWkwtOWNBcmd1dFdUTU1QeFJRTXJSUUpZT0VYZ1lDcEdwd2xwTzZVMmlicWVWcGNSZEtIQnBOdEdKeVRrNFZaY18?oc=5",
-        "source": "Haberler",
-        "topic": "Dünya",
-        "seen": "2026-12-17T23:33+03:00"
+        "title": "UN chief voices concern over possible spillover of Sudan war",
+        "link": "https://news.webindia123.com/news/Articles/World/20261217/4533993.html",
+        "source": "news.webindia123.com",
+        "topic": "Çatışma",
+        "seen": "2026-12-17T13:00+03:00"
       },
       {
-        "title": "Kritik tarih belli oldu! Eisenkot, Trump'tan ne isteyecek? F-35 sonrası İsrail'den şaşırtam hamle",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaXNHX19iQnRwT2R2YkxzZTBNSi1HM242bEVMNnVoNWdRRXo1V2VKclZIUXk1Nzk4dW1zbEkyczdaLTN5clBnRkF4ZEJWZWhpYV9NWWNtanJVNkRTYnJRWlFadmpzTENrT0pEOG5KdkdlWDNNUlF6dS1HMHV4Wm1aa2dTSlFDOUItYXhFMWlXekEwRTYxUXloemFKeVl4ODhfS2M1elNrRHNLdWdjS1JqMDhkbm9IV3pxTk1sTUdiUjVCWTZGNE5MYmpWMTBhbHJZ?oc=5",
-        "source": "Hürriyet",
-        "topic": "Dünya",
-        "seen": "2026-12-17T13:46+03:00"
+        "title": "Germany Greenlights Elbit Missiles And German Production Line In Potential €7 Billion Deal",
+        "link": "https://www.i24news.tv/en/news/israel/defense/artc-germany-greenlights-elbit-missiles-and-german-production-line-in-potential-7-billion-deal",
+        "source": "i24news.tv",
+        "topic": "Çatışma",
+        "seen": "2026-12-17T13:00+03:00"
       },
       {
-        "title": "BM Güvenlik Konseyi yine uzlaşamadı: Guterres'in yerine kimin geleceği belirsiz",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVXFCU2k1cjlvX2wyNjVCNUVJMS1OVTFtVmtNRjlCbnBGaU5nRm1Cd3dfd1JDYnJHM2lmSXNuSEdhc21jRGVVeGVGTWk2cXpHdG5vVi1ZLTVRM3JvYW9NX2kxR051dnZyTWNuWTQxeERFa0VhdlR2Nk5sVFVKZExiSmZReUF3dnd6R3pNUHNrdDfSAZABQVVfeXFMTklDSlpMOVZicU5rcTVXcDF6SGdRc2FVeWZVOWNxY3NjOGpKVGw4R1k4eWVkX2dGNFRTaGhEUktSMDdXZ3NabGEwZ1N0eDJzV2h5RmhLaDdSLWtvWXBjZkc0aDhXT05kY3NaOTNrbE1OZ3NpOHg4YmdPZGtRUUdnNXI3eWcwUlJOZEdyZGJGR3Bw?oc=5",
-        "source": "DW.com",
-        "topic": "Dünya",
-        "seen": "2026-12-17T13:22+03:00"
+        "title": "Israel new government reverses some Netanyahu policies – NBC Bay Area",
+        "link": "https://www.nbcbayarea.com/news/national-international/israels-new-government-reverses-some-netanyahu-policies/4192410/",
+        "source": "nbcbayarea.com",
+        "topic": "Çatışma",
+        "seen": "2026-12-17T13:00+03:00"
       },
       {
-        "title": "AB savcıları İspanya'da aşırı sağcı Vox'un genel merkezini bastı",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVnpKYlFxaTV1eTVNLVo5d0hwV3F3TjBMRER2ajFUWHdWemYwUktMTzlya2dERWt1TkVzNm4zcTFudkxkYzVUYmZtWXBZSTA5UkxRUnA3c2lJdmczblJyZkdvSlJWRW1ZbWl5WmtYaWxnTXJ3MVl2QW40T3FVTHhOd3hJV2F0VFBybHhSSkp5RF92dw?oc=5",
-        "source": "Diken",
-        "topic": "Dünya",
-        "seen": "2026-12-17T20:22+03:00"
+        "title": "Letters: Unvarnished history is the best teacher",
+        "link": "https://www.theadvocate.com/baton_rouge/opinion/letters-rewrite-history-japan/article_e1442bb3-18f2-5981-b202-c82e0e0d2278.html",
+        "source": "theadvocate.com",
+        "topic": "Çatışma",
+        "seen": "2026-12-17T13:00+03:00"
       },
       {
-        "title": "İngiltere Başbakanı'nın Lordlar Kamarası'nı lağvetme planı",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE04QXNhUnJjR0puUWhtRThnSWthUEZid21VRnRYT09UVmkzUDNwakRtQnY5ekQzYzBzU3VoLVNOeTRLVTRUVTNZcW9HSUFhcmY4eGdNMWg5ZmNBOEM1U0HSAWNBVV95cUxQLWdXdEhSLUprODlrX1gydmx1TklVRzZGNC1LWWUta2lYMEZ5UWlPQkQ5cl85WjNqWGlGUjItUW5QeFFCZG5Zbjg4cDRzMTZCNWlmSHdFN2M5enhObmhNcUtVV00?oc=5",
-        "source": "BBC",
-        "topic": "Dünya",
-        "seen": "2026-12-17T23:42+03:00"
+        "title": "Dow Jones Top Energy Headlines at 4 AM ET: Oil Rises; Recent Selling Appears Overdone | Santos,...",
+        "link": "https://www.morningstar.com/news/dow-jones/202612171632/dow-jones-top-energy-headlines-at-4-am-et-oil-rises-recent-selling-appears-overdone-santos",
+        "source": "morningstar.com",
+        "topic": "Çatışma",
+        "seen": "2026-12-17T13:00+03:00"
       }
     ],
-    "hits": 7,
-    "src": "rss"
+    "hits": 1
   },
   "ok": {
     "haber": true,
-    "news": true,
+    "news": false,
     "markets": true,
     "world": true
   }
