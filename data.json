@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-18T11:10+03:00",
+  "updated": "2026-12-18T17:55+03:00",
   "haber": [
+    {
+      "id": 6570,
+      "title": "355 NUMARALI OTOBÜS HATTINDA GEÇİCİ GÜZERGÂH DEĞİŞİKLİĞİ",
+      "link": "https://www.ego.gov.tr/tr/haber/6570/355-numarali-otobus-hattinda-gecici-guzergah-degisikligi",
+      "date": "2026-12-18"
+    },
     {
       "id": 6569,
       "title": "373 Numaralı Otobüs Hattımız Normal Güzergâhına Dönmüştür",
@@ -42,126 +48,121 @@
       "title": "258 NUMARALI OTOBÜS HATTINDA GÜZERGÂH DÜZENLEMESİ",
       "link": "https://www.ego.gov.tr/tr/haber/6563/258-numarali-otobus-hattinda-guzergah-duzenlemesi",
       "date": "2026-12-14"
-    },
-    {
-      "id": 6562,
-      "title": "528 NUMARALI OTOBÜS HATTINDA GEÇİCİ GÜZERGÂH DEĞİŞİKLİĞİ",
-      "link": "https://www.ego.gov.tr/tr/haber/6562/528-numarali-otobus-hattinda-gecici-guzergah-degisikligi",
-      "date": "2026-12-14"
     }
   ],
   "news": [
     {
-      "title": "İstanbul'da aylık öğrenci abonman ücreti 200 liraya düşürüldü",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLXR3cWhoblFSZ1BVbGNJV0Q4NGxqa19OanZOOEhrLVdtZDZYVmVRNkNJeGt4NmVvSVVueWhNc2pGTnU3QWRRYjR2SXluaXo0b0h1Q04zeUxLeEVpRjdrOXNseUFzNGxJZ09KSHkxUmR1M1UxVlZNYkxTLXRyUUdSQlNhel9ZQW8xeDBUY21lUXI2YjRFUEtBeHU5Z3NaT284ckVjd2tpWUh2M1E?oc=5",
-      "source": "Cumhuriyet",
+      "title": "Otomotiv sektöründen Made in EU çağrısı: \"Türkiye kapsam dışında kalmamalı\"",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaGR6dk1PNmt2dVFFV29CT09nLXp0bWFBYzd0bG5SbjEzeGRRUkdiSS1fM05kOWNuZERTUjVpS21kWllfckFaZHlCSlh4dnRQdHU1VDZLRkdOcnk0WVFVZ2ptS25JVDFxdjUyYlRIamVOTlNfZnowWFI0TktwTGxaSThWWUZUM2tyRF8wejRwYk1vQXN0dHdERHplZjY3dGY3b0JaU3NJUEd0RmJp?oc=5",
+      "source": "Bloomberght",
       "tag": "Türkiye",
-      "published": "2026-12-17T20:09+03:00"
+      "published": "2026-12-18T13:46+03:00"
     },
     {
-      "title": "İmamoğlu'nun Belçika diplomasına ilişkin soruşturmada yeni gelişme: 19 soru Belçika adli makamlarına iletildi",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQd0lDNDdtcWlldmNqbXlqclVVeC1GR1lPZFFuRUhPT2ZwZEJTa0NpRXQxQTFMV3RSVEVHLTU2WG9wNi1kUzlCME4yTXV5Z0NuY2NHdlN5M3NnNzdtUDgwcjgtajA2ZjBfcFEtbnU1QVdCZWUtOHRpVjF2MUdCazBpdnNvLW1nN0V3ZWdSR0VvTC1oVmRkMXhzU2Y3Q2JGeU9MYmllbkFFS0o1dVpDWHVEWFlVVEpNTUhxMHdBZmxUODY0RVlhVHBaTWVLNjFzLUFkeF9aMERxVHY5NGNWeW5XbzE4RjhQSjQ?oc=5",
-      "source": "Hürriyet",
-      "tag": "Türkiye",
-      "published": "2026-12-17T15:18+03:00"
-    },
-    {
-      "title": "İsrail, Suriye'de BM tesisini vurdu: 4 barış gücü askeri hayatını kaybetti",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQd0Q4NnFPRWhna3VkUnpXUmlWcWhkMGR6SjVvNHphOHFpUlpJam1xaDlJRDRrYUtVSlJQN21YNGFwRF9wZjg4VVlIWXpOLUJ5RnVXLUxnZE54cDRoT1A1Nk5NNUVIdUs1eDNlM2x2LWw4LW95Y3lsM0doOHIwS3lycmY5a1N2UGgwelAxVkg0T081ZjItTExnU0tkblNFXzR0cDU3bTBiM0NxZ0Z4SUU40gG0AUFVX3lxTE1lcG05T3JZazQ4M1NjYmcydUZlRV9QODRPWU05QVZ6Y21CRGNTZVprN2Z5SXFOcXFpYk9xek16Y0RZNmhvdzlXZkF3aklQeUlYOVZ5b05uNENBRVRGRXJWUHFVOURzN3JJZjNQTUZIdHlieGp1Z0IwU25RdDk3TVZjME5TMEhQRkNHc3AzcEs2MVk5V0Qtb2UzNUJ3RWhKWFc5dloxOE9kc0JibHA3YUFDTTk0MQ?oc=5",
+      "title": "1 dakika sürecek yol açılıyor, trafik sona eriyor",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWThDTnJaeUNEdTJwQUVveGFnWkFHZ3BRNXI1ZkQwVTgzQ3VOVEtaNUU1SWNtbzFBMmhpX1UwMk40QVhicTFhck5pZUZRbjFFNWJ6YjU1SE1vX1NTX1NFZjlrVVNuUEgxd2FRT3hMQ3pNWVNuY1NpQVZvTjFjcFktTXlIN1V0bmF3S1BDdlM2Wlp2ZTNudmxVSnJn?oc=5",
       "source": "NTV Haber",
       "tag": "Türkiye",
-      "published": "2026-12-16T18:17+03:00"
+      "published": "2026-12-18T11:34+03:00"
     },
     {
-      "title": "Sunucu Okan Karacan gözaltına alındı",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE10S3FzaFltUGlCcjRQN0pZVUFxT3FGOEU2Q1oxYkdRTE5JaTlhaTJtdlRVR3pXNmdRaGZiOS10VXBueExNYy1yUTMxcVNSS0dDZ0t1TUlFVVZwR1gtRjU0NU5Ra25xVjBSWlFVdlVBNHlWN2pGdExGZQ?oc=5",
-      "source": "Sözcü Gazetesi",
+      "title": "Aksaray'da kapalı otoparkta şarjdaki elektrikli araç patladı: 7 araç kül oldu, 13 araç hasar gördü",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTnJTZWhJM2FOSW9NUWUwalRuS05tMHBaYk0zcHVQeW5pV3M4MHJiMTBCTXVvcllHcnhyUUxrUmdJSFlyWGQ5d0xoaDdMWUJCZFBJN0gxcE92VXBIY3IzWFpranVCdHltZm9Pb1pKQ0FBQTJjVnczLU9wTW56dVFuUElWdkJCb1RGaUtrNVAzOU5OT195S2t6dVhRanJhdjFXU1Bxdl9DUjg1WVNVdWVHSG9yOVhOeWg1cEdPRzdIZUtuamk0eEhFYzdRZnJfTTZxX1Z0c2Z3?oc=5",
+      "source": "Hürriyet",
       "tag": "Türkiye",
-      "published": "2026-12-17T22:19+03:00"
+      "published": "2026-12-18T14:44+03:00"
     },
     {
-      "title": "Sivas'ın ardından bir ilimizde daha okullar tatil edildi",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYlUzWE55MjJoYzAxc3lYUXdOM1pwcXlTdDBJclVJWktjdnhRdHNwZFM0UTVkUGxaMHdqa2lTVDFQam56VnpaNktqOHhRbmFkQmlJNzRlWDdLRWprYWpWa2pIMGhuV1JDMFhZemhYYjZHZ2o0ZEtkMlp4WWRKR1Z4NW5n?oc=5",
-      "source": "Sözcü Gazetesi",
+      "title": "Matematik dünyasında Levent Alpöge'yi boykot çağrısı: 383 kişinin imza attığı mektup",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd3hOMTdwN0QxdDRCeHpvRm0tTnByaFFUd2Y4WE5xTmMzS3VJUWJ2ajZzRVd6QkpuREIteTZ1Mnc5Q3FIY3lGZDJrcW82dThVcm9CR2NBU1FpMWxITXFhWEFoLUlBYVI1TEhxa1BBS0I5T1g5NVJRT2tIcXNGSllZcW1DLVpJdHNaYXFhcjJ3X2dDXzh4YlhRU3VtQ2lMRnNUVmxELVZ1Z0VKa0tDaGh6MWlNeE1faHBmXzBvWllB?oc=5",
+      "source": "Gazete Oksijen",
       "tag": "Türkiye",
-      "published": "2026-12-17T23:08+03:00"
+      "published": "2026-12-18T11:05+03:00"
+    },
+    {
+      "title": "Sosyal medya kavgası sahte polis baskınına dönüştü: Sokak ortasında kaçırma girişimine 8 gözaltı",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQWlWVDZtN0tjY1ppdmZnV2t1YW5XWGxVeF9XUXFJdVRTZFhKMm9abmlIQXpOQlY0ZXktZUFEUWtMeW1Zb2tvSlBRVEJsZHhTVHJCRzRNb1hySGdyWkdHOXVUbVVkVkZEeWZyQTUzOUY4UE9DS3lSeG43bVIwUVF1aHZLM1hnUjd5Mlpnb1piVnJVbTkzTEc3YmxrWUVTQko3TjEwWU9MN2JidmZjSUd6WGwwOUZSczRSUzJoWUJnSlVocHBncUQ4aWJMc3c2ZzRQNnVPOVJn?oc=5",
+      "source": "Hürriyet",
+      "tag": "Türkiye",
+      "published": "2026-12-18T10:27+03:00"
     }
   ],
   "markets": {
     "usd": {
       "v": 51.307,
       "src": "api.frankfurter.app",
-      "t": "2026-12-18T11:03+03:00"
+      "t": "2026-12-18T17:55+03:00"
     },
     "eur": {
       "v": 54.9552,
       "src": "api.frankfurter.app",
-      "t": "2026-12-18T11:03+03:00"
+      "t": "2026-12-18T17:55+03:00"
     },
     "bist": {
-      "v": 10887.3,
+      "v": 10980.59,
       "src": "Yahoo Finance",
-      "t": "2026-12-18T11:03+03:00"
+      "t": "2026-12-18T17:55+03:00"
     }
   },
   "world": {
     "date": "2026-12-18",
     "items": [
       {
-        "title": "Japan new $50 Billion long range missile deal puts North Korea, China, and Russia on high alert – NaturalNews. com",
-        "link": "https://www.naturalnews.com/2026-12-16-japans-new-long-range-missile-countries-high-alert.html",
-        "source": "naturalnews.com",
-        "topic": "Çatışma",
-        "seen": "2026-12-17T13:00+03:00"
+        "title": "Cumhuriyetçilerden Trump'a isyan: Kongre'nin her iki kanadı da Trump'ın vetosunu ezici çoğunlukla kaldırdı",
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOLWRJWFZCenEwX2JWVGwtTmNrMDF1MnJUMG9Za2pBQUg3T3FIYnM1VGk3bFZTOXU2RUVLTDl0V0NXaGwwOUNSVGxmbnIzZ3B0OVgzaFROYl9Uc2tBTU1JcUVOeGFabkF4QXlWSUxhMDRqQld0c3R0TmxYNkpGSFBRRnR1TmUwbTN5SDR4MG5BRlFNdEtTZ0hibEFmZmtqT0h6Q3NCNmFqOHdDNEpOTVlBRzdfSm85MzAwM243M2xSNGMxZTdDZkFOQ2RLX2hmaGlYcl9JcHd3aWR1VHhmZHc?oc=5",
+        "source": "Habertürk",
+        "topic": "Dünya",
+        "seen": "2026-12-18T10:41+03:00"
       },
       {
-        "title": "PRESS RELEASE: UNMISS documents increase in civilian harm in South Sudan",
-        "link": "https://unmiss.unmissions.org/en/press-releases/press-release-unmiss-documents-increase-in-civilian-harm-in-south-sudan",
-        "source": "unmiss.unmissions.org",
-        "topic": "Çatışma",
-        "seen": "2026-12-17T13:00+03:00"
+        "title": "Türkiye'nin F-35'e dönüş ve CAATSA sürecindeki 5 aşamalı yol haritası netleşti",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdVhoQU9hLUpSU3JHVTZ0NU5ubVZTemt1YzhUZ0stMjJ6NnpONjZibmgwUkIzSkJ1WWhnMnlNeUFwMUlUWFA1d0xQTEllcHduSTRhUUUxenBxaWtUeGJ3RENFYW5qemRwOGtwdGY1a0x5ZlhyeGc0RktTMlphZVBWQnp4aDAxcWtUd19wZmN2a1RTNV93ZUhOSnhzS2lGZktWdkw1Y1JHalkyRUdtcmFHMDFFQ2tfT2dGczk4ag?oc=5",
+        "source": "Hürriyet",
+        "topic": "Dünya",
+        "seen": "2026-12-18T13:16+03:00"
       },
       {
-        "title": "UN chief voices concern over possible spillover of Sudan war",
-        "link": "https://news.webindia123.com/news/Articles/World/20261217/4533993.html",
-        "source": "news.webindia123.com",
-        "topic": "Çatışma",
-        "seen": "2026-12-17T13:00+03:00"
+        "title": "Putin'in davetine kapıyı kapattı, Türkiye'yi adres gösterdi",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUHA1cjRUU3JpZWVkMnlILUQzVGNYWVVQVnZjeWpnU1p0ZEJaeUFiOTk3N0loZVFlYUpnZEVtUWJvUDk0bnpmY3FZdW03NGk4Z2hfRVMwc1I2cGkxZjdBVXJOMHBGZmZhemNMdWpGekxINVZWSFJDc3RIZDlIU09aN1ljazd4aThwVjlBSlVzMTVFNnJSYUlITFlNYnF5QVXSAZgBQVVfeXFMTmFQaUw4RUhBMXlhQXJ2WnN5QjhYZk9RdzZYYk5Iei0xXzd5c2VFeFM4RXRCNjFIdzJNOHNjODZsQVByQkRvSHpJa0h1bU15ellqVjlPSDJwOWFmV1RkdnI4cTVWcWdseENPM19USFRwSnlHLUhzRWpTOGFkX0NRNXdqTTBjOWlqUmhaSHRpVndYWkVDaEgzMXo?oc=5",
+        "source": "Haberler",
+        "topic": "Dünya",
+        "seen": "2026-12-17T08:02+03:00"
       },
       {
-        "title": "Germany Greenlights Elbit Missiles And German Production Line In Potential €7 Billion Deal",
-        "link": "https://www.i24news.tv/en/news/israel/defense/artc-germany-greenlights-elbit-missiles-and-german-production-line-in-potential-7-billion-deal",
-        "source": "i24news.tv",
-        "topic": "Çatışma",
-        "seen": "2026-12-17T13:00+03:00"
+        "title": "Matematik dünyasında Levent Alpöge'yi boykot çağrısı: 383 kişinin imza attığı mektup",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd3hOMTdwN0QxdDRCeHpvRm0tTnByaFFUd2Y4WE5xTmMzS3VJUWJ2ajZzRVd6QkpuREIteTZ1Mnc5Q3FIY3lGZDJrcW82dThVcm9CR2NBU1FpMWxITXFhWEFoLUlBYVI1TEhxa1BBS0I5T1g5NVJRT2tIcXNGSllZcW1DLVpJdHNaYXFhcjJ3X2dDXzh4YlhRU3VtQ2lMRnNUVmxELVZ1Z0VKa0tDaGh6MWlNeE1faHBmXzBvWllB?oc=5",
+        "source": "Gazete Oksijen",
+        "topic": "Dünya",
+        "seen": "2026-12-18T11:05+03:00"
       },
       {
-        "title": "Israel new government reverses some Netanyahu policies – NBC Bay Area",
-        "link": "https://www.nbcbayarea.com/news/national-international/israels-new-government-reverses-some-netanyahu-policies/4192410/",
-        "source": "nbcbayarea.com",
-        "topic": "Çatışma",
-        "seen": "2026-12-17T13:00+03:00"
+        "title": "Rusya açıklarındaki adada 7.1 büyüklüğünde deprem: Tsunami uyarısı yapıldı",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQd0R6WFhXOUFKU1FiS1pSVGI0Yjgtd3Fhemg1dWEwMHRndGxrNDRhdDVPRDJ6YUJKOENrLUFfWDRtTVJLamNzQXQzXy1tLVJDZWMwYUpENTBzVFZfQXlEQWhrMGNwX2NheHJfZ00zT2ZjTTgzTlJORDN2N1NfYnJpVWdpUUxmUUExbVlicnBUMTB5UGFXTEFzM0JZdExYSThxX2x6QWk0Q0paQQ?oc=5",
+        "source": "Sözcü Gazetesi",
+        "topic": "Dünya",
+        "seen": "2026-12-18T16:28+03:00"
       },
       {
-        "title": "Letters: Unvarnished history is the best teacher",
-        "link": "https://www.theadvocate.com/baton_rouge/opinion/letters-rewrite-history-japan/article_e1442bb3-18f2-5981-b202-c82e0e0d2278.html",
-        "source": "theadvocate.com",
-        "topic": "Çatışma",
-        "seen": "2026-12-17T13:00+03:00"
+        "title": "BM'ye üye 75 ülkeden İsrail'in Suriye'deki işgaline tepki",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVDRNV1RHMmJkd3Z6VUZBNXZmVE1oczdjckR0RnVxRFhudllwTnNISWR3empySDJSN1JWTndFWnpFVlROYXljMnRMejFDMDE2NDhqRkxBckltMDNaZHRmWEdIV0NYYV9lNi1QeVctNkZTRVFwMU15T2dTbjFoNllhNl9QTkhsNUpCQnZmZm9qRi0yekI0QmxQOFFDVXM?oc=5",
+        "source": "Milliyet",
+        "topic": "Dünya",
+        "seen": "2026-12-17T18:16+03:00"
       },
       {
-        "title": "Dow Jones Top Energy Headlines at 4 AM ET: Oil Rises; Recent Selling Appears Overdone | Santos,...",
-        "link": "https://www.morningstar.com/news/dow-jones/202612171632/dow-jones-top-energy-headlines-at-4-am-et-oil-rises-recent-selling-appears-overdone-santos",
-        "source": "morningstar.com",
-        "topic": "Çatışma",
-        "seen": "2026-12-17T13:00+03:00"
+        "title": "İsrail'de sokaklar savaş alanı! Netanyahu gitti, sureti kaldı... Filistinlileri hedef aldılar",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSHJNeTZoeEpINy1fMnlMMm5sc216V3N5ZXRNMGh1ZUJGbkpLN3VfdEVKZDZTX1pURGtVRXM5cWhjdFAyTlZJSWR4WnE2T2tOV09kcFY4QXl3SFZGSUdZa3J6el9OVzItVENlcHpNWDJFUzB6WUVXTzQyYlJ6NC1DZW9aQ0QxLTJ1cUc4YnhCN3Rib0hIRFRLVFdCcDlHQWU2c3cxQnY2M0dKZGVOT2lmbFgxVU1yR0xWendMRy1OSEVwV0FSdDhwb2Fn?oc=5",
+        "source": "Hürriyet",
+        "topic": "Dünya",
+        "seen": "2026-12-18T10:37+03:00"
       }
     ],
-    "hits": 1
+    "hits": 7,
+    "src": "rss"
   },
   "ok": {
     "haber": true,
-    "news": false,
+    "news": true,
     "markets": true,
     "world": true
   }
