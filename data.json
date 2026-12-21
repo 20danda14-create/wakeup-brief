@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T11:49+03:00",
+  "updated": "2026-12-21T21:21+03:00",
   "haber": [
     {
       "id": 6572,
@@ -89,72 +89,72 @@
   ],
   "markets": {
     "usd": {
-      "v": 51.417,
+      "v": 51.438,
       "src": "api.frankfurter.app",
-      "t": "2026-12-21T11:43+03:00"
+      "t": "2026-12-21T21:15+03:00"
     },
     "eur": {
-      "v": 55.0372,
+      "v": 55.0748,
       "src": "api.frankfurter.app",
-      "t": "2026-12-21T11:43+03:00"
+      "t": "2026-12-21T21:15+03:00"
     },
     "bist": {
-      "v": 11098.28,
+      "v": 11098.0,
       "src": "Yahoo Finance",
-      "t": "2026-12-21T11:43+03:00"
+      "t": "2026-12-21T21:15+03:00"
     }
   },
   "world": {
     "date": "2026-12-21",
     "items": [
       {
-        "title": "Russia kills 4 in Ukraine as Kyiv attacks Crimea Kerch Bridge with 200 drones and missiles",
-        "link": "https://www.wral.com/news/ap/1c181-russia-kills-4-in-ukraine-as-kyiv-attacks-crimeas-kerch-bridge-with-200-drones-and-missiles/",
-        "source": "wral.com",
-        "topic": "Çatışma",
-        "seen": "2026-12-20T20:45+03:00"
-      },
-      {
-        "title": "Jordan executes 9, including 3 convicted in church attack, and other Mideast news",
-        "link": "https://www.wral.com/news/ap/0efe5-jordan-executes-3-convicted-in-church-attack-and-other-mideast-news/",
-        "source": "wral.com",
-        "topic": "Çatışma",
-        "seen": "2026-12-20T20:45+03:00"
-      },
-      {
-        "title": "GM enters Tomahawk missile supply chain as Raytheon awards new manufacturing deal to defence arm",
-        "link": "https://www.livemint.com/companies/news/gm-enters-tomahawk-missile-supply-chain-as-raytheon-awards-new-manufacturing-deal-to-defence-arm-11797780411377.html",
-        "source": "livemint.com",
-        "topic": "Çatışma",
-        "seen": "2026-12-20T20:45+03:00"
-      },
-      {
-        "title": "EL AL WINS IN COURT: Passenger Whose New York Flight Was Canceled After Iran Ceasefire Gets No Compensation",
-        "link": "https://www.theyeshivaworld.com/news/israel-news/2639144/el-al-wins-in-court-passenger-whose-new-york-flight-was-canceled-after-iran-ceasefire-gets-no-compensation.html",
-        "source": "theyeshivaworld.com",
-        "topic": "Çatışma",
-        "seen": "2026-12-20T20:45+03:00"
-      },
-      {
-        "title": "Hamas accuses Israel Eisenkot of continuing Netanyahu aggressive approach in Gaza",
-        "link": "https://aa.com.tr/en/middle-east/hamas-accuses-israel-s-eisenkot-of-continuing-netanyahu-s-aggressive-approach-in-gaza/4165339",
+        "title": "Democrats blast Trump for bypassing Congress on $7B Israel arms sale",
+        "link": "https://aa.com.tr/en/americas/democrats-blast-trump-for-bypassing-congress-on-7b-israel-arms-sale/4165777",
         "source": "aa.com.tr",
         "topic": "Çatışma",
-        "seen": "2026-12-20T20:45+03:00"
+        "seen": "2026-12-21T16:15+03:00"
       },
       {
-        "title": "OIC condemns continued Israeli violations of Gaza ceasefire",
-        "link": "https://sana.sy/en/middle-east/2370091/",
-        "source": "sana.sy",
+        "title": "Rail traffic resumes on Crimea Kerch Bridge a day after Ukrainian attack, Russian official says",
+        "link": "https://www.clickorlando.com/news/world/2026/12/21/rail-traffic-resumes-on-crimeas-kerch-bridge-a-day-after-ukrainian-attack-russian-official-says/",
+        "source": "clickorlando.com",
         "topic": "Çatışma",
-        "seen": "2026-12-20T20:45+03:00"
+        "seen": "2026-12-21T16:15+03:00"
       },
       {
-        "title": "5 Options Who Could Replace Sean McVay as the Rams Head Coach if He Walks Away",
-        "link": "https://www.si.com/nfl/rams/onsi/sean-mcvay-retirement-rams-head-coach-candidates",
-        "source": "si.com",
+        "title": "Defense bill fails in Senate for first time in 65 years",
+        "link": "https://fox17.com/news/nation-world/defense-bill-fails-in-senate-for-first-time-in-65-years",
+        "source": "fox17.com",
         "topic": "Çatışma",
-        "seen": "2026-12-20T20:45+03:00"
+        "seen": "2026-12-21T09:15+03:00"
+      },
+      {
+        "title": "AI - powered hacking kits supercharge cyber criminals",
+        "link": "https://www.ewn.co.za/2026/12/21/ai-powered-hacking-kits-supercharge-cyber-criminals",
+        "source": "ewn.co.za",
+        "topic": "Çatışma",
+        "seen": "2026-12-21T09:15+03:00"
+      },
+      {
+        "title": "Istanbul Galata Bridge to host Gaza solidarity rally Jan. 1",
+        "link": "https://aa.com.tr/en/turkiye/istanbul-s-galata-bridge-to-host-gaza-solidarity-rally-jan-1/4166014",
+        "source": "aa.com.tr",
+        "topic": "Çatışma",
+        "seen": "2026-12-21T16:15+03:00"
+      },
+      {
+        "title": "Remembering Frankie Valli: His Biggest Songs From Grease, Cant Take My Eyes Off You & More",
+        "link": "https://961theriver.iheart.com/content/2026-12-20-remembering-frankie-valli-his-biggest-songs-from-grease-cant-take-my-eyes-off-you-more/",
+        "source": "961theriver.iheart.com",
+        "topic": "Çatışma",
+        "seen": "2026-12-21T09:15+03:00"
+      },
+      {
+        "title": "Australia Home Affairs hit by cyber incident as wave of attacks disrupt Woolworths and Aldi",
+        "link": "https://fortune.com/2026/12/21/australia-cyberattacks-home-affairs-woolworths-aldi-ai-agents/",
+        "source": "fortune.com",
+        "topic": "Çatışma",
+        "seen": "2026-12-21T16:15+03:00"
       }
     ],
     "hits": 1
