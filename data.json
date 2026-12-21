@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T05:04+03:00",
+  "updated": "2026-12-21T11:49+03:00",
   "haber": [
     {
       "id": 6572,
@@ -91,17 +91,17 @@
     "usd": {
       "v": 51.417,
       "src": "api.frankfurter.app",
-      "t": "2026-12-21T04:58+03:00"
+      "t": "2026-12-21T11:43+03:00"
     },
     "eur": {
       "v": 55.0372,
       "src": "api.frankfurter.app",
-      "t": "2026-12-21T04:58+03:00"
+      "t": "2026-12-21T11:43+03:00"
     },
     "bist": {
-      "v": 11009.96,
+      "v": 11098.28,
       "src": "Yahoo Finance",
-      "t": "2026-12-21T04:58+03:00"
+      "t": "2026-12-21T11:43+03:00"
     }
   },
   "world": {
@@ -115,24 +115,10 @@
         "seen": "2026-12-20T20:45+03:00"
       },
       {
-        "title": "High Cost Of Credit, Collateral Demands Choking Women - Led Businesses Egbesola",
-        "link": "https://leadership.ng/high-cost-of-credit-collateral-demands-choking-women-led-businesses-egbesola/",
-        "source": "leadership.ng",
-        "topic": "Ekonomi",
-        "seen": "2026-12-20T20:45+03:00"
-      },
-      {
         "title": "Jordan executes 9, including 3 convicted in church attack, and other Mideast news",
         "link": "https://www.wral.com/news/ap/0efe5-jordan-executes-3-convicted-in-church-attack-and-other-mideast-news/",
         "source": "wral.com",
         "topic": "Çatışma",
-        "seen": "2026-12-20T20:45+03:00"
-      },
-      {
-        "title": "Banking system remains sound, says Bank Negara",
-        "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/21/banking-system-remains-sound-says-bank-negara",
-        "source": "freemalaysiatoday.com",
-        "topic": "Ekonomi",
         "seen": "2026-12-20T20:45+03:00"
       },
       {
@@ -143,24 +129,38 @@
         "seen": "2026-12-20T20:45+03:00"
       },
       {
-        "title": "Philippine BoP swings to record $4. 24 - billion surplus in November",
-        "link": "https://bworldonline.com/infographics/2026/12/20/802432/philippine-bop-swings-to-record-4-24-billion-surplus-in-november/",
-        "source": "bworldonline.com",
-        "topic": "Ekonomi",
-        "seen": "2026-12-20T15:15+03:00"
-      },
-      {
         "title": "EL AL WINS IN COURT: Passenger Whose New York Flight Was Canceled After Iran Ceasefire Gets No Compensation",
         "link": "https://www.theyeshivaworld.com/news/israel-news/2639144/el-al-wins-in-court-passenger-whose-new-york-flight-was-canceled-after-iran-ceasefire-gets-no-compensation.html",
         "source": "theyeshivaworld.com",
         "topic": "Çatışma",
         "seen": "2026-12-20T20:45+03:00"
+      },
+      {
+        "title": "Hamas accuses Israel Eisenkot of continuing Netanyahu aggressive approach in Gaza",
+        "link": "https://aa.com.tr/en/middle-east/hamas-accuses-israel-s-eisenkot-of-continuing-netanyahu-s-aggressive-approach-in-gaza/4165339",
+        "source": "aa.com.tr",
+        "topic": "Çatışma",
+        "seen": "2026-12-20T20:45+03:00"
+      },
+      {
+        "title": "OIC condemns continued Israeli violations of Gaza ceasefire",
+        "link": "https://sana.sy/en/middle-east/2370091/",
+        "source": "sana.sy",
+        "topic": "Çatışma",
+        "seen": "2026-12-20T20:45+03:00"
+      },
+      {
+        "title": "5 Options Who Could Replace Sean McVay as the Rams Head Coach if He Walks Away",
+        "link": "https://www.si.com/nfl/rams/onsi/sean-mcvay-retirement-rams-head-coach-candidates",
+        "source": "si.com",
+        "topic": "Çatışma",
+        "seen": "2026-12-20T20:45+03:00"
       }
     ],
-    "hits": 2
+    "hits": 1
   },
   "ok": {
-    "haber": true,
+    "haber": false,
     "news": false,
     "markets": true,
     "world": true
