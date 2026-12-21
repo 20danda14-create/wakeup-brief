@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T01:53+03:00",
+  "updated": "2026-12-21T05:04+03:00",
   "haber": [
     {
       "id": 6572,
@@ -91,78 +91,77 @@
     "usd": {
       "v": 51.417,
       "src": "api.frankfurter.app",
-      "t": "2026-12-21T01:53+03:00"
+      "t": "2026-12-21T04:58+03:00"
     },
     "eur": {
       "v": 55.0372,
       "src": "api.frankfurter.app",
-      "t": "2026-12-21T01:53+03:00"
+      "t": "2026-12-21T04:58+03:00"
     },
     "bist": {
       "v": 11009.96,
       "src": "Yahoo Finance",
-      "t": "2026-12-21T01:53+03:00"
+      "t": "2026-12-21T04:58+03:00"
     }
   },
   "world": {
     "date": "2026-12-21",
     "items": [
       {
-        "title": "Hamas: Gazze'deki ateşkes anlaşmasının kısmi uygulanması kabul edilemez",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWE43V0w3UF8wSjVyTzdaajRCT2FOYVZPelVvbUNYcGpQbHd3ZlNscGlDT0FJT2ZucDQ1WjJ4YWVRUUxKbVUxMDFXaldaajFBejNZaWpBVlI2djJBN1VyS2NkMTVEMXlHOVVNR1BpLVV0NkxHQ3JQd1RLN0ZpZjJpYlZXQ2ZPTUJxTzQ2cFB0VU9TQVZUNFN1ZVQ2Zi12Q0dVYTNZbmU1VVk1Y2JZNnBr?oc=5",
-        "source": "Habertürk",
-        "topic": "Dünya",
-        "seen": "2026-12-20T21:11+03:00"
+        "title": "Russia kills 4 in Ukraine as Kyiv attacks Crimea Kerch Bridge with 200 drones and missiles",
+        "link": "https://www.wral.com/news/ap/1c181-russia-kills-4-in-ukraine-as-kyiv-attacks-crimeas-kerch-bridge-with-200-drones-and-missiles/",
+        "source": "wral.com",
+        "topic": "Çatışma",
+        "seen": "2026-12-20T20:45+03:00"
       },
       {
-        "title": "Hürmüz Boğazı'nda mayına çarpan 2 petrol tankeri infilak etti",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdURacmRqNGVKRGxzYkU5YWs5VmpWc183UU1YMGtQbEQ5U25TeXRmNHdWQkhvNS1uN3Z3VUhrd2k5M1RNWVdnNWZaM2N5WVZReUhxS1hoLXE3Z1lIb1NvN1cxVGMzVnBmVkt2MThJUi1jNlY3U2R5SnFhczg2RXZCNm52NDRpcnNkM3Rqc2RBM0g0VFU5Y1dRem1PMVVmMW9ydzA2YWFn?oc=5",
-        "source": "Hürriyet",
-        "topic": "Dünya",
-        "seen": "2026-12-20T20:22+03:00"
+        "title": "High Cost Of Credit, Collateral Demands Choking Women - Led Businesses Egbesola",
+        "link": "https://leadership.ng/high-cost-of-credit-collateral-demands-choking-women-led-businesses-egbesola/",
+        "source": "leadership.ng",
+        "topic": "Ekonomi",
+        "seen": "2026-12-20T20:45+03:00"
       },
       {
-        "title": "'Yenilgiyi kabullenemedi': İsrail'de Netanyahu destekli protestolar",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQd2JfQXdaTlVSR1hnQmNLa1ZOaHB4NmJReWE3X1plNVV4bU1lLU45ZzVXaGNlSU1xZXZOSDlnZUNKeXdhM0MxeFRRSWo3T3hDbkl0bjlvaGZTRWdiZW85NFNqbkJpWXAzXzZRdlF4Vzc4eU9kTGxlR1RYYlhzSlRuUmVONW5aajhqaS13MGNlRnJ1ejg?oc=5",
-        "source": "Diken",
-        "topic": "Dünya",
-        "seen": "2026-12-20T17:47+03:00"
+        "title": "Jordan executes 9, including 3 convicted in church attack, and other Mideast news",
+        "link": "https://www.wral.com/news/ap/0efe5-jordan-executes-3-convicted-in-church-attack-and-other-mideast-news/",
+        "source": "wral.com",
+        "topic": "Çatışma",
+        "seen": "2026-12-20T20:45+03:00"
       },
       {
-        "title": "Irak ABD’li petrol şirketlerine yeni sözleşmeler sunuyor",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLWplcFdIc2VRaHRaS3QxX2lqZnQ5bUZDSDNfZ3E1dDhSNTdNcUFIQTJ4a0RBSmJ6ZkktMnlnbDlQd2FZbktEWEZhczBlZ05TdUF2X2pRRk5WTnQzQnNOUG9JdS1SdFBNT3VlNGJCeEU1dnd3TDJadDVnSUpTNnZSSTdKNFlzVnVIN2ZFYTJhSVFRVjhlVEE?oc=5",
-        "source": "Bloomberght",
-        "topic": "Dünya",
-        "seen": "2026-12-19T18:24+03:00"
+        "title": "Banking system remains sound, says Bank Negara",
+        "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/21/banking-system-remains-sound-says-bank-negara",
+        "source": "freemalaysiatoday.com",
+        "topic": "Ekonomi",
+        "seen": "2026-12-20T20:45+03:00"
       },
       {
-        "title": "Karadeniz'de üç gemiye İHA saldırısı: Romanya Rusya'yı suçladı",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1oOUtGT0ZDMk5lWmdmS0VSMXFoZEZnbUhJUmFLWEtXZnlweFQ3OVgzMU5LWTVsdk5mZDQ4Qy1ZUkN6VHI0MzZJeTg5eTRNUHBaLVVvWUpwLXlBdExXQlHSAWNBVV95cUxOQnE0UlpWTWFXUG8wOGs5Y1VqeHhJUFdRclZkS3drMVNUY29JVzVwekZJclJsWVl6UWF1THZWZVNCbjBvakljX1k1Zm5qVThWQ3dOR3JMSnc2R1BxbjdOTC1fMUk?oc=5",
-        "source": "BBC",
-        "topic": "Dünya",
-        "seen": "2026-12-19T19:24+03:00"
+        "title": "GM enters Tomahawk missile supply chain as Raytheon awards new manufacturing deal to defence arm",
+        "link": "https://www.livemint.com/companies/news/gm-enters-tomahawk-missile-supply-chain-as-raytheon-awards-new-manufacturing-deal-to-defence-arm-11797780411377.html",
+        "source": "livemint.com",
+        "topic": "Çatışma",
+        "seen": "2026-12-20T20:45+03:00"
       },
       {
-        "title": "Trump Küba'nın işgalinin sinyalini mi veriyor?",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hdlhSUGt5SnBsTHhidm1Lek1zRk8xS1JaNnRQSzhldU5IUmd1Z25mYjYyeFVJMDY0bkVSQnd4Mm1scnZfRWg1dXA3c1JlQ09PNzQ0cWEwVk1GRUFFa3fSAWNBVV95cUxOWkJwSWNuT0xjSmR0OEQ1QWJoQXoySDVXTG5fV1JJdHdqZW1MVHUyYmx1aXpLWHRONFlmaEVia2tUdjNVZW1lWW02X2tvRlZLSGJGN2xKX1RQQlZqZ2w5Yy16RUE?oc=5",
-        "source": "BBC",
-        "topic": "Dünya",
-        "seen": "2026-12-20T17:14+03:00"
+        "title": "Philippine BoP swings to record $4. 24 - billion surplus in November",
+        "link": "https://bworldonline.com/infographics/2026/12/20/802432/philippine-bop-swings-to-record-4-24-billion-surplus-in-november/",
+        "source": "bworldonline.com",
+        "topic": "Ekonomi",
+        "seen": "2026-12-20T15:15+03:00"
       },
       {
-        "title": "Lübnan'da hesaplaşma günü: Hizbullah meydanlara iniyor",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWXByVDJCMWw3RTUzRzhyOW1RaU9IM0EyYU9JV2JvUUVSSVltTDdBMXNJdmRGb0NmSlZVMU4xcjhCWmpQR09rUnZTekRzRmk0SEYycDNUMW53anFyV21ucmdSWFZxekxjWlhGN2oxZEV5eE5aMzY0STRPZElhdFpkVC1WOTF6WTQ5OGRPYUdmR1NHVFdwdGZZUGItUmRiQQ?oc=5",
-        "source": "Cumhuriyet",
-        "topic": "Dünya",
-        "seen": "2026-12-20T12:24+03:00"
+        "title": "EL AL WINS IN COURT: Passenger Whose New York Flight Was Canceled After Iran Ceasefire Gets No Compensation",
+        "link": "https://www.theyeshivaworld.com/news/israel-news/2639144/el-al-wins-in-court-passenger-whose-new-york-flight-was-canceled-after-iran-ceasefire-gets-no-compensation.html",
+        "source": "theyeshivaworld.com",
+        "topic": "Çatışma",
+        "seen": "2026-12-20T20:45+03:00"
       }
     ],
-    "hits": 7,
-    "src": "rss"
+    "hits": 2
   },
   "ok": {
     "haber": true,
-    "news": true,
+    "news": false,
     "markets": true,
     "world": true
   }
