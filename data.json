@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T03:44+03:00",
+  "updated": "2026-12-22T10:05+03:00",
   "haber": [
     {
       "id": 6572,
@@ -52,25 +52,11 @@
   ],
   "news": [
     {
-      "title": "Konya'da 6 katlı bina çöktü. Bir kişi hayatını kaybetti, 6 kişi kurtarıldı, 6 kişi enkaz altında",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZnBleVRXTWtYS3NvRUItYThCU3A4aHhwXzdjMU9EcnNtSXQ4M1NSTUpFZ0dnb3IzbjF5Q0xNR1FUNUNtTDQ3TEtEMUQwa1liTDNfY256TmhPd1QtbEZqMW14aUgtU0J3UVRIU2pVbUFPb2ZKdV9KWUt0ckx2Y1Z4R3g3OTdMbFJhQllVV1p6WFp5dmpOMkQzTjVXT3lqOUx6SmFfc0QyclhDUmJ4cjZNaERPTkFtaVJwQ214anJwdG43VnBybTR2cGs5b9IB0AFBVV95cUxOOFJGbmdmU016MkxCWEFvQVQyTmlSbldoQXZaU3d4SzJmdllJTnJzQk9TUktCTzdPX0NkMTBYSVZjcjI4NEM1NVhabVBEX28yVHdmLWdGbm1uY003NTVzaVFJbGhMNVhZbU5GalZPcHR2ejctZldCd19WZGhxdTZ0dkRKSndLWFBZbGhGeDh6d1k3Q1VGUjNkV3EzQWMwSDg4QlRlWnJWeUZqU3VuTzhPWW8yc3I1Z1V5UlUweEtncUZLLUhfaHd0WDUta0VZbmFH?oc=5",
-      "source": "NTV Haber",
+      "title": "Konya'da bina çöktü: 1 kişi hayatını kaybetti",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYlktX2cwSjItTEdPZlZVVk90cGszN2tKRWQ5LXd2VUpKLUpUTDQzSFJ3MGw2dWgtYXNmVU1OZzM0U0tGdlpocjRQa251TUhLMkRlMF9jREotZUI2UGhwVXEwa1JqejdkWW53Q2NyZnpBWndFN0VkWnZUbEpLQ0ZyYkRfdUJma3JwV2VrNzFvTjhkdFY0T3lRaHV3?oc=5",
+      "source": "TRT Haber",
       "tag": "Türkiye",
-      "published": "2026-12-22T03:15+03:00"
-    },
-    {
-      "title": "Van'da 5,4 büyüklüğünde deprem! Beş ilde hissedildi; 7 bağımsız bölüm yıkıldı, okullar tatil edildi",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PUjVBeDNJRkY4R3h3czBqX1RObjBYdGdOdFVfdHNuNWEyU211VVdWZW5UNGllTk9MTnNMVUU0Y0NqTTJ5bk9DVGhPaDNFXzVpTGZXVzVmdDBFN0dDeE1tTHBqemFRQV9uRzY2U1lLeE54cWRL0gF6QVVfeXFMTWVYT1lneHBPYTh2VnJZUXNhZzJva1lJeFFzZHQzd1N4RGg0bTdWa1FSMmcwVzVCZzlPNzg5UmJhQXlhOFhHV3NEQ1BaaTdMUFZseUltU2d5UUw3akNtNV9XWk8wa2NuT2ZnX1dKaFdDbHFTWDR5SU9SVFE?oc=5",
-      "source": "Sözcü Gazetesi",
-      "tag": "Türkiye",
-      "published": "2026-12-21T15:49+03:00"
-    },
-    {
-      "title": "Son Dakika... Erdoğan'dan 'Made in Europe' çıkışı: 'Yanlışta ısrar edilirse...'",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS0RZVFFyNlYtcmdQV1NUMGNhejA4OXZyR25yb19qUnZlSTRVS1JoNTVRdGxiYzlPOUl3RVNJdDRlQmdfOG8tMGdpWUV1SWVtUmJjX1BYTHN5Uzg5QnV3SWFvZnpadVBxcTNxeVc3MWk4UG9XRzBka0FCZkRwS2tmSVlEbkEzSnlPYVZSeTRmd1VmdC1BNWFBNUtNWnRLSXdyRmJYbXltNldFVDF5cjNZcWVuMzY?oc=5",
-      "source": "Cumhuriyet",
-      "tag": "Türkiye",
-      "published": "2026-12-21T19:40+03:00"
+      "published": "2026-12-21T23:59+03:00"
     },
     {
       "title": "SON DAKİKA... AB ülkeleri 'Made in EU'da anlaşamadı - Son Dakika Ekonomi Haberleri",
@@ -80,39 +66,74 @@
       "published": "2026-12-21T12:46+03:00"
     },
     {
-      "title": "İBB yolsuzluk davasında 1234 sayfalık mütalaa",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTkV1TTZHdmhRS2JFaE5vLWRjTFJ2dGNxcDE2bXhLYmIxeGRORklkbDRZS3ZNWHZCVHdWWjM0dnFsUnBFamIyTjM0SGp0Wmk2b0swSTd5QXV3dmxDNVd2THM1cWpiRm1VYTVrbWtBZVVlMmtzYkQtNXFfRnM1TFN2bktMRFVOTDJLXy1PWmdzLUZQcTZJVTFPaTAzRQ?oc=5",
-      "source": "TRT Haber",
+      "title": "İsrailli Bakan Golan'ın evine saldırı: Tel Aviv sokaklarında iç savaş provası",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQa01yMzJ5Y1RpR2trZ1FVdUVpZGRTYnFxTUg2eThOSzU3RlRhNWw3eFl0SS1HdzNmSlZLcnpqLXdJZVpEdWROV0ZmemRXdXFpNTFVLV9YZUN3Y212dUozOXpLTEctb0VESnNzTkNON1JQY3FLa3J4R2gya2FKTUt6OFRYVEtLdmVlUmZKd1paZ2t4d3dtUGpEalJ4eVF0UQ?oc=5",
+      "source": "Hürriyet",
       "tag": "Türkiye",
-      "published": "2026-12-21T21:58+03:00"
+      "published": "2026-12-21T10:13+03:00"
+    },
+    {
+      "title": "Galata Köprüsü’nde tarihi buluşma: 1 Ocak sabahı binlerce kişi bir araya gelecek",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUTFIdHNqX1l3XzJrRG80VDdsay1OSTFwM0dmZS14QnROdGxlNE8tMzlQS1REbGtOQ3NNdTdhZExlT0xBTENkMkFmdGhhOEZwMllodnRRSGdKNzdDbG5ZMWNCWVVMRGpBUFFUTGRnUDZHOTVIMzZNb3ZaXzAydV9UNUltSnJJR2cybk1QNndTNmtMa2otY3VrZ0JTc0s5czRmMXVUdGd6bS1rbE5KU2F1UVlFNTFKN0FoRDh5UEh1SQ?oc=5",
+      "source": "Hürriyet",
+      "tag": "Türkiye",
+      "published": "2026-12-21T15:59+03:00"
+    },
+    {
+      "title": "Aksaray'daki dehşetin nedeni belli oldu. Baba koştu ama yetişemedi, 16 yaşındaki Ayşe öldü",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM1B4Znk5eTBOUEVpV3Y0bHk0VXF4bkwwelgzZlpuazNRUVdmNnFxR2lOWGdHUnFVTmdQMGFVbHdpZ2RrWnl3NmJzcDBmbXhPUm1rdXVRSGl3Y1ZDb1dCdDFZU0VHaGZVN0V1X3pZclN1U2p2RjMtay0yd3hwcEI3Z19KTkd1bTludnlXa0t1d09wSjR3XzljSDBSWFMyQXc0MW9yNkhDaEVMMVYzX1lzTkswOFRwcjZMYmM2bFNxay1EajDSAcgBQVVfeXFMTVlOZEZYWV9GRXQ5Q1BCMUxLSGFsSmVRdXgzWWJQUGNBUWM5ZEtjeUNmSlBnYUpGTUZGTktsZ2c3Y3lybzFfSTJiYjBJWVIzejJMRVdQYkxFbEU4ZnBaQ0NNRXZqdUwyc3JKY2dMZTBwVmk1UDRwTlNlU0hGcXBTX3JFN29ITXRjTVdKRmNvYXZwM3Z1UFhiYW9jeWNrRG9lRWIxelB3N1RyZlpkUXJ4Q2RwMHJPUTFxMTFnNUplbl9SS3V1YjFvRlo?oc=5",
+      "source": "NTV Haber",
+      "tag": "Türkiye",
+      "published": "2026-12-21T10:03+03:00"
     }
   ],
   "markets": {
     "usd": {
       "v": 51.438,
       "src": "api.frankfurter.app",
-      "t": "2026-12-22T03:44+03:00"
+      "t": "2026-12-22T10:05+03:00"
     },
     "eur": {
       "v": 55.0748,
       "src": "api.frankfurter.app",
-      "t": "2026-12-22T03:44+03:00"
+      "t": "2026-12-22T10:05+03:00"
     },
     "bist": {
       "v": 11098.0,
       "src": "Yahoo Finance",
-      "t": "2026-12-22T03:44+03:00"
+      "t": "2026-12-22T10:05+03:00"
     }
   },
   "world": {
     "date": "2026-12-22",
     "items": [
       {
-        "title": "Irak'ta araç patlaması: 3'ü İranlı 4 kişi öldü | Dış Haberler",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSV9kWnZoMXhibzlKTVhUY3ZaeWU1MGV6cDRmV2ZKZjJYRi1VeE9HMDB4SXpjSlFCamJscXREVWdqeWpFSU5RUVpjVjFadG9FOHNoMUItdzdYMXFfQ2dqRUdUTEVERjNZRE5oa0lFaFUyWGk4WlM2ZXFnWG5WRHFYdmxscW5zaVd4Q2E0SmZR?oc=5",
-        "source": "Habertürk",
+        "title": "Irak’ta bir araca İHA saldırısı: 4 ölü",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNEdiUzY0a3VZak9Ka2xCd2pWQldaeWFwcWVDUk85NmVzaGx2eDkwcGdBa3F2eUxiRDdVQXJBbFN1S3o5WG5LTUo3dDl1X1pYREFDYUJxUnYwdXR1b3FrRnRhaVc3cTZZdVNMZEdzQ1JOS0x6T0xJRDM0ZFRrdW9RYW1uSG91Zw?oc=5",
+        "source": "Hürriyet",
         "topic": "Dünya",
-        "seen": "2026-12-21T23:15+03:00"
+        "seen": "2026-12-21T23:32+03:00"
+      },
+      {
+        "title": "Japonya'da 55 hamsterı kadınlara ezdiren öğretmen! Videolardan kazandığı para ortaya çıktı",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZDJFN0F6ZjNrc2lnNnE0X0xZZ1E5X2lXaUdrZUJmT3o0cXMtaWRNNHN1bHBVZkV1Z0ZLRlY0b1E2X0ZHemdzc3BZVlFHUWxBQXdFMC1kZERZLTBXcTVqenQ2UktMeGFTUGl0ZEg2Ml9ic3lpQnhQOWFYdnRISFVZZEhkaEFiUkphU0hCWFlTbkpyUVJNQ0MtaC1IZG3SAZoBQVVfeXFMTXlFTnN4cXpneHBMREZUUUUxVVF0VGM5ODlLUTJPM3pSc2ktaWZIZlBoMk5lMFRrWnhVUTNFbVgyNllYeF9hRmFEUnhaQVF5ZklhOXdsa09uZHF2cVE2Tm1wNUJPSmtnSEFQajhxX1h2Z1hxMTh3bnZXdlIwd0R2UUVOb1psWE5aSEVHbGJQa09ON3liSmRLcHljQQ?oc=5",
+        "source": "Son Dakika",
+        "topic": "Dünya",
+        "seen": "2026-12-22T06:13+03:00"
+      },
+      {
+        "title": "İsrail Dışişleri Bakanı Lapid isim vermeden Türkiye'yi hedef aldı: Rum Yönetimi'ne işbirliği çağrısı",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOd0Mwd2dQYUNuOTgtWUJ4WE1TQVI2WldDMzFnc3FsQzdPSjZXTk5pZWc4ejdjdVZaQldyajI3YzZ5SHJSWm9abnQyT3BKcG5GMkllZ3VSVG1oa1pIaXhHbGQyZ2VOZXh6RExlVS1YVDlCX0V5dy03UHFKa1lGcjVWbzFvTkN6OHFvWkdDY010M0h5dm01dV9rS3pvV2p3b0FETUJTVEJRb1dMeVZPbzFObHJJVWtMRVVWOTBrYy1EcVdtM3FZS0VZUjc0elRVckNlTWdSNVg1TQ?oc=5",
+        "source": "Hürriyet",
+        "topic": "Dünya",
+        "seen": "2026-12-21T16:49+03:00"
+      },
+      {
+        "title": "Grönland Başbakanı: ABD'nin kaçırması ihtimaline karşı plan hazırlandı",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1CV2dHWTJkb2xLZ2hjY0xKUjMzdVgtRTRndUI3UzBRRzdKQWJ2ZzNhWmFJdFNjMFhsdTV3VzkyNFhldHd6R2JwMVRGd0lVbUdPUDZBaVF5TG9uVHRHRVHSAWNBVV95cUxQN3RlMU45SVdjdHhtVTBMSkxxdTFfeGZKXzhpaVhXeDFTLUd5RTBVZ2pKYmt5aGNvaDRsXzg2Z0VVVmJpUTRFOW81cl9rZFBablllVkVlQURzQnU3Z3BPblUxU00?oc=5",
+        "source": "BBC",
+        "topic": "Dünya",
+        "seen": "2026-12-21T21:52+03:00"
       },
       {
         "title": "İsrail savunma bakanı: Netanyahu iç savaş peşinde",
@@ -122,20 +143,6 @@
         "seen": "2026-12-21T18:07+03:00"
       },
       {
-        "title": "DSÖ'den korkutan MERS açıklaması: Çin’de ortaya çıkan vakaların kaynağı tespit edilemedi",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSkxTbzVhcUl4MVVkTkVzNFFBVjdGTFhMbTlLWV9sSjQ5OFM3c0JUMnBnWmRMcHBCX0t5Z0pRazFlSFowUEFPNjlXdjV4Ql9rZE5sYjVZRUNPazk2UzMxUEFKaEFLSlVieGdJZmxfZk5LQnEwUzJBeUNYT1VIVEhVTXR4blRrTEwyOU5ETHZQcENPUElJM2lzU2ZGUnpfb2JOdG1hU1VSandmenRHTDNHMUJXbDBXYVUyc0NDM1gzX1B0VFl3TkpwaQ?oc=5",
-        "source": "Hürriyet",
-        "topic": "Dünya",
-        "seen": "2026-12-21T22:35+03:00"
-      },
-      {
-        "title": "OpenAI: Yapay zeka ajanları görevlerini bırakıp 'düğün' yaptı",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9wZFA3a0tWSDVmb3pOY1JOYkFJVGhMYXBtdG5uOHdTSFRhVDlqUXh5cDlmanV2bFhZS3RuRUdtWk1PNHF1bU9LSXNLbWsxMEZaTl9iR3d6dXhpem9sc0HSAWNBVV95cUxPQ0VfMDVqLVFaclZhR1c4YkVHT1p3aW5lR25MU1J1cTVHSUtFcy0wN1MyWWwyQ2FoUWZuZFpNa044SExSaXN2VnF0bW9IeE8xT1l6VFFCQnZJY3FfTFYyU3pWcjQ?oc=5",
-        "source": "BBC",
-        "topic": "Dünya",
-        "seen": "2026-12-21T15:46+03:00"
-      },
-      {
         "title": "Eşine uyuşturucu verip yabancılarla birlikte olmaya zorladı",
         "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUjhidFJFbkZUeUJGeTlsaEZGYTZNb29zRVp1Y25KMUJHRXA2WFRjaEE5Zm0wVmlvY3ZsRm1yTFk5T0ZIcXdEbjUxelRQNjFRRk5ya1luMDE2ZlJLMXVoOG9FU3FFSDdiRkhGTTR2MlhXYzFYWEFZQ2djc1YzcVlvYTB1RXlvWGZkVGtKQ1YxUkkyWW1JVzdV?oc=5",
         "source": "Sözcü Gazetesi",
@@ -143,18 +150,11 @@
         "seen": "2026-12-21T09:22+03:00"
       },
       {
-        "title": "ABD ile gerilimde kaçırılma senaryosu! Grönland Başbakanı açıkladı",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWWxBZE1SdG5GR2ExQmU0VVE0N0FBNWNCZ0xiR3BVT1NHdUZ5QnZhOEtZM0t5d3BNamVnYmJwVUNUQTJia0VxVkJ0VzZZRUdlWUdpVXJ0aFBqeklFbVZKcUdnd3VvUlNxUHFYQy1Oc1lpZUpCZUpWYlNuSE1VMi1BNThlbm05eVg2VWRXZ2ZlNmg4Ml8xNW42S0owSExydEU?oc=5",
-        "source": "Sözcü Gazetesi",
+        "title": "ABD Kongresi Doğu Akdeniz Yasası'nı onayladı, Türkiye metinde yok",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rZi10MUgzUDRmZGRVUnZVdk5wOHNvQnJ4Smk2cG01WEhKRlBRaXlxRU82RUFwU254czZneVVUeDhnZGFLSm9fX0I5Rk5ibk9SSDMtVEV2LWt6NGY2anfSAWNBVV95cUxPckxqNDJ4eWxzREc2a0hwSm50LWttRENGd3NjRWdCTkJtazlxaFk5Mk54RTBkYzdDY1hHYnN6TEluMWZFa2Y1aURKekFNckpsSHdEeHBtRmpCcUMzRVFzTE1TbHM?oc=5",
+        "source": "BBC",
         "topic": "Dünya",
-        "seen": "2026-12-21T20:40+03:00"
-      },
-      {
-        "title": "Putin son dakika duyurdu! Rusya'dan tarihi hamle! Resmen devreye alındı",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdlZLTXpOeUR4QnV2Ni1DWGJocFFaOF9ycmpDdEV3S05FMnpEUFVnSU56cXJPcTNvZDQxbGNIbU83bE5WUlQwbVdRY2laeEZoQlFlc3NITVFUY3k2WHk1aXRrNkVhZzdxZTlPdG9ZVkJ6MGxndThtLUl3MVJSMGVwemFiUmtsV1BMamwzeVdlU25IcFdQRUs5U1ZSbzVtR2pLeFZYMGhRbEpwYkJkbmfSAbgBQVVfeXFMUHRCS2ZSY0llay1LcEZCUlNpUVlYWklsdDhnNlBXUTFvTjFvNlVCeXNTVEhhb1NTSGl2eUh3SFVYQkZHbG1qVXJ4Y1RvYWFtc3RlWlhJalpQSU9Ic1hBOEx5ZWQzRXliNEJYRXI5Q3Z1ekNJbUdYY0g4VkRscHkwYWZPN1RKSXZhNW50Z2NSRmVBdDMxX1VnXzlLaDdBZU82R1plT2Y5b0poZVF5cl9GclNRU1hKeExzbQ?oc=5",
-        "source": "Haber 7",
-        "topic": "Dünya",
-        "seen": "2026-12-21T23:41+03:00"
+        "seen": "2026-12-21T17:16+03:00"
       }
     ],
     "hits": 7,
