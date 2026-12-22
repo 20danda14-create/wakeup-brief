@@ -1,29 +1,17 @@
 {
-  "updated": "2026-12-22T10:05+03:00",
+  "updated": "2026-12-22T18:03+03:00",
   "haber": [
     {
-      "id": 6572,
-      "title": "361 Numaralı Otobüs Hattımız Normal Güzergâhına Dönmüştür",
-      "link": "https://www.ego.gov.tr/tr/haber/6572/361-numarali-otobus-hattimiz-normal-guzergahina-donmustur",
-      "date": "2026-12-19"
-    },
-    {
-      "id": 6571,
-      "title": "361 Numaralı Otobüs Hattında Geçici Güzergâh Değişikliği",
-      "link": "https://www.ego.gov.tr/tr/haber/6571/361-numarali-otobus-hattinda-gecici-guzergah-degisikligi",
-      "date": "2026-12-19"
+      "id": 6573,
+      "title": "572, 573, 554, 557 VE 577 NUMARALI OTOBÜS HATLARINDA GEÇİCİ DURAK DÜZENLEMESİ",
+      "link": "https://www.ego.gov.tr/tr/haber/6573/572-573-554-557-ve-577-numarali-otobus-hatlarinda-gecici-durak-duzenlemesi",
+      "date": "2026-12-22"
     },
     {
       "id": 6570,
       "title": "355 NUMARALI OTOBÜS HATTINDA GEÇİCİ GÜZERGÂH DEĞİŞİKLİĞİ",
       "link": "https://www.ego.gov.tr/tr/haber/6570/355-numarali-otobus-hattinda-gecici-guzergah-degisikligi",
       "date": "2026-12-18"
-    },
-    {
-      "id": 6569,
-      "title": "373 Numaralı Otobüs Hattımız Normal Güzergâhına Dönmüştür",
-      "link": "https://www.ego.gov.tr/tr/haber/6569/373-numarali-otobus-hattimiz-normal-guzergahina-donmustur",
-      "date": "2026-12-17"
     },
     {
       "id": 6568,
@@ -38,123 +26,135 @@
       "date": "2026-12-17"
     },
     {
-      "id": 6566,
-      "title": "373 NUMARALI OTOBÜS HATTINDA GEÇİCİ GÜZERGÂH DEĞİŞİKLİĞİ",
-      "link": "https://www.ego.gov.tr/tr/haber/6566/373-numarali-otobus-hattinda-gecici-guzergah-degisikligi",
-      "date": "2026-12-17"
+      "id": 6563,
+      "title": "258 NUMARALI OTOBÜS HATTINDA GÜZERGÂH DÜZENLEMESİ",
+      "link": "https://www.ego.gov.tr/tr/haber/6563/258-numarali-otobus-hattinda-guzergah-duzenlemesi",
+      "date": "2026-12-14"
     },
     {
-      "id": 6565,
-      "title": "355, 374 VE 389 NUMARALI OTOBÜS HATLARIMIZ NORMAL GÜZERGÂHLARINA DÖNMÜŞTÜR.",
-      "link": "https://www.ego.gov.tr/tr/haber/6565/355-374-ve-389-numarali-otobus-hatlarimiz-normal-guzergahlarina-donmustur",
-      "date": "2026-12-15"
+      "id": 6556,
+      "title": "558 NUMARALI OTOBÜS HATTI 14 ARALIK’TAN İTİBAREN 239 NUMARASIYLA HİZMET VERECEK",
+      "link": "https://www.ego.gov.tr/tr/haber/6556/558-numarali-otobus-hatti-14-araliktan-itibaren-239-numarasiyla-hizmet-verecek",
+      "date": "2026-12-10"
+    },
+    {
+      "id": 6555,
+      "title": "​KAMUOYUNA AÇIKLAMA",
+      "link": "https://www.ego.gov.tr/tr/haber/6555/kamuoyuna-aciklama",
+      "date": "2026-12-10"
+    },
+    {
+      "id": 6548,
+      "title": "355, 374 VE 389 NUMARALI OTOBÜS HATLARINDA GEÇİCİ GÜZERGÂH DEĞİŞİKLİĞİ",
+      "link": "https://www.ego.gov.tr/tr/haber/6548/355-374-ve-389-numarali-otobus-hatlarinda-gecici-guzergah-degisikligi",
+      "date": "2026-12-09"
     }
   ],
   "news": [
     {
-      "title": "Konya'da bina çöktü: 1 kişi hayatını kaybetti",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYlktX2cwSjItTEdPZlZVVk90cGszN2tKRWQ5LXd2VUpKLUpUTDQzSFJ3MGw2dWgtYXNmVU1OZzM0U0tGdlpocjRQa251TUhLMkRlMF9jREotZUI2UGhwVXEwa1JqejdkWW53Q2NyZnpBWndFN0VkWnZUbEpLQ0ZyYkRfdUJma3JwV2VrNzFvTjhkdFY0T3lRaHV3?oc=5",
+      "title": "Asgari ücret görüşmelerinde üçüncü toplantı bugün: Saat açıklandı",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONjAtTEVoVHdfOWJiR0YyR1ZBUF9sRHNRbUE2dVpYbTE5MFNtbGNTd0hKWlpWQjVUNWxZR21yY2ZlTkxvdnR0VHVNMEtJSFhUS002NXFaVzRHMG5hMzM5WGRVcU9iWkFxbWdMV2FYTGlnQ1Z6djMzdDI0aExxSW1lRURtUnJiTGE3c3BjWEVVYVN4WjZ1WDM5dWM2U28xOXVrX1E?oc=5",
+      "source": "BirGün Gazetesi",
+      "tag": "Türkiye",
+      "published": "2026-12-22T13:14+03:00"
+    },
+    {
+      "title": "Son dakika... Konya'da 6 katlı binanın çöktüğü anlar kamerada! Enkazda 2 kişi hayatını kaybetti",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcExQdEVNQzZlRm9FbDk0b3NwbkJIYi10ZUlmOGFMc25pV0doVy1rT0w4TGhyVXpLOENFUzNPcWlFZC1mM0RJY1RBaXN0Z0oxcGcxQUU4MXBVd2NORHdUSWVWTF9OUGRVRnNRN25rRkRQMkhYN080VFQtdTZfdlJxS3pyVE5lS0hrQ0V2VU93TQ?oc=5",
+      "source": "Hürriyet",
+      "tag": "Türkiye",
+      "published": "2026-12-22T16:00+03:00"
+    },
+    {
+      "title": "İmamoğlu Çıkar Amaçlı Suç Örgütü davasında 1234 sayfalık mütalaa",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQb3pMRkpDNkVzejhxb0JacmxkWlllRXhjX3JSaW9VZXdEbzBQMjl6aWlrWjNiRENzdUJiR01udzFLd2p2S3pBbDVLUzhFZ0NuanVkb0VvX3FYdlFfQnhjYXhVVGtVTmFTSEV4MWR6a1V2UDBETU5oRFZLRzNXbnhrY1o3WDBUMk1pOUJpdUJpLUZQRDJFS0RuRGtUUGh5c2tIUUtnX1JMMnU1bmFwRFFsaFdXbXc?oc=5",
       "source": "TRT Haber",
       "tag": "Türkiye",
-      "published": "2026-12-21T23:59+03:00"
+      "published": "2026-12-21T21:58+03:00"
     },
     {
-      "title": "SON DAKİKA... AB ülkeleri 'Made in EU'da anlaşamadı - Son Dakika Ekonomi Haberleri",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeFl0R3VaakJ2NlFTV2JoT3h6Q3pKRmttcjVYcU0zSWVkWTItR1Z3U2pFT25LRWhxTERKYVhsbHhrNWZ2dUlzbkw0QmhRaVdvT0NWZTdyS2VwSzh2aFQweUlfc25RWU5sSWtEbXZPZEtHRjR4c0ZBSFVVcTN6NWlVVlZYQ3NVVmtEcGx6SWw5UQ?oc=5",
-      "source": "CNN Türk",
-      "tag": "Türkiye",
-      "published": "2026-12-21T12:46+03:00"
-    },
-    {
-      "title": "İsrailli Bakan Golan'ın evine saldırı: Tel Aviv sokaklarında iç savaş provası",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQa01yMzJ5Y1RpR2trZ1FVdUVpZGRTYnFxTUg2eThOSzU3RlRhNWw3eFl0SS1HdzNmSlZLcnpqLXdJZVpEdWROV0ZmemRXdXFpNTFVLV9YZUN3Y212dUozOXpLTEctb0VESnNzTkNON1JQY3FLa3J4R2gya2FKTUt6OFRYVEtLdmVlUmZKd1paZ2t4d3dtUGpEalJ4eVF0UQ?oc=5",
+      "title": "Eisenkot'un Trump görüşmesinde Türkiye detayı! İsrail'in planı ortaya çıktı",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSW9ZT3Z5ZVQ4X0lRNERyYmN3MTZaaGZMQThaSGdwNHA3Y0JwZkRyZHNhbmNQOW9SbDM3RWFRQnFNR05VU3N6ZTl5enRBMExNWUpIejJZRV9sZ0dsQUprYVNjVWFIdTNwTktaSk93RzBUd3RuWjJwN0Y3dlEtdUZUZ2trRXhFSTl0bUJiRERtdmF1VW9fcEJreU5Yc05mWFU2QVZkWGI5S3oyMld5Z1IybmFlSGduQQ?oc=5",
       "source": "Hürriyet",
       "tag": "Türkiye",
-      "published": "2026-12-21T10:13+03:00"
+      "published": "2026-12-22T09:16+03:00"
     },
     {
-      "title": "Galata Köprüsü’nde tarihi buluşma: 1 Ocak sabahı binlerce kişi bir araya gelecek",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUTFIdHNqX1l3XzJrRG80VDdsay1OSTFwM0dmZS14QnROdGxlNE8tMzlQS1REbGtOQ3NNdTdhZExlT0xBTENkMkFmdGhhOEZwMllodnRRSGdKNzdDbG5ZMWNCWVVMRGpBUFFUTGRnUDZHOTVIMzZNb3ZaXzAydV9UNUltSnJJR2cybk1QNndTNmtMa2otY3VrZ0JTc0s5czRmMXVUdGd6bS1rbE5KU2F1UVlFNTFKN0FoRDh5UEh1SQ?oc=5",
-      "source": "Hürriyet",
+      "title": "Müge Anlı'da Sevda Ayhan dosyasında itiraf geldi mi? Son gelişmeler canlı yayında aktarıldı!",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOa0FGNURIc3FHWjktbEZvS3lxdi1HTE56N2xGSDN1NHVCNVdQMlRySVBoWWVIX2ZTWUJ5b3FEaTNDT2pHdnRZYVZfUUVzMTg2UVhEVnlEZmdubnNISkRSNGZvMVc3TUc0Wmt1LWwzQThsc3lyaXNKNDIwMi1Xdy1GbzJmZ0xleGdEVWVFWGs3MzRaWEdxX25wM1BGMGYyTjZqaEtuZHFNLXRpaHlGRWE3a2pydm9qMHRwNkZsTl9HU1ZXMXZERkk2SkJLMFZOTzV4eHF6ZzFmUUFLM3Ft?oc=5",
+      "source": "ATV",
       "tag": "Türkiye",
-      "published": "2026-12-21T15:59+03:00"
-    },
-    {
-      "title": "Aksaray'daki dehşetin nedeni belli oldu. Baba koştu ama yetişemedi, 16 yaşındaki Ayşe öldü",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM1B4Znk5eTBOUEVpV3Y0bHk0VXF4bkwwelgzZlpuazNRUVdmNnFxR2lOWGdHUnFVTmdQMGFVbHdpZ2RrWnl3NmJzcDBmbXhPUm1rdXVRSGl3Y1ZDb1dCdDFZU0VHaGZVN0V1X3pZclN1U2p2RjMtay0yd3hwcEI3Z19KTkd1bTludnlXa0t1d09wSjR3XzljSDBSWFMyQXc0MW9yNkhDaEVMMVYzX1lzTkswOFRwcjZMYmM2bFNxay1EajDSAcgBQVVfeXFMTVlOZEZYWV9GRXQ5Q1BCMUxLSGFsSmVRdXgzWWJQUGNBUWM5ZEtjeUNmSlBnYUpGTUZGTktsZ2c3Y3lybzFfSTJiYjBJWVIzejJMRVdQYkxFbEU4ZnBaQ0NNRXZqdUwyc3JKY2dMZTBwVmk1UDRwTlNlU0hGcXBTX3JFN29ITXRjTVdKRmNvYXZwM3Z1UFhiYW9jeWNrRG9lRWIxelB3N1RyZlpkUXJ4Q2RwMHJPUTFxMTFnNUplbl9SS3V1YjFvRlo?oc=5",
-      "source": "NTV Haber",
-      "tag": "Türkiye",
-      "published": "2026-12-21T10:03+03:00"
+      "published": "2026-12-22T12:07+03:00"
     }
   ],
   "markets": {
     "usd": {
       "v": 51.438,
       "src": "api.frankfurter.app",
-      "t": "2026-12-22T10:05+03:00"
+      "t": "2026-12-22T18:03+03:00"
     },
     "eur": {
       "v": 55.0748,
       "src": "api.frankfurter.app",
-      "t": "2026-12-22T10:05+03:00"
+      "t": "2026-12-22T18:03+03:00"
     },
     "bist": {
-      "v": 11098.0,
+      "v": 10946.67,
       "src": "Yahoo Finance",
-      "t": "2026-12-22T10:05+03:00"
+      "t": "2026-12-22T18:03+03:00"
     }
   },
   "world": {
     "date": "2026-12-22",
     "items": [
       {
-        "title": "Irak’ta bir araca İHA saldırısı: 4 ölü",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNEdiUzY0a3VZak9Ka2xCd2pWQldaeWFwcWVDUk85NmVzaGx2eDkwcGdBa3F2eUxiRDdVQXJBbFN1S3o5WG5LTUo3dDl1X1pYREFDYUJxUnYwdXR1b3FrRnRhaVc3cTZZdVNMZEdzQ1JOS0x6T0xJRDM0ZFRrdW9RYW1uSG91Zw?oc=5",
-        "source": "Hürriyet",
+        "title": "İsrail Savunma Bakanı Liberman, Netanyahu'nun İran'a saldırı için yasa dışı emir verdiğini söyledi",
+        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYjNzSWMwM2hmeDdvYncyZnRaNEltZkJiX2F3bXVFVm5zR25HNGxZWl9IUG45bVVEa0YyNXM2UlBudjQzX21nYUdFY2RfaGRYdUJwWmtsVUFxa2trRmUtNG9WajU5LWtfTlBjamVtcnpRQkgtWkp2Rnk4TDlMckc1S3VoN1Q0OEQ5eWZQbDNwZnVyUEdFbEFBSVB2YVFlTnZYdktVT3R5ZFpYNndJcTFfd3ZHbzZrUFJqNWZicERtNmRvbm4wcnlTQ01MRVJ1TmR5WEk0?oc=5",
+        "source": "Habertürk",
         "topic": "Dünya",
-        "seen": "2026-12-21T23:32+03:00"
+        "seen": "2026-12-22T07:12+03:00"
       },
       {
-        "title": "Japonya'da 55 hamsterı kadınlara ezdiren öğretmen! Videolardan kazandığı para ortaya çıktı",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZDJFN0F6ZjNrc2lnNnE0X0xZZ1E5X2lXaUdrZUJmT3o0cXMtaWRNNHN1bHBVZkV1Z0ZLRlY0b1E2X0ZHemdzc3BZVlFHUWxBQXdFMC1kZERZLTBXcTVqenQ2UktMeGFTUGl0ZEg2Ml9ic3lpQnhQOWFYdnRISFVZZEhkaEFiUkphU0hCWFlTbkpyUVJNQ0MtaC1IZG3SAZoBQVVfeXFMTXlFTnN4cXpneHBMREZUUUUxVVF0VGM5ODlLUTJPM3pSc2ktaWZIZlBoMk5lMFRrWnhVUTNFbVgyNllYeF9hRmFEUnhaQVF5ZklhOXdsa09uZHF2cVE2Tm1wNUJPSmtnSEFQajhxX1h2Z1hxMTh3bnZXdlIwd0R2UUVOb1psWE5aSEVHbGJQa09ON3liSmRLcHljQQ?oc=5",
+        "title": "Dışişleri Bakanlığı, Husileri 'en güçlü şekilde' kınadı | Dış Haberler",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQalktMXp0d1dnTDNkbWJxTlVwOXpkYk1oTENaV2g1dkJrNHhkVVZJS0FpY0t5WDNxVzJtWFoxYkNseVV1cElsaGRFT0NmLUtZVjJWRm1SRUxHZGhnc1N2TTB0bzZ1MjNNVm5QTzhudjFGMVdKbEV0VUE0WjZZR2piVl92VnlTYjBCRWFEVUNveE1JQk5WRk5F?oc=5",
+        "source": "Habertürk",
+        "topic": "Dünya",
+        "seen": "2026-12-22T13:07+03:00"
+      },
+      {
+        "title": "Eisenkot'un Trump görüşmesinde Türkiye detayı! İsrail'in planı ortaya çıktı",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSW9ZT3Z5ZVQ4X0lRNERyYmN3MTZaaGZMQThaSGdwNHA3Y0JwZkRyZHNhbmNQOW9SbDM3RWFRQnFNR05VU3N6ZTl5enRBMExNWUpIejJZRV9sZ0dsQUprYVNjVWFIdTNwTktaSk93RzBUd3RuWjJwN0Y3dlEtdUZUZ2trRXhFSTl0bUJiRERtdmF1VW9fcEJreU5Yc05mWFU2QVZkWGI5S3oyMld5Z1IybmFlSGduQQ?oc=5",
+        "source": "Hürriyet",
+        "topic": "Dünya",
+        "seen": "2026-12-22T09:16+03:00"
+      },
+      {
+        "title": "İran'da 1980'lerden beri görülmemiş idam dalgası! Gözaltındakiler işkenceyi anlattı",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWFF6Q1RzeTl5eUZreE0zOWNYNjlJT3ZrZXI0cDZVSVdVRHlrVVFMUWk3VFBjRkw0VURjcG9ZVUJZZFBnaDY2dHA0dklDaE9scTQ3YkpmekFuWWFsRVNWSXRZV2N6RHZFM192bkhtUGZwSTQwQzl0X1V3R3BBMWgyWVFoWnpJdDFQVjc4LVk5Z3JWcm1aUEZsc1R30gGXAUFVX3lxTE1TR2F0T0lwYkk4MmFKdHk2VXhOMlZXbmxfb3VNS25Zam8zUldObFlEdGxQSHVJY2hIUG9halYyb3BsbU1XQnlYTmFPSGxWS1RITUxuN1NveFREblRaS2tMMWNlMUtpZzl3cDNOTFNMbWZCV2Rpc3RKNmVCTGplZGp1RnR2a1JQSG5mQ1VCSXV5MjhfQ3kyX1U?oc=5",
         "source": "Son Dakika",
         "topic": "Dünya",
-        "seen": "2026-12-22T06:13+03:00"
+        "seen": "2026-12-22T10:15+03:00"
       },
       {
-        "title": "İsrail Dışişleri Bakanı Lapid isim vermeden Türkiye'yi hedef aldı: Rum Yönetimi'ne işbirliği çağrısı",
-        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOd0Mwd2dQYUNuOTgtWUJ4WE1TQVI2WldDMzFnc3FsQzdPSjZXTk5pZWc4ejdjdVZaQldyajI3YzZ5SHJSWm9abnQyT3BKcG5GMkllZ3VSVG1oa1pIaXhHbGQyZ2VOZXh6RExlVS1YVDlCX0V5dy03UHFKa1lGcjVWbzFvTkN6OHFvWkdDY010M0h5dm01dV9rS3pvV2p3b0FETUJTVEJRb1dMeVZPbzFObHJJVWtMRVVWOTBrYy1EcVdtM3FZS0VZUjc0elRVckNlTWdSNVg1TQ?oc=5",
-        "source": "Hürriyet",
-        "topic": "Dünya",
-        "seen": "2026-12-21T16:49+03:00"
-      },
-      {
-        "title": "Grönland Başbakanı: ABD'nin kaçırması ihtimaline karşı plan hazırlandı",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1CV2dHWTJkb2xLZ2hjY0xKUjMzdVgtRTRndUI3UzBRRzdKQWJ2ZzNhWmFJdFNjMFhsdTV3VzkyNFhldHd6R2JwMVRGd0lVbUdPUDZBaVF5TG9uVHRHRVHSAWNBVV95cUxQN3RlMU45SVdjdHhtVTBMSkxxdTFfeGZKXzhpaVhXeDFTLUd5RTBVZ2pKYmt5aGNvaDRsXzg2Z0VVVmJpUTRFOW81cl9rZFBablllVkVlQURzQnU3Z3BPblUxU00?oc=5",
-        "source": "BBC",
-        "topic": "Dünya",
-        "seen": "2026-12-21T21:52+03:00"
-      },
-      {
-        "title": "İsrail savunma bakanı: Netanyahu iç savaş peşinde",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vY1lJNXpMSWZuenZCYkdUaUk2Z19rZjJvLXJSN25Mb1BQWml3b09acmRkRWxPQ0NUS3hXUG9VaGlZbTdzV2Y4R2s4SXd0YTQ1cDZPMWdPSzRCNW9LQ2w2YWV6V3cybEJpSm5kaVozQUoyaW15cUhUaVdVeTkyM0U?oc=5",
+        "title": "Küba diken üstünde: ABD aniden saldırır mı?",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGaEpfeUZsYlNZZVFLMXExZ29BV2JMQnU1YVFMcWRZRHhrZHNDMjgwRG50NmFXaHFwcGpiSjE4bFRkajRYQkFNcmNSek1fVmlxRGJVMlBBWEdkcXF4OV81V2VZUWZOVjI0dzFOelhXcENXcElaSFE?oc=5",
         "source": "Diken",
         "topic": "Dünya",
-        "seen": "2026-12-21T18:07+03:00"
+        "seen": "2026-12-21T21:45+03:00"
       },
       {
-        "title": "Eşine uyuşturucu verip yabancılarla birlikte olmaya zorladı",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUjhidFJFbkZUeUJGeTlsaEZGYTZNb29zRVp1Y25KMUJHRXA2WFRjaEE5Zm0wVmlvY3ZsRm1yTFk5T0ZIcXdEbjUxelRQNjFRRk5ya1luMDE2ZlJLMXVoOG9FU3FFSDdiRkhGTTR2MlhXYzFYWEFZQ2djc1YzcVlvYTB1RXlvWGZkVGtKQ1YxUkkyWW1JVzdV?oc=5",
-        "source": "Sözcü Gazetesi",
+        "title": "Ölümcül virüs yeniden ortaya çıktı: Üç vakadan biri ölümle sonuçlanıyor! Yetkililer alarma geçti",
+        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVTNRcloxcDE0WTVvSXlEazJGcjA2bW83T196Ny05c051TlNHWWJscTZJTDRtLTBoclNTQzZsTFZxNkdpTkdMMTRWZ2VZQU5uNmg0eXc3ZnNDSkg1bE05MTh3NkFycUdUV18yNUl6R3FrOW1sMGtJMDlLQkRhbVZNYmpNSG5TQ0pYSWh3cXBfNUVSdGg0WUxUSnR3STJ3X1U1bnp6cF9vN1U0U2kxWW5ROTJCN2ZQbXY1a1NuTF9sVU1SemNOMHU5by1vaVRsM3B5N0JV?oc=5",
+        "source": "Hürriyet",
         "topic": "Dünya",
-        "seen": "2026-12-21T09:22+03:00"
+        "seen": "2026-12-22T13:26+03:00"
       },
       {
-        "title": "ABD Kongresi Doğu Akdeniz Yasası'nı onayladı, Türkiye metinde yok",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rZi10MUgzUDRmZGRVUnZVdk5wOHNvQnJ4Smk2cG01WEhKRlBRaXlxRU82RUFwU254czZneVVUeDhnZGFLSm9fX0I5Rk5ibk9SSDMtVEV2LWt6NGY2anfSAWNBVV95cUxPckxqNDJ4eWxzREc2a0hwSm50LWttRENGd3NjRWdCTkJtazlxaFk5Mk54RTBkYzdDY1hHYnN6TEluMWZFa2Y1aURKekFNckpsSHdEeHBtRmpCcUMzRVFzTE1TbHM?oc=5",
+        "title": "Eşini uyuşturup tecavüz eden Philip Young'a müebbet hapis",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Vc0lPZlpXN1ZxSHBETXpZckFfSExiSjZWRlN1ZS1NN2ZPLVo4aVBhSWZqbDFwWkRodWlFcTdVdG05Z2NmTEt0MmlHYjF0c0FtMU5zZ01rdmtpaldhdXfSAWNBVV95cUxPeWdEeURjRDA3NHVhRDEzRDRPZ3RLaUJ5SGFLSHAtZHg1dzlKOFIxbFpvTlR2NkpybkprRk5QLVBTSmJGVW5LUmdrZTRBM1FKU1lJcWNSRXFqR2NUb043dGxTZWs?oc=5",
         "source": "BBC",
         "topic": "Dünya",
-        "seen": "2026-12-21T17:16+03:00"
+        "seen": "2026-12-21T20:57+03:00"
       }
     ],
     "hits": 7,
