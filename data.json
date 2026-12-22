@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T18:03+03:00",
+  "updated": "2026-12-22T23:47+03:00",
   "haber": [
     {
       "id": 6573,
@@ -52,11 +52,18 @@
   ],
   "news": [
     {
-      "title": "Asgari ücret görüşmelerinde üçüncü toplantı bugün: Saat açıklandı",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONjAtTEVoVHdfOWJiR0YyR1ZBUF9sRHNRbUE2dVpYbTE5MFNtbGNTd0hKWlpWQjVUNWxZR21yY2ZlTkxvdnR0VHVNMEtJSFhUS002NXFaVzRHMG5hMzM5WGRVcU9iWkFxbWdMV2FYTGlnQ1Z6djMzdDI0aExxSW1lRURtUnJiTGE3c3BjWEVVYVN4WjZ1WDM5dWM2U28xOXVrX1E?oc=5",
-      "source": "BirGün Gazetesi",
+      "title": "Yeni asgari ücret belli oldu",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMTd2MGlxQU81S3lRVkV6WTM5elVMZFo2VjFEWTFHcWN5TlRnN3EwNVZidmRTMkdJU0V5UHM5ZURzSXR3UjIyWjFmbnF3clhXY0t4S083ZmMtdFZUV3VCMThSZ3pqNE9jMHRPb3JmdXVkanFCZTVFTVhnaHFBSkwteXRqaVVsdw?oc=5",
+      "source": "TRT Haber",
       "tag": "Türkiye",
-      "published": "2026-12-22T13:14+03:00"
+      "published": "2026-12-22T20:30+03:00"
+    },
+    {
+      "title": "Cumhurbaşkanı Erdoğan'dan önemli açıklamalar",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNT2ZTd2Z2eEowWVpsdm1UTDc1REFEWURVMDlQY2hSU2NzWS05Y3kxLWppUE1sSUwwMUlQbFdCNHc1Ql9taVZNSnNudEdWVllPOE5QZTlJMFZCZHRXSWxhZkxlS2ZiUHJpTWNkeUhrTm0xWlJMa2oxWF8tR3ZWTUp1TVJTakc4VHlOaG1yMjJNcnBITXVmN1E?oc=5",
+      "source": "Sözcü Gazetesi",
+      "tag": "Türkiye",
+      "published": "2026-12-22T20:10+03:00"
     },
     {
       "title": "Son dakika... Konya'da 6 katlı binanın çöktüğü anlar kamerada! Enkazda 2 kişi hayatını kaybetti",
@@ -66,13 +73,6 @@
       "published": "2026-12-22T16:00+03:00"
     },
     {
-      "title": "İmamoğlu Çıkar Amaçlı Suç Örgütü davasında 1234 sayfalık mütalaa",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQb3pMRkpDNkVzejhxb0JacmxkWlllRXhjX3JSaW9VZXdEbzBQMjl6aWlrWjNiRENzdUJiR01udzFLd2p2S3pBbDVLUzhFZ0NuanVkb0VvX3FYdlFfQnhjYXhVVGtVTmFTSEV4MWR6a1V2UDBETU5oRFZLRzNXbnhrY1o3WDBUMk1pOUJpdUJpLUZQRDJFS0RuRGtUUGh5c2tIUUtnX1JMMnU1bmFwRFFsaFdXbXc?oc=5",
-      "source": "TRT Haber",
-      "tag": "Türkiye",
-      "published": "2026-12-21T21:58+03:00"
-    },
-    {
       "title": "Eisenkot'un Trump görüşmesinde Türkiye detayı! İsrail'in planı ortaya çıktı",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSW9ZT3Z5ZVQ4X0lRNERyYmN3MTZaaGZMQThaSGdwNHA3Y0JwZkRyZHNhbmNQOW9SbDM3RWFRQnFNR05VU3N6ZTl5enRBMExNWUpIejJZRV9sZ0dsQUprYVNjVWFIdTNwTktaSk93RzBUd3RuWjJwN0Y3dlEtdUZUZ2trRXhFSTl0bUJiRERtdmF1VW9fcEJreU5Yc05mWFU2QVZkWGI5S3oyMld5Z1IybmFlSGduQQ?oc=5",
       "source": "Hürriyet",
@@ -80,81 +80,81 @@
       "published": "2026-12-22T09:16+03:00"
     },
     {
-      "title": "Müge Anlı'da Sevda Ayhan dosyasında itiraf geldi mi? Son gelişmeler canlı yayında aktarıldı!",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOa0FGNURIc3FHWjktbEZvS3lxdi1HTE56N2xGSDN1NHVCNVdQMlRySVBoWWVIX2ZTWUJ5b3FEaTNDT2pHdnRZYVZfUUVzMTg2UVhEVnlEZmdubnNISkRSNGZvMVc3TUc0Wmt1LWwzQThsc3lyaXNKNDIwMi1Xdy1GbzJmZ0xleGdEVWVFWGs3MzRaWEdxX25wM1BGMGYyTjZqaEtuZHFNLXRpaHlGRWE3a2pydm9qMHRwNkZsTl9HU1ZXMXZERkk2SkJLMFZOTzV4eHF6ZzFmUUFLM3Ft?oc=5",
-      "source": "ATV",
+      "title": "Kahramanmaraş okul saldırganının Discord yazışmaları ortaya çıktı: \"Her halükarda ünlü olmalıyım\"",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeDN4cG5maUhfR3ZTQ2VFRU5uTXdJNnF6MnVvMTh5Qjc2MVk2NDZ5MTh2M1lSVVhzX1BTaS1KT1BVM2NLY0x2TUY0YmhMbEhJcUh4enhNQVZCR05sdWxpNVZxMWVzQjJuRUR3UWVPcWFzOTBrbzQ2VzZtSWZiNjhsRUMzUnV0aE95YUR5OHJJZi1xZlBzNmxxaEhIVFd3cVlz?oc=5",
+      "source": "Medyascope",
       "tag": "Türkiye",
-      "published": "2026-12-22T12:07+03:00"
+      "published": "2026-12-22T11:23+03:00"
     }
   ],
   "markets": {
     "usd": {
-      "v": 51.438,
+      "v": 51.462,
       "src": "api.frankfurter.app",
-      "t": "2026-12-22T18:03+03:00"
+      "t": "2026-12-22T23:47+03:00"
     },
     "eur": {
-      "v": 55.0748,
+      "v": 55.0132,
       "src": "api.frankfurter.app",
-      "t": "2026-12-22T18:03+03:00"
+      "t": "2026-12-22T23:47+03:00"
     },
     "bist": {
-      "v": 10946.67,
+      "v": 10929.59,
       "src": "Yahoo Finance",
-      "t": "2026-12-22T18:03+03:00"
+      "t": "2026-12-22T23:47+03:00"
     }
   },
   "world": {
     "date": "2026-12-22",
     "items": [
       {
-        "title": "İsrail Savunma Bakanı Liberman, Netanyahu'nun İran'a saldırı için yasa dışı emir verdiğini söyledi",
-        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYjNzSWMwM2hmeDdvYncyZnRaNEltZkJiX2F3bXVFVm5zR25HNGxZWl9IUG45bVVEa0YyNXM2UlBudjQzX21nYUdFY2RfaGRYdUJwWmtsVUFxa2trRmUtNG9WajU5LWtfTlBjamVtcnpRQkgtWkp2Rnk4TDlMckc1S3VoN1Q0OEQ5eWZQbDNwZnVyUEdFbEFBSVB2YVFlTnZYdktVT3R5ZFpYNndJcTFfd3ZHbzZrUFJqNWZicERtNmRvbm4wcnlTQ01MRVJ1TmR5WEk0?oc=5",
+        "title": "Netanyahu’nun görevden ayrılmadan önce İsrail ordusuna verdiği talimat ortaya çıktı",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNmhELTJGdmp4dW83WjcxRllJblpIOXN4NnhvWHA1d0VNaTc0Y1NmVC1XN3VzclhEeVRQa3ZzZkd6ZHhUMFRlcmRoaGIzNVRUZUtIa0V5U3JvYkRXUmFCYW16NU9ONEthSkNaNDlWclR0cHp3eVd1RFlldEZUbTRGTFBJZnQwRXgzLXhuNlQ2STdQSjNwSFlhUVRGVm81ZFZIVkc0Yjh0dm1RZ2ZYcHNVVlFTVkZZU1U?oc=5",
+        "source": "Sözcü Gazetesi",
+        "topic": "Dünya",
+        "seen": "2026-12-22T19:46+03:00"
+      },
+      {
+        "title": "Sudan'da altın madeninde göçük! 35 işçi hayatını kaybetti",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdEV0Tm9lUFhOUGkxbEpseHY0WndWZ2VJSnlDR18weDlCM1ZBNUQxakowdVVGRmFIemVSWUhLLXRXckhmU0gxaWZpUlZLY0gyV0puRG5GejUxYUdzb1FYNlVwclFvd1RqWVNvOE40NDVTT1ZyakpJMExUeE1jNkI1a1BSOTBUV3lSaHpDWVJzZEVSU0twb2pZUdIBlgFBVV95cUxPTHY0NDJiYkNIQW1oenRtTElRNE90eVpmSHFTdzVCeEloV2RmWEUzR01vVmRPQjF4Z205V1NGMUNYOXRmdFVQWWlPanU1dHdxTUJYOE1qak1lU0kzNEl5eG02LXJLWFBiakFURWg0Y3NzNlpjNmc2WGlEd2x0UlNwRVhaUzRudmo0dWR1UkF6WEIwRlViWWc?oc=5",
+        "source": "Haberler",
+        "topic": "Dünya",
+        "seen": "2026-12-22T08:11+03:00"
+      },
+      {
+        "title": "Eski Sırbistan Başbakanı Vucevic gözaltına alındı | Dış Haberler",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYTBCVkczZTR0Vmd0RHAxNU4zMnYwOGVMVzBaZl9rRFRxNzRnWG9yVXBoVFE5eUJSQnlaQWR5Nm9sNlZVSkV4UDF3cG1obGdNZzFQc0E4N1FpM2RocmkzdTNyN3gwcU5xZUpic0pKTFlNd3dmNm5KUVZKM2k3ejlSaHA0aXF5Skd6X193UTFURlMzaVU?oc=5",
         "source": "Habertürk",
         "topic": "Dünya",
-        "seen": "2026-12-22T07:12+03:00"
+        "seen": "2026-12-22T20:31+03:00"
       },
       {
-        "title": "Dışişleri Bakanlığı, Husileri 'en güçlü şekilde' kınadı | Dış Haberler",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQalktMXp0d1dnTDNkbWJxTlVwOXpkYk1oTENaV2g1dkJrNHhkVVZJS0FpY0t5WDNxVzJtWFoxYkNseVV1cElsaGRFT0NmLUtZVjJWRm1SRUxHZGhnc1N2TTB0bzZ1MjNNVm5QTzhudjFGMVdKbEV0VUE0WjZZR2piVl92VnlTYjBCRWFEVUNveE1JQk5WRk5F?oc=5",
-        "source": "Habertürk",
+        "title": "Bölgede sular ısınıyor: Pakistan’dan 2 ülkeye askeri müdahale sinyali",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYWd2Rk5DNE9xejI4VldVMXJJMFQ3clpMalJMMHEtNU5sUmxQRDFzWXI0b3lORUxjUEZoUlJsbE55cGdVNXlTMFNubmVYT3JLV0R3UldjZW9LNGkyZTlfa19HQWhSbjNBUnhqQUw5NWxva29ybVBCajl6WlRtRS1KcHBuM1hVYlJNdzQyZF9yYmhuaUw4T1pmdnlmT3BaQ3hsdUZR?oc=5",
+        "source": "Sözcü Gazetesi",
         "topic": "Dünya",
-        "seen": "2026-12-22T13:07+03:00"
+        "seen": "2026-12-22T20:10+03:00"
       },
       {
-        "title": "Eisenkot'un Trump görüşmesinde Türkiye detayı! İsrail'in planı ortaya çıktı",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSW9ZT3Z5ZVQ4X0lRNERyYmN3MTZaaGZMQThaSGdwNHA3Y0JwZkRyZHNhbmNQOW9SbDM3RWFRQnFNR05VU3N6ZTl5enRBMExNWUpIejJZRV9sZ0dsQUprYVNjVWFIdTNwTktaSk93RzBUd3RuWjJwN0Y3dlEtdUZUZ2trRXhFSTl0bUJiRERtdmF1VW9fcEJreU5Yc05mWFU2QVZkWGI5S3oyMld5Z1IybmFlSGduQQ?oc=5",
+        "title": "Kuzey Kore lideri Kim kararını duyurdu: Dünyaya tehdit dolu mesaj",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVVF0UU5QUjNkNEIzVjA0ZWg5M0VRMmJpdkFSUXBHSmF0cFVkbkx2Z01KVjhYelk2TEwxM21rTHR0Uy1BU01ZV3lHYkRMdGlvRncwWHNHa3EzVGNPTkRzS3RySTR2QjZSalJNcXJQVHFpRThsQ2tEbGhaNzUyZHlBMG5qREFoeWl0bGJBbzNiVDVqaTFKWjdjMUNPanh0dDNSRjNrQ0kyRTVZX00?oc=5",
         "source": "Hürriyet",
         "topic": "Dünya",
-        "seen": "2026-12-22T09:16+03:00"
+        "seen": "2026-12-22T12:26+03:00"
       },
       {
-        "title": "İran'da 1980'lerden beri görülmemiş idam dalgası! Gözaltındakiler işkenceyi anlattı",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWFF6Q1RzeTl5eUZreE0zOWNYNjlJT3ZrZXI0cDZVSVdVRHlrVVFMUWk3VFBjRkw0VURjcG9ZVUJZZFBnaDY2dHA0dklDaE9scTQ3YkpmekFuWWFsRVNWSXRZV2N6RHZFM192bkhtUGZwSTQwQzl0X1V3R3BBMWgyWVFoWnpJdDFQVjc4LVk5Z3JWcm1aUEZsc1R30gGXAUFVX3lxTE1TR2F0T0lwYkk4MmFKdHk2VXhOMlZXbmxfb3VNS25Zam8zUldObFlEdGxQSHVJY2hIUG9halYyb3BsbU1XQnlYTmFPSGxWS1RITUxuN1NveFREblRaS2tMMWNlMUtpZzl3cDNOTFNMbWZCV2Rpc3RKNmVCTGplZGp1RnR2a1JQSG5mQ1VCSXV5MjhfQ3kyX1U?oc=5",
-        "source": "Son Dakika",
-        "topic": "Dünya",
-        "seen": "2026-12-22T10:15+03:00"
-      },
-      {
-        "title": "Küba diken üstünde: ABD aniden saldırır mı?",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGaEpfeUZsYlNZZVFLMXExZ29BV2JMQnU1YVFMcWRZRHhrZHNDMjgwRG50NmFXaHFwcGpiSjE4bFRkajRYQkFNcmNSek1fVmlxRGJVMlBBWEdkcXF4OV81V2VZUWZOVjI0dzFOelhXcENXcElaSFE?oc=5",
-        "source": "Diken",
-        "topic": "Dünya",
-        "seen": "2026-12-21T21:45+03:00"
-      },
-      {
-        "title": "Ölümcül virüs yeniden ortaya çıktı: Üç vakadan biri ölümle sonuçlanıyor! Yetkililer alarma geçti",
-        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVTNRcloxcDE0WTVvSXlEazJGcjA2bW83T196Ny05c051TlNHWWJscTZJTDRtLTBoclNTQzZsTFZxNkdpTkdMMTRWZ2VZQU5uNmg0eXc3ZnNDSkg1bE05MTh3NkFycUdUV18yNUl6R3FrOW1sMGtJMDlLQkRhbVZNYmpNSG5TQ0pYSWh3cXBfNUVSdGg0WUxUSnR3STJ3X1U1bnp6cF9vN1U0U2kxWW5ROTJCN2ZQbXY1a1NuTF9sVU1SemNOMHU5by1vaVRsM3B5N0JV?oc=5",
-        "source": "Hürriyet",
-        "topic": "Dünya",
-        "seen": "2026-12-22T13:26+03:00"
-      },
-      {
-        "title": "Eşini uyuşturup tecavüz eden Philip Young'a müebbet hapis",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Vc0lPZlpXN1ZxSHBETXpZckFfSExiSjZWRlN1ZS1NN2ZPLVo4aVBhSWZqbDFwWkRodWlFcTdVdG05Z2NmTEt0MmlHYjF0c0FtMU5zZ01rdmtpaldhdXfSAWNBVV95cUxPeWdEeURjRDA3NHVhRDEzRDRPZ3RLaUJ5SGFLSHAtZHg1dzlKOFIxbFpvTlR2NkpybkprRk5QLVBTSmJGVW5LUmdrZTRBM1FKU1lJcWNSRXFqR2NUb043dGxTZWs?oc=5",
+        "title": "Trump, yeni İsrail Başbakanı Eisenkot ile ilk kez görüşecek",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUR094aUx2elVXVGFhYjRwbGx3NEFPT2NEYTlZYVlzdHN5dkpDNDlBVmpNTmJzc2twR29SVGUtdjNNLTFaSlhOc0tQTTd5bnBZN0FOSkIyVnItMUFfZWfSAWNBVV95cUxPTkVwWkRjZXlGcThZTXlOemFJR1hnaDliSXBzWkxCRWllY2FDV3k4Q0d3RFBJTl9tUUhwN2kwdGxaTEQzU0Jzcy1MNzVFSnpPN0JWbjNxY041bkdkY3A0V2ZHM2c?oc=5",
         "source": "BBC",
         "topic": "Dünya",
-        "seen": "2026-12-21T20:57+03:00"
+        "seen": "2026-12-22T15:15+03:00"
+      },
+      {
+        "title": "Cinco Palmas’tan bugüne: Küba yalnız değil - Özge Güneş yazdı",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbEVSX1lfbnFlSl9FWGd5b3pQZnRXZDJ1OGFKbkppanZ6aEVIT2ZWT2FqcEk5SlcyYmQtQUYxeXNQVU9pTnpYS2xkekFjUEJwbV8zOWNVZ0xONlpMQTlhYlpKX2dPMnlReS1hblB6VzA0WURfdk5keXByMHdVZGRuX20wdw?oc=5",
+        "source": "BirGün Gazetesi",
+        "topic": "Dünya",
+        "seen": "2026-12-22T05:00+03:00"
       }
     ],
     "hits": 7,
