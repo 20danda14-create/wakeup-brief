@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-23T09:38+03:00",
+  "updated": "2026-12-23T17:25+03:00",
   "haber": [
+    {
+      "id": 6576,
+      "title": "373 NUMARALI OTOBÜS HATTINDA GEÇİCİ GÜZERGÂH DEĞİŞİKLİĞİ",
+      "link": "https://www.ego.gov.tr/tr/haber/6576/373-numarali-otobus-hattinda-gecici-guzergah-degisikligi",
+      "date": "2026-12-23"
+    },
+    {
+      "id": 6575,
+      "title": "İNTERNET ÜZERİNDEN BAKİYE VE ABONMAN YÜKLEME İŞLEMLERİ YENİDEN KULLANIMA AÇILMIŞTIR",
+      "link": "https://www.ego.gov.tr/tr/haber/6575/internet-uzerinden-bakiye-ve-abonman-yukleme-islemleri-yeniden-kullanima-acilmistir",
+      "date": "2026-12-23"
+    },
     {
       "id": 6574,
       "title": "İNTERNET ÜZERİNDEN BAKİYE VE ABONMAN YÜKLEME İŞLEMLERİNDE GEÇİCİ SORUNLAR YAŞANMAKTADIR",
@@ -36,125 +48,113 @@
       "title": "258 NUMARALI OTOBÜS HATTINDA GÜZERGÂH DÜZENLEMESİ",
       "link": "https://www.ego.gov.tr/tr/haber/6563/258-numarali-otobus-hattinda-guzergah-duzenlemesi",
       "date": "2026-12-14"
-    },
-    {
-      "id": 6556,
-      "title": "558 NUMARALI OTOBÜS HATTI 14 ARALIK’TAN İTİBAREN 239 NUMARASIYLA HİZMET VERECEK",
-      "link": "https://www.ego.gov.tr/tr/haber/6556/558-numarali-otobus-hatti-14-araliktan-itibaren-239-numarasiyla-hizmet-verecek",
-      "date": "2026-12-10"
-    },
-    {
-      "id": 6555,
-      "title": "​KAMUOYUNA AÇIKLAMA",
-      "link": "https://www.ego.gov.tr/tr/haber/6555/kamuoyuna-aciklama",
-      "date": "2026-12-10"
     }
   ],
   "news": [
     {
-      "title": "TÜRK-İŞ ve HAK-İŞ'ten asgari ücret açıklaması",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZ2ZpTVdvVFQyNUlva3BoMzhhZTAwaURKbWVfNmlWLVpNQmVPTHdqTFJGSG4wSkNiMmtQSGRwdkNFVDJmZ1dxaTFSR3NDV1g1Q3NNLWE2R1FsTnJxMUNISEdUSGI4V2dWNUprcDh5WUZmTzB3eTluTGFpczR6bzQtYXhQY1JoZHNk?oc=5",
-      "source": "Bloomberght",
+      "title": "'Siyasi casusluk' davasında 4’üncü duruşma: Savcı, Merdan Yanardağ'ın ev hapsiyle tahliyesini istedi",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORmNIQ0FTSG5wbUVURUpzSFMtYXV4WEQzLVFBRDBYY1I5bzRCRUVId0Y4NXRWaXRCSVEybHZTa2xMXzBZcEZOcVRMQlJBQW1lY1p4WWJkdkJKZDBZZS1fME5Nb01tTU5iVEx4d3Z3ZWw3aWFPak1WN1ZmMGVOTXRxUHVwcHoyLXdzeW8wZmZwbTVuSlh1ODQ1QzFNeG1JU0xaSTZZNmNXeVRCVnZVRXJHYy1GUUEtZl9Yc3pzRE93NlZ1TmpzbzdVMXRRMA?oc=5",
+      "source": "BirGün Gazetesi",
       "tag": "Türkiye",
-      "published": "2026-12-22T23:05+03:00"
+      "published": "2026-12-23T09:53+03:00"
     },
     {
-      "title": "Dışlamanın maliyetini hatırlamanın neresi sorun?",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaTk2bHdHVEJWU2RCR0N6bC1xYWZqVWNyMWRxU29PemhILWVPODZpYm9qVWlwRXNrZXEyUUNYR1ozNFpTQ1Nuc1pZTmZVNmQ3ODJzZ2hYV3FXOXlJakZDcFhSZkhlc2hxTldycFgtT18wYWo2T3lWM0VwZGoxMU9QR1VOMThvTFJqM0dVa2pSUzYtaTJWSkhzbUlXbS1zQWFrZGxn0gGoAUFVX3lxTE9fVVNIbWw0RnhaSVBBM0xJdm0zSjdmcGE5V2dfQmlGTlhSaDh2US01ejRVbFg1QmZPbEs2dm5sZV9ubWdsYkE5dW5MaXF2a0dzVnVnbm83TmFzRU5XdHFRV3UzVVN5M1Y5bkpSWVVVdEVxQ3hEVVdkdW0zb1RkVFVUbXkxVEpUendjVUx3dklNV1lHV2FYclZ2bEZxNjJxaWd1OWpZRGthRw?oc=5",
-      "source": "Sabah",
+      "title": "Konya'da bir bina çöktü: 3 kişi hayatını kaybetti",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaGZBU2d4SUVEQWdKXzVveTBETFlSa29wUDVNbnhzMzkyQmh6dlJFTUdPR0liWHMyVnZoaGJXMlBXY04wRGp5N29pdjFHWkFqRjlWNEM0MnlDRzl4bXlmTVdRLThGMkJmNkZ4Vk8tMEhTT1c2Sm1oWnV6SDZ5VUNLSm0wYUg4M1ExSGZOV2phMA?oc=5",
+      "source": "Odatv",
       "tag": "Türkiye",
-      "published": "2026-12-23T07:02+03:00"
+      "published": "2026-12-23T11:25+03:00"
     },
     {
-      "title": "SGK uzmanı Murat Bal kulis bilgisini paylaştı! En düşük emekli maaşında 30 bin TL detayı",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM0lTY3ktTVZ2cy1zUmEzeHFrQXluUzhZSGVsU3B2NDhDbHk3TXpJZWlFU2xLRXp2MXFXN04wTWhwOXpja1ZFcmc4X3pKeUhwMkoxd2VEckUzMmNpYzZLZldqRkJxUzBuOHVrVkNBZ1phVUt3VTRQaDM4MDlzamV6M3h5QjdZeUEwUHdBWTRJN3g4Z9IBlwFBVV95cUxNZVFYYkl5SDhTdTV6bC1BOXZhdG5veFhuUWlydjJCWUtwTFA1V3JmZUZna05jemtVNy1KSDJQd25EY2lqek0xancxSGpwR1JZbzF4YTFfcEdjZzVHTDIyblJGNEp1cEN1YlFRQi1ZTlpiMmVfc2FITlcyNm9rM3FFOUFpbF9DUHRYODBjblMwYzdWVVRjbUlV?oc=5",
+      "title": "Salgın Türkiye sınırlarına dayandı: 13 kişi öldü, okullar kapandı",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdjFyT2FUUXdyN3loSG4xUzhFYVN3VTJOYzZndE5xMEhoV3ltdk5lNXFXZkZFekUtM3llQ0ZYb0NFZ19yYzJxSkhPdVF2ZzR6SEs4UllGdnZ4NGZVVXZUeGQ1Q2M3cFp6RlJQSEV3X01scVpxeE1Mc1RwVUxnSnNRV0dzTmRrUmRBVmo1T1Y3bE4tbjE0Nnc?oc=5",
       "source": "Sözcü Gazetesi",
       "tag": "Türkiye",
-      "published": "2026-12-23T00:17+03:00"
+      "published": "2026-12-23T13:51+03:00"
     },
     {
-      "title": "Eisenkot'un Trump görüşmesinde Türkiye detayı! İsrail'in planı ortaya çıktı",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSW9ZT3Z5ZVQ4X0lRNERyYmN3MTZaaGZMQThaSGdwNHA3Y0JwZkRyZHNhbmNQOW9SbDM3RWFRQnFNR05VU3N6ZTl5enRBMExNWUpIejJZRV9sZ0dsQUprYVNjVWFIdTNwTktaSk93RzBUd3RuWjJwN0Y3dlEtdUZUZ2trRXhFSTl0bUJiRERtdmF1VW9fcEJreU5Yc05mWFU2QVZkWGI5S3oyMld5Z1IybmFlSGduQQ?oc=5",
+      "title": "Erdoğan asgari ücreti pas geçti, muhalefeti hedef aldı: \"Proje siyasetinin önüne geçildi\"",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZEc4MDgtbHRVQ2xzVXBYUlVZYUtDNnY5MUxhSEZoUEJ5VnYyQ1p3RXprZHZNTkFOSHBTeTBGQ2dqNm1YdS1wbVRVLUV2TVVDNnRNM0pUNmZKcl8wVkVTdndYRks3WEJnSVAyeXhwZ29uYWZVMHhYVUhQSElROERycF80LWlFTGJEazNhbm5uaTNsYllPZUJwS2pJVkRUVVlLUUY5dS1JMG1FUDcyZDNrNUw1OG5UNGxKdmduQ0RB?oc=5",
+      "source": "BirGün Gazetesi",
+      "tag": "Türkiye",
+      "published": "2026-12-23T12:24+03:00"
+    },
+    {
+      "title": "ABD'de 19 dakikalık kritik zirve! İsrail Başbakanı Eisenkot'tan Türkiye sorusuna ilk yanıt: Trump önerdi, Suriye adımı atıldı",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMGo4RWVWMHZVc3hKakNlRGw3S0FWZnpJc1dEbUE1QkE4dS1Ca29PVEpZX1RYUjdTXzJEcjBwcFZ3cjZ0OFAxd3FVWFZEVnFMSXVqRXZhMy1QVDNhX3F6dGs4QUVpdWhqQlA1LUZ6MlA4SDkydWZTOVQ5MWJqRVZaREhMbnp4bldkWXdiMEJ3allfZ3BHcWw2b3k1N3pHeUZ2SmNrLXBJZUIxSHhwd01YUTR6bHhqV0V1azlLV1lvNnNCQVdteGZILXMta3JMdGJoSUh6bVdaM24?oc=5",
       "source": "Hürriyet",
       "tag": "Türkiye",
-      "published": "2026-12-22T09:16+03:00"
-    },
-    {
-      "title": "Kedisine bakmak isterken canından oldu! Öğretim görevlisinin acı sonu",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObUxtQXhzNU16eUM5SGx2QmpwU3I3c0RvYmMzNGVkV3UwZXNwY184cDVSUU52REhVQjhXTWxadktvZW9HaTMxdkNudXB2bXVvYktRUXNQVHVvTTBUaDBPSnFZR095WXM2OC1zay1VOXRyckNvZUMyUi1RX3dwRWdGSGd1TXM3VUxfQ2FHVEdfb0FBRzVaa0NQWE9WT29FMXhFNVdN0gGoAUFVX3lxTE1yUElwVFlJNVAzMmdkMmtzMDhZOHk0NjJaYmZyU0xneEVqVW00NDJWYTJuR2loU1pqcFhWa2NFTlZmZ1lJa2JSSWcyeEJvX2Q4YmRNZ05JWTlxT1pCZWtYZGRFdFJ3Rk5WSkRFTEE0dGNDY0tkdnd5bEFiNjRuc201cVdDRldDRGJDYUtBaVNNTmhqNHNhVGZaa1RKRkNwSDFaYzVQNlBaQQ?oc=5",
-      "source": "Sözcü Gazetesi",
-      "tag": "Türkiye",
-      "published": "2026-12-22T11:58+03:00"
+      "published": "2026-12-23T12:19+03:00"
     }
   ],
   "markets": {
     "usd": {
       "v": 51.462,
       "src": "api.frankfurter.app",
-      "t": "2026-12-23T09:38+03:00"
+      "t": "2026-12-23T17:25+03:00"
     },
     "eur": {
       "v": 55.0132,
       "src": "api.frankfurter.app",
-      "t": "2026-12-23T09:38+03:00"
+      "t": "2026-12-23T17:25+03:00"
     },
     "bist": {
-      "v": 10929.59,
+      "v": 10968.04,
       "src": "Yahoo Finance",
-      "t": "2026-12-23T09:38+03:00"
+      "t": "2026-12-23T17:25+03:00"
     }
   },
   "world": {
     "date": "2026-12-23",
     "items": [
       {
-        "title": "Trump Bibi'yi 'sattı': İsrail'de yeni hükümete köstek oluyor",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaVdpMng3R0F2dzRVX1FpM0Q3Snd6eWhIeEwzTy1YdXU4ZzBPTFVzOTN4WFhLSjZkcTBQUmE5R1ZYMlRkMUlfMkk2Q2NTaXRRRFRzdWFVbXB6blJFX1FfWEcxQWk5WEVzOG5HMWp1WXJJd2M1aE9xaGxheVJDVkxYT0hXTXpjWnpH?oc=5",
-        "source": "Diken",
-        "topic": "Dünya",
-        "seen": "2026-12-22T23:59+03:00"
-      },
-      {
-        "title": "AK Parti Sözcüsü Çelik'ten Sudan'a taziye mesajı",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWnduaGIzOVJPbXFsaTNVb2Y2WGxRR3c4eEhESTZxd3lGZjFnWWdNMGkzYTBlRk1yc2NucjNub25idlU0bGhhOGNuSkM2TElRZTlVMkplNVoxVlczanJvazBCRlhnZVR6M2Z3WXIwdUVUc2dQRTdLajZ1R05tdTE5LWhwd05yTExoMWMtd3JjZ01zMllH?oc=5",
-        "source": "Hürriyet",
-        "topic": "Dünya",
-        "seen": "2026-12-22T23:19+03:00"
-      },
-      {
-        "title": "İsrail basını: Genelkurmay Başkanı, Netanyahu'nun İran'a saldırı hazırlığı talimatına karşı çıktı",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPc0xHRFZ2ekh4bUtkU3JmUGJab1FyZHgzSC0xUktBNHdYY3A0SzlheGlXcVc2Mk1JZ1lsRVZFbzhuRjk1QWU4R0dsbm5IVUJfSG1Ya0dnSWRVMGV1dzJMWU1OM3lvQ3V4TW5JT2pzMERENWZsdHJndnFuMU5TZURxczR4TUtPSExLVloycFhaWFI0VlRFM002dDRlWHFMemgzb3M0SVpFMEhrb2ZQdEhFMkNLNksyVVpUdWdKaUhlUDltcGxXOTZiX1ZIaVRQNnpp?oc=5",
+        "title": "İsrail bağlantılı dinleme skandalında Yunanistan Başbakanı Miçotakis'in yeğenine gözaltı kararı",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWEliUy12ZU9OZFY4cm1Uc0V5WkszTnpjeXlGVEdIUzJEZ0dnaE91RTZYU2pPay1TWW9rSGhGYjRPTzNlLU1FZVRZbHQyNTlfMG10NVpVRlZiSGNUdFJZN01Ya24wNnlsMHhVUGRHcG9jQzlXZ21GUmM4ZURnb0I2QU5MTHk5UUpFdjlxT1QzZmdvbWV5ckpBV0dWV19sb2hubmEwYUFNTFNxWENrQk95MDhFUGNrc19FcUxRMGxJb1lEM1AzbWFSMGx4c2hNOUNK?oc=5",
         "source": "Habertürk",
         "topic": "Dünya",
-        "seen": "2026-12-22T10:21+03:00"
+        "seen": "2026-12-23T15:32+03:00"
       },
       {
-        "title": "Küba yakınlarında askeri hareketlilik: Gövde gösterisi yaptılar",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaHY0bFAtRkdzdmxQZlZBOWlsYkQwQ1UwczJPV1VrcHJUUUU1MkFwb0otS3FRNFJnbDRaTmhRVE5LYUc2MVF3UGM0bm5RcHlBanVGcnRacWxqcGdNdXBwa2c1eC1nSURTdHFOekd4Q1V3SERIWlh3dDYtcTNqYU14NXZUMDY5Nk5RYm1Pd2g4ZktiaWl2bEZVYlRNMA?oc=5",
+        "title": "İsrail Başbakanı Eisenkot, hava saldırılarıyla İran'da yönetim değişikliğinin mümkün olmadığını söyledi",
+        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRkpkbTVGQjJ4TUhTLThxRFM4WDNKdVVZX3Z0V19vcTFFWTZTYjVlUnBOZG9HRngwdDBZanpIWlpZZnVxRzQ4c1UyMDBJa0EzTU8xeV9NbXRWWTdoV3RjaVlGdkxBVEtMVUcxNjJ0b3hwdklhdGoxM0JMcWdDOWJ5UzRGUzNkQ0t2R0pURUZ0VTM4VXhVaWJoaWVoX0ZnV1VkS2NfMkkwdjlwMWtQZVNZdEUwMmFPV1NqbnRoU005QWNhYjRydFJXMlZlcXFMY1ZjRkczWHFYSTBtQQ?oc=5",
+        "source": "Habertürk",
+        "topic": "Dünya",
+        "seen": "2026-12-23T13:48+03:00"
+      },
+      {
+        "title": "ABD-Türkiye-İsrail: Trump tam olarak ne dedi?",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5vV2lRYjRmOVdNVmpLUjI5M2c0UDlfXzNlbzBlb0M0NHgweVgxUXAwTC01UWR0RW14NlY1QkNMVEJfRkZFSE53WGFvdVBiczYtZFl4NnZKUGdVMjdkMFhXanlrSjNYY3hwTFN6ZzBmbGxWa3M2WktWcg?oc=5",
+        "source": "Diken",
+        "topic": "Dünya",
+        "seen": "2026-12-23T12:25+03:00"
+      },
+      {
+        "title": "Baba Vanga'dan 2027 için ağızları açık bırakacak kehanetler",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeXRDR1NEYVNFd3p5cUQtQnBNckhpcUhMVTJwMElwaWs4eWtTYUtxOWgxV2RRZHcwdDdOUGhpU0Z6OVRKclpLUWlMTTJGQkJNZjBDbS02WmY1NG8zbV85NjlLT0JrS3FaZUhDUnBLM25RMmNNMGJvb0VzVHFyd2RmN2dxZU1iUThvWjIyQ3FLdnkyRVhfdzJJ?oc=5",
         "source": "Sözcü Gazetesi",
         "topic": "Dünya",
-        "seen": "2026-12-22T18:03+03:00"
+        "seen": "2026-12-23T10:33+03:00"
       },
       {
-        "title": "Eşini uyuşturup tecavüz eden Philip Young'a müebbet hapis",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Vc0lPZlpXN1ZxSHBETXpZckFfSExiSjZWRlN1ZS1NN2ZPLVo4aVBhSWZqbDFwWkRodWlFcTdVdG05Z2NmTEt0MmlHYjF0c0FtMU5zZ01rdmtpaldhdXfSAWNBVV95cUxPeWdEeURjRDA3NHVhRDEzRDRPZ3RLaUJ5SGFLSHAtZHg1dzlKOFIxbFpvTlR2NkpybkprRk5QLVBTSmJGVW5LUmdrZTRBM1FKU1lJcWNSRXFqR2NUb043dGxTZWs?oc=5",
-        "source": "BBC",
+        "title": "Sapık kocaya ibretlik ceza! 14 yıl süren korkunç istismar: Meğer aynı kaderi paylaşmışlar",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMHhGT2pmT21SNXQyUGxZd3lyTVJtdlBPNmlsY25XS3lILUJVRGthN25ScnkydC02MWRKRUNweFJKRXpmcGxRRDl6bEZuMENhVzM4b2hJTTNXaWl5SXQyZFlFSnhCSWo4SUluUG5SNU50Y1Q2MzAyV29RdXlJM2QxR2lGZE52OGtOZS12QVJkbjI2R3hzY2JNTk5QNF82VDQtNUpHTlMyS0tTRzFqT081SkxBX1g1VUJtOTlZQ2o3TmhNSUQzT0E?oc=5",
+        "source": "Posta",
         "topic": "Dünya",
-        "seen": "2026-12-22T15:15+03:00"
+        "seen": "2026-12-23T07:00+03:00"
       },
       {
-        "title": "Sırbistan'da eski Başbakan Vucevic gözaltına alındı",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNFpybjk1SU0yWjI5M0xfdFM3OTV1ejdEcU16ZEVvX3QyUG5Ha3RPSXluVUYxWmFKOTRmU1FqeERPNzFBdFI2czhSX0ZOUFdFaWZjNFVrUEsxQ1RvUW5mY3YwMjhreUp2MnJmMGlkX3BWcHc5bkNHNWc4dzRJd01nQlZWY2dOejR2enV0RjU5Zkc?oc=5",
-        "source": "Bloomberght",
+        "title": "ABD'den Avrupa ülkesine F-35 uyarısı: Alacaksanız alın, ateşle oynuyorsunuz...",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPU3BPdm9NNVVneHZuYW5OeUZwTkpuVEt6elBUUzRSaGFqNHFyaWRCX3dPMEdwVEVSX1ROb2hGbU05UjFOeW9fRkFoZVJXbEI1VjJHdWRtZ3ZCdkxva3JrY0ZodWVKU0Y0cGJ6aW5rQ3BZQkFlSVY0eXBYZlJudXJEenc0akZLZ1NNNlFQQzE3VFVLdXRmdlItQnhJRkh6VE1HRFA2a3hiVDdfNVRlaXFvd3lTQdIBvgFBVV95cUxOT0FZTlgxQ2dyYmpXdGdwX0JKRUdnUGRXVDdLbjFnNXpfTUN4ZGtMOVdkT0IwYTYxWHVRVXVFdXpxZnN2Q2w0aUhtX09BSEJtUmN0b0RoaWNNSkQxb2dicXJyQ29SVW9XZFJyOGtEZThfbEJFVmEyTE1pcGhGanNnV3F1dFlWZTRGUTR4S1dqSlNmQVo0Xy1ER2RRMFZCcThUTzRYZ2E2cThtcnZ3NUUwQVdOcE45N09jRVN4UDhB?oc=5",
+        "source": "Haber 7",
         "topic": "Dünya",
-        "seen": "2026-12-22T20:25+03:00"
+        "seen": "2026-12-23T14:33+03:00"
       },
       {
-        "title": "Kuzey Kore lideri Kim kararını duyurdu: Dünyaya tehdit dolu mesaj",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVVF0UU5QUjNkNEIzVjA0ZWg5M0VRMmJpdkFSUXBHSmF0cFVkbkx2Z01KVjhYelk2TEwxM21rTHR0Uy1BU01ZV3lHYkRMdGlvRncwWHNHa3EzVGNPTkRzS3RySTR2QjZSalJNcXJQVHFpRThsQ2tEbGhaNzUyZHlBMG5qREFoeWl0bGJBbzNiVDVqaTFKWjdjMUNPanh0dDNSRjNrQ0kyRTVZX00?oc=5",
-        "source": "Hürriyet",
+        "title": "Lübnan’da tansiyon düşmüyor! Hizbullah destekçileri sokaklarda: Bavullarla yollarda kaldılar",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRHFsX0NKb3VnN09mSm93WF9wcmlCeUlja01RWUhFVXk0Y1ZncUhVRHUxTzR0UEVHb3ZCNVJ5UlozUkxWMndJS0Q4MXdOWVF4SDNZbGxXWEtrTEVfa0t5V2JxMUJqeW5GcTd2clMxck9xM3hta1R6SlZMQUl2Smc1OTRnLUUwVm00R1BpR2VkY1NMUG4zY1BBaG9wajdvTEU5c19zUUhTTXNLUHg1bGctaTV0amkzelItcDdfajcweFNEYmVNY3RZOU1XV2N5amM?oc=5",
+        "source": "CNN Türk",
         "topic": "Dünya",
-        "seen": "2026-12-22T12:26+03:00"
+        "seen": "2026-12-23T13:56+03:00"
       }
     ],
     "hits": 7,
