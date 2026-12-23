@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-23T17:25+03:00",
+  "updated": "2026-12-23T23:07+03:00",
   "haber": [
+    {
+      "id": 6577,
+      "title": "373 Numaralı Otobüs Hattımız Normal Güzergâhına Dönmüştür",
+      "link": "https://www.ego.gov.tr/tr/haber/6577/373-numarali-otobus-hattimiz-normal-guzergahina-donmustur",
+      "date": "2026-12-23"
+    },
     {
       "id": 6576,
       "title": "373 NUMARALI OTOBÜS HATTINDA GEÇİCİ GÜZERGÂH DEĞİŞİKLİĞİ",
@@ -42,21 +48,29 @@
       "title": "​447, 492, 493 ve 494 Numaralı Otobüs Hatlarında Durak Düzenlemesi",
       "link": "https://www.ego.gov.tr/tr/haber/6567/447-492-493-ve-494-numarali-otobus-hatlarinda-durak-duzenlemesi",
       "date": "2026-12-17"
-    },
-    {
-      "id": 6563,
-      "title": "258 NUMARALI OTOBÜS HATTINDA GÜZERGÂH DÜZENLEMESİ",
-      "link": "https://www.ego.gov.tr/tr/haber/6563/258-numarali-otobus-hattinda-guzergah-duzenlemesi",
-      "date": "2026-12-14"
     }
   ],
   "news": [
     {
-      "title": "'Siyasi casusluk' davasında 4’üncü duruşma: Savcı, Merdan Yanardağ'ın ev hapsiyle tahliyesini istedi",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORmNIQ0FTSG5wbUVURUpzSFMtYXV4WEQzLVFBRDBYY1I5bzRCRUVId0Y4NXRWaXRCSVEybHZTa2xMXzBZcEZOcVRMQlJBQW1lY1p4WWJkdkJKZDBZZS1fME5Nb01tTU5iVEx4d3Z3ZWw3aWFPak1WN1ZmMGVOTXRxUHVwcHoyLXdzeW8wZmZwbTVuSlh1ODQ1QzFNeG1JU0xaSTZZNmNXeVRCVnZVRXJHYy1GUUEtZl9Yc3pzRE93NlZ1TmpzbzdVMXRRMA?oc=5",
+      "title": "Sümeyye'nin son sözleri yürek yaktı. \"Baba bugün beni okula gönderme\"",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQV3NzX1MxNzZBQ2dXZVdfSEJJYVZYWDV6TmN4MnAyUHVKMjhxRndMb1MtRUFzTklnV1FIMmY3a25fbm00S0Q1RlJib2s3R3VqT01jRXYyLXE0b3ZWZjRzZ0t0M2psdkg3X083OEpROEhCZV9kR3k0YUlmMEVjMTl2S01RMEpjcDIxLXc4UDdYNVVrRXY1MXE3RUNSdkczYlRNMXV6N3JaY9IBrAFBVV95cUxPYzZFYTRhNjZMZFlXNVNGbzNIRjV6bVlvSUg0NDI1ZmNVLXVsdUZKSjI1cjk4MDd2Q2xfQU0yclRhb1lCNFZsLWNIMEFncE9FSlQ4bENZb2ZSQjY0N2wyeFV0ZXVSWm9TVnQySUpxdHMyckVhVU9XQThJajVfSUpKZ3l1c2ZtMjNDaTV6VWFTX2tKOGFaVURNTmxfRm9kdV8yd0hGVThReTVVNWpL?oc=5",
+      "source": "NTV Haber",
+      "tag": "Türkiye",
+      "published": "2026-12-23T17:40+03:00"
+    },
+    {
+      "title": "'Siyasi casusluk' davasında 4’üncü duruşma: Merdan Yanardağ ev hapsi şartıyla tahliye edildi",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVlNTWTloMG5pSVNnb0hXbVJ4bFlnYXQ3cHlUZWN1SFZ1a1E1WEF5LXhPUzc2eVNfbVVOdm43eXdNSkd5dWM2SkxnMG8xYlJDZWhBbFFFZjE3bWdIZm5IS0dfNUhzOWRSb0hlQkdDNmNLMDEzcUtYX0lWcWlNakVHblFYYUhrdC16ZjFlc2FfWlpxWWRRRzhYMXp4MTVaZnBwOGJaNV9Yd3dVSnh2bmV1X1p1N1FMcjFWMWdpWnVzbktsZw?oc=5",
       "source": "BirGün Gazetesi",
       "tag": "Türkiye",
       "published": "2026-12-23T09:53+03:00"
+    },
+    {
+      "title": "ABD'de 19 dakikalık kritik zirve! İsrail Başbakanı Eisenkot'tan Türkiye sorusuna ilk yanıt: Trump önerdi, Suriye adımı atıldı",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMGo4RWVWMHZVc3hKakNlRGw3S0FWZnpJc1dEbUE1QkE4dS1Ca29PVEpZX1RYUjdTXzJEcjBwcFZ3cjZ0OFAxd3FVWFZEVnFMSXVqRXZhMy1QVDNhX3F6dGs4QUVpdWhqQlA1LUZ6MlA4SDkydWZTOVQ5MWJqRVZaREhMbnp4bldkWXdiMEJ3allfZ3BHcWw2b3k1N3pHeUZ2SmNrLXBJZUIxSHhwd01YUTR6bHhqV0V1azlLV1lvNnNCQVdteGZILXMta3JMdGJoSUh6bVdaM24?oc=5",
+      "source": "Hürriyet",
+      "tag": "Türkiye",
+      "published": "2026-12-23T12:19+03:00"
     },
     {
       "title": "Konya'da bir bina çöktü: 3 kişi hayatını kaybetti",
@@ -66,53 +80,53 @@
       "published": "2026-12-23T11:25+03:00"
     },
     {
-      "title": "Salgın Türkiye sınırlarına dayandı: 13 kişi öldü, okullar kapandı",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdjFyT2FUUXdyN3loSG4xUzhFYVN3VTJOYzZndE5xMEhoV3ltdk5lNXFXZkZFekUtM3llQ0ZYb0NFZ19yYzJxSkhPdVF2ZzR6SEs4UllGdnZ4NGZVVXZUeGQ1Q2M3cFp6RlJQSEV3X01scVpxeE1Mc1RwVUxnSnNRV0dzTmRrUmRBVmo1T1Y3bE4tbjE0Nnc?oc=5",
-      "source": "Sözcü Gazetesi",
+      "title": "TÜRK-İŞ ve HAK-İŞ'ten asgari ücret açıklaması",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZ2ZpTVdvVFQyNUlva3BoMzhhZTAwaURKbWVfNmlWLVpNQmVPTHdqTFJGSG4wSkNiMmtQSGRwdkNFVDJmZ1dxaTFSR3NDV1g1Q3NNLWE2R1FsTnJxMUNISEdUSGI4V2dWNUprcDh5WUZmTzB3eTluTGFpczR6bzQtYXhQY1JoZHNk?oc=5",
+      "source": "Bloomberght",
       "tag": "Türkiye",
-      "published": "2026-12-23T13:51+03:00"
-    },
-    {
-      "title": "Erdoğan asgari ücreti pas geçti, muhalefeti hedef aldı: \"Proje siyasetinin önüne geçildi\"",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZEc4MDgtbHRVQ2xzVXBYUlVZYUtDNnY5MUxhSEZoUEJ5VnYyQ1p3RXprZHZNTkFOSHBTeTBGQ2dqNm1YdS1wbVRVLUV2TVVDNnRNM0pUNmZKcl8wVkVTdndYRks3WEJnSVAyeXhwZ29uYWZVMHhYVUhQSElROERycF80LWlFTGJEazNhbm5uaTNsYllPZUJwS2pJVkRUVVlLUUY5dS1JMG1FUDcyZDNrNUw1OG5UNGxKdmduQ0RB?oc=5",
-      "source": "BirGün Gazetesi",
-      "tag": "Türkiye",
-      "published": "2026-12-23T12:24+03:00"
-    },
-    {
-      "title": "ABD'de 19 dakikalık kritik zirve! İsrail Başbakanı Eisenkot'tan Türkiye sorusuna ilk yanıt: Trump önerdi, Suriye adımı atıldı",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMGo4RWVWMHZVc3hKakNlRGw3S0FWZnpJc1dEbUE1QkE4dS1Ca29PVEpZX1RYUjdTXzJEcjBwcFZ3cjZ0OFAxd3FVWFZEVnFMSXVqRXZhMy1QVDNhX3F6dGs4QUVpdWhqQlA1LUZ6MlA4SDkydWZTOVQ5MWJqRVZaREhMbnp4bldkWXdiMEJ3allfZ3BHcWw2b3k1N3pHeUZ2SmNrLXBJZUIxSHhwd01YUTR6bHhqV0V1azlLV1lvNnNCQVdteGZILXMta3JMdGJoSUh6bVdaM24?oc=5",
-      "source": "Hürriyet",
-      "tag": "Türkiye",
-      "published": "2026-12-23T12:19+03:00"
+      "published": "2026-12-22T23:05+03:00"
     }
   ],
   "markets": {
     "usd": {
-      "v": 51.462,
+      "v": 51.463,
       "src": "api.frankfurter.app",
-      "t": "2026-12-23T17:25+03:00"
+      "t": "2026-12-23T23:07+03:00"
     },
     "eur": {
-      "v": 55.0132,
+      "v": 54.9524,
       "src": "api.frankfurter.app",
-      "t": "2026-12-23T17:25+03:00"
+      "t": "2026-12-23T23:07+03:00"
     },
     "bist": {
-      "v": 10968.04,
+      "v": 10949.43,
       "src": "Yahoo Finance",
-      "t": "2026-12-23T17:25+03:00"
+      "t": "2026-12-23T23:07+03:00"
     }
   },
   "world": {
     "date": "2026-12-23",
     "items": [
       {
-        "title": "İsrail bağlantılı dinleme skandalında Yunanistan Başbakanı Miçotakis'in yeğenine gözaltı kararı",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWEliUy12ZU9OZFY4cm1Uc0V5WkszTnpjeXlGVEdIUzJEZ0dnaE91RTZYU2pPay1TWW9rSGhGYjRPTzNlLU1FZVRZbHQyNTlfMG10NVpVRlZiSGNUdFJZN01Ya24wNnlsMHhVUGRHcG9jQzlXZ21GUmM4ZURnb0I2QU5MTHk5UUpFdjlxT1QzZmdvbWV5ckpBV0dWV19sb2hubmEwYUFNTFNxWENrQk95MDhFUGNrc19FcUxRMGxJb1lEM1AzbWFSMGx4c2hNOUNK?oc=5",
-        "source": "Habertürk",
+        "title": "ABD vatandaşlarını uyardı. 'Alternatif plan hazırlayın'",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ3lQSndmb1JTcXhzTTRZaThldjNoU0x0YWJjSUVRbXloQ0VlS2NEM19mbW5WTTlsd1F6dUhkTUZ4ZFNsSExFRS15U0JnT3ZCZGhaeUJHTklRQ3RLU3JmRjVjU1pFVFNUR1U3N0dpTEZkNmNKNkxJTmFZQ0UwYVhocDlOZV9XMS1NOXJPTg?oc=5",
+        "source": "Nefes Gazetesi",
         "topic": "Dünya",
-        "seen": "2026-12-23T15:32+03:00"
+        "seen": "2026-12-23T21:48+03:00"
+      },
+      {
+        "title": "Ateşkese saatler kala Kiev'e füze yağdı! Zaporijya'da anne ve iki kızı öldü",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOU2pXLThMdUE0VFNUQnRHZmNhV1IwQ01KZklCa3RteFAwZjNVYnpscllCZTlmN0hWbmYtNExaRS1vX0k2bHRjTWRsbHFYczUxUlVQVmx3ZHRPbUwyVEVCQWNndmxrcm9qcTdoU2UwZHY3ZnFsZkVsUU1HeE1WWEFYdWtRMGhCcE82bUY1QThESQ?oc=5",
+        "source": "Son Dakika",
+        "topic": "Dünya",
+        "seen": "2026-12-23T18:23+03:00"
+      },
+      {
+        "title": "Trump: İran'la ilgili acil bir plan yok",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLeVBXX09GQnB1Rmp3ZG9sbk9XZUdHbW1iYUd5cjlNT2VjVzJNWUtVQ053R1IzQnFQaF94UnBaZmxlSXR4QzR1SGd6TkVrZlVUd0hib2psWGVaTDVkbHlOd1hhTnQ1UDZGYkxMbXNoYnVSa0ZMQVlvZkstaTlYM0k?oc=5",
+        "source": "Bloomberght",
+        "topic": "Dünya",
+        "seen": "2026-12-23T08:28+03:00"
       },
       {
         "title": "İsrail Başbakanı Eisenkot, hava saldırılarıyla İran'da yönetim değişikliğinin mümkün olmadığını söyledi",
@@ -122,32 +136,11 @@
         "seen": "2026-12-23T13:48+03:00"
       },
       {
-        "title": "ABD-Türkiye-İsrail: Trump tam olarak ne dedi?",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5vV2lRYjRmOVdNVmpLUjI5M2c0UDlfXzNlbzBlb0M0NHgweVgxUXAwTC01UWR0RW14NlY1QkNMVEJfRkZFSE53WGFvdVBiczYtZFl4NnZKUGdVMjdkMFhXanlrSjNYY3hwTFN6ZzBmbGxWa3M2WktWcg?oc=5",
+        "title": "Küba olası ABD saldırısına hazırlanıyor: Asker çalılıkta, öküzler hazırda",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZEgyNkN4WktKYllDMGJTMW9SMWo0UlhfNzRmbS1qUlNoZHhmdkFETEtuSDNTaWdpTy1pRHpUc19HUnE1b1VQOHNsR1kycUNic0lEa0tHc3FvTk1PbllMeTdyc3VTVnNCZDdxYXVCa3VEZjc2SUVDMmJwaklRdkdSZl9raWJhTC0tb2dvazJTOEgtLXQyUm03WDRBQ0FQUQ?oc=5",
         "source": "Diken",
         "topic": "Dünya",
-        "seen": "2026-12-23T12:25+03:00"
-      },
-      {
-        "title": "Baba Vanga'dan 2027 için ağızları açık bırakacak kehanetler",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeXRDR1NEYVNFd3p5cUQtQnBNckhpcUhMVTJwMElwaWs4eWtTYUtxOWgxV2RRZHcwdDdOUGhpU0Z6OVRKclpLUWlMTTJGQkJNZjBDbS02WmY1NG8zbV85NjlLT0JrS3FaZUhDUnBLM25RMmNNMGJvb0VzVHFyd2RmN2dxZU1iUThvWjIyQ3FLdnkyRVhfdzJJ?oc=5",
-        "source": "Sözcü Gazetesi",
-        "topic": "Dünya",
-        "seen": "2026-12-23T10:33+03:00"
-      },
-      {
-        "title": "Sapık kocaya ibretlik ceza! 14 yıl süren korkunç istismar: Meğer aynı kaderi paylaşmışlar",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMHhGT2pmT21SNXQyUGxZd3lyTVJtdlBPNmlsY25XS3lILUJVRGthN25ScnkydC02MWRKRUNweFJKRXpmcGxRRDl6bEZuMENhVzM4b2hJTTNXaWl5SXQyZFlFSnhCSWo4SUluUG5SNU50Y1Q2MzAyV29RdXlJM2QxR2lGZE52OGtOZS12QVJkbjI2R3hzY2JNTk5QNF82VDQtNUpHTlMyS0tTRzFqT081SkxBX1g1VUJtOTlZQ2o3TmhNSUQzT0E?oc=5",
-        "source": "Posta",
-        "topic": "Dünya",
-        "seen": "2026-12-23T07:00+03:00"
-      },
-      {
-        "title": "ABD'den Avrupa ülkesine F-35 uyarısı: Alacaksanız alın, ateşle oynuyorsunuz...",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPU3BPdm9NNVVneHZuYW5OeUZwTkpuVEt6elBUUzRSaGFqNHFyaWRCX3dPMEdwVEVSX1ROb2hGbU05UjFOeW9fRkFoZVJXbEI1VjJHdWRtZ3ZCdkxva3JrY0ZodWVKU0Y0cGJ6aW5rQ3BZQkFlSVY0eXBYZlJudXJEenc0akZLZ1NNNlFQQzE3VFVLdXRmdlItQnhJRkh6VE1HRFA2a3hiVDdfNVRlaXFvd3lTQdIBvgFBVV95cUxOT0FZTlgxQ2dyYmpXdGdwX0JKRUdnUGRXVDdLbjFnNXpfTUN4ZGtMOVdkT0IwYTYxWHVRVXVFdXpxZnN2Q2w0aUhtX09BSEJtUmN0b0RoaWNNSkQxb2dicXJyQ29SVW9XZFJyOGtEZThfbEJFVmEyTE1pcGhGanNnV3F1dFlWZTRGUTR4S1dqSlNmQVo0Xy1ER2RRMFZCcThUTzRYZ2E2cThtcnZ3NUUwQVdOcE45N09jRVN4UDhB?oc=5",
-        "source": "Haber 7",
-        "topic": "Dünya",
-        "seen": "2026-12-23T14:33+03:00"
+        "seen": "2026-12-23T19:15+03:00"
       },
       {
         "title": "Lübnan’da tansiyon düşmüyor! Hizbullah destekçileri sokaklarda: Bavullarla yollarda kaldılar",
@@ -155,6 +148,13 @@
         "source": "CNN Türk",
         "topic": "Dünya",
         "seen": "2026-12-23T13:56+03:00"
+      },
+      {
+        "title": "\"İnsan mezbahası\" Sednaya'daki işkencelerden sorumlu komutana idam cezası",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVW5CeHhMWDJESE53b3h0VzBORDhYY0M1WWNaWGplOEV2OGJhRUhzLVA2TXdhWlptMlJXUnMwNC1NcGVkekRIck1xSmt3Rl9NSTU2REJ1SDdoV3FnN0VfSzkyWkYwbXdZdFpla21lbXVwWVlrM3NUQjg5TzFIS0RpQ0N2anpiajZ4ZWlqX2RJRFBmN3ZQdDZFeko4d3VxMHNCenZIUlFIajhodjjSAbABQVVfeXFMUGxBOWpjNkhpRnRaVmxsTzdldUFoN0ZkdmJ4bWJ2X3FFM2Ytd1c2cExFNmIyX1h0Mm9nbXUtdTZ6cXNyc0RXWGdYYVdOQUJ6MVdoQlJheWgtV3c3ZmJGY0J1M3hXZVg3WVExaUt6dk05Yno0NFlNcTBZeHV4dlYwSU1RWVVXcENKX1hVbWo3Tmk0QmlxbktCNng0TmdKSEc0Nk53bkxianB1RG1sVGwyN28?oc=5",
+        "source": "NTV Haber",
+        "topic": "Dünya",
+        "seen": "2026-12-23T16:30+03:00"
       }
     ],
     "hits": 7,
