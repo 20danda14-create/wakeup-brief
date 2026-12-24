@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-24T09:37+03:00",
+  "updated": "2026-12-24T17:32+03:00",
   "haber": [
+    {
+      "id": 6578,
+      "title": "​EGO GENEL MÜDÜRLÜĞÜNDE YANGIN VE TAHLİYE TATBİKATI",
+      "link": "https://www.ego.gov.tr/tr/haber/6578/ego-genel-mudurlugunde-yangin-ve-tahliye-tatbikati",
+      "date": "2026-12-24"
+    },
     {
       "id": 6577,
       "title": "373 Numaralı Otobüs Hattımız Normal Güzergâhına Dönmüştür",
@@ -42,123 +48,116 @@
       "title": "Necatibey Metro İstasyonu A Girişi Geçici Olarak Kapatılacaktır",
       "link": "https://www.ego.gov.tr/tr/haber/6568/necatibey-metro-istasyonu-a-girisi-gecici-olarak-kapatilacaktir",
       "date": "2026-12-17"
-    },
-    {
-      "id": 6567,
-      "title": "​447, 492, 493 ve 494 Numaralı Otobüs Hatlarında Durak Düzenlemesi",
-      "link": "https://www.ego.gov.tr/tr/haber/6567/447-492-493-ve-494-numarali-otobus-hatlarinda-durak-duzenlemesi",
-      "date": "2026-12-17"
     }
   ],
   "news": [
     {
-      "title": "Fırsatçılara geçit vermeyin!",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdU1ET1BpYWpIWWxQQVloRjNSUFM3WnN4Zld4UUEtOVQ4ZWJjSW9QNnIwYm0zWHh3Mjg5TU5TekZqUUNmS1plb2NkNEUybFVZaE94RVFIMDRxenJtX2N5SXltdFJpSUxlaTM3YjJQcWtLamZ4OVNsYk1kQ1hNSnQ2WE0xbDVZeGVPcm15RGRn0gGTAUFVX3lxTFAtUmhjcjJubklTYUhRSzQyQXhwRVpkUlNRWVlwdkV0b2xraUh1cUdpT0lnMElRZmhFb3UxeXBBdEF3TXRmZjUzR1BtMmxVUVhtNEdTdkxCVjFmNS13NHdoMTdYQmtZLXlOaTgxWGZ4RVZhNTFnMm5PM0lxZi03NDVJZUJfQnk3dGJGWE1rTUFVLUttQQ?oc=5",
-      "source": "Sabah",
-      "tag": "Türkiye",
-      "published": "2026-12-24T07:02+03:00"
-    },
-    {
-      "title": "Merdan Yanardağ tahliye edildi",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9yMnUyRFdTV181d0I1cktYalpYeEUxZ0tiVDYtUWVXLTJteGRmejM0akNia2Rnb0g5T3NJblRLZFU0S3R5LUVjUXhFY0Npd1V6NEpmQU9GYlJWZGc0N0VDT0hzWTltdmFDcVA0UU80V2s0THMz?oc=5",
-      "source": "BirGün Gazetesi",
-      "tag": "Türkiye",
-      "published": "2026-12-23T22:08+03:00"
-    },
-    {
-      "title": "Cam balkonlara yeni düzenleme",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPODZ2T2lISFBRTlpCQmpVNk5nNDRnaHF0TThSVG11cVJxWkE0U05zOUZWS1hvQm1fNjV1OXY2Y2trc3lUNnozcHRwZm5icndxV2tGMTJvdmtaX1dpSHlWcUJZUHlJbk9ocXVjQmtyY0FRTV9WcG1LUzJhaHBRS2dLbWo5TkxxWUUtQWFPNUFTTk9Zd28yVzFNY3R3OHV3bmxQQ3NUbkRjUVZDclktay1SR1RYVzdUYUZkV0NaTXdNb0tEN2dCS1RWZHdoSDfSAdIBQVVfeXFMTUJzWUxJanJreTBXMDlXdzRMUVhQR1lENjE1MVY2SklDWDQyU3RiTHlrMHMwOHpYYmlvUU10WHBoNXJwQWFUUDEyM0o4Tko3RW1uUFBQbWFlWGpLNFRXNWZIZXBHcVl0SFdzZ3k3Zk5kTzdmNFZPd0w0VWhxeHVNNTRlaUJoNFN0ZVNNUWMybnNzMjJJNk4td3ZyWWx1Z3hLOUJWR3M5cEYxMmREUFFIUWZiaUpxUktlTUxmOTdwT09iQ3hNRGI5WERDby1CM01xSE9R?oc=5",
-      "source": "NTV Haber",
-      "tag": "Türkiye",
-      "published": "2026-12-24T00:41+03:00"
-    },
-    {
-      "title": "İmamoğlu çıkar amaçlı suç örgütü davası! Pembe Köşk'te dikkat çeken baz sinyali: KİPTAŞ projelerinde milyon dolarlık iddialar",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPNW1tQzBRZTd1ZEYtNDlRazMzeENaR0F6dWpFQl91QjM5bUY1N2tFckVPS3ZhZjZ6eHJKM2NuMi1lNE1LVngwYUNrZkFpVmRfWlJIc01Mc0FTa2RXNzg0clZPWnFBcDgwbEc4cXExY1hfTHd2NnMwRGlId05fSGVHa3MtaWtxQmVnOUJSRWJVY2pPT3lKWnZfWDZqQnFCT1djZlVzTnlHdHZ1dDEwV2lFQU91VWVoMm95WFlDbTFkTEszU1FGa01ycUdQcUZlMkl0SjhqQ0lMSFhEY3k4VDllOUR0dWNkeTBGQmZFRmd4cmVaT1NLaUxSTm13?oc=5",
+      "title": "MSB’den S-400 açıklaması: S-400’lerin sahipliğinden çıkma sürecini başlattık",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWEEyYTJCOE5xeG1UWEN0UFZsRDBVOUlTTFJSSHJfTDJsekFvN2lzNHFZbWdDazJlVEhUN2pEZGlaMDBrMmdtaWl4aS1lQW0yZktnT0ZHc0R4clV2Y3g4VFYtdUM1MnFmR1RwY0JZYm5tNkg5dm44dmZRZFJXR21oR0wtMXpGbXI5RUprY3prbFo3OU8tTjZhZzRwWGp3dWxEUjRqaGZ1WlctN2RGYnEyc2pUdmVkLUpk?oc=5",
       "source": "Hürriyet",
       "tag": "Türkiye",
-      "published": "2026-12-23T15:54+03:00"
+      "published": "2026-12-24T11:59+03:00"
     },
     {
-      "title": "Trump: Cumhurbaşkanı Erdoğan’a büyük saygı duyuyorum, o benim dostum",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSHFaUnN4czRkdmlNdFZKUThWN0ZZRlBFTzFMWWtFV2dTcm0tVGpyeGhQZ19mb1RxZF9mblRUZGN3d3pmLUV1YllxcUFKVEpRZ3dtTVA2MmduVTNoc1Q5NTRCZUM1bHBBcnpYNzAxY2xiRHdwVUNSclVNdkdaaUxabXdwTkNhM1FWM2d5YkFrUGRsRzdTa3R3cjlFNDJ5bGNiekVYdDQ1OHlBMW43TXBrdFQ0dHc?oc=5",
-      "source": "TRT Haber",
+      "title": "Kalkınma Yolu Projesi'nde imzalar atıldı",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVWI3VzBRZ2NveERhUzRfTFpKbThTajdwRENFcHhqbnBQcnBlSVZEN3h5X29PcjdxLXFENjZCRXlQRkNCdnBuaEFaUEx5aEQyYm1UcW5rMWRPeHc2ZzFnUU1kTjhpVGM0M0M4Vi1HalhzdjF0OGxsZFVsbTlZYmdXWm9tQ2TSAYoBQVVfeXFMUERPRWl5M2VFYk1aMWR4RzEzbzZvaVRCQVNwd2c0TU9UYzhkMEp3SzhoSnZ2eTFvR1g1YmlMLVlKa2NWOFBOVk9OZVV5RzZKNWg4U1FDR3hNNE9tQklFbTdWbWZTOVFvODhqbFFkUTViNDBkUEViMVU1LUNVVHB1dzlvMi1Jb3p0T1lR?oc=5",
+      "source": "NTV Haber",
       "tag": "Türkiye",
-      "published": "2026-12-23T04:30+03:00"
+      "published": "2026-12-24T10:21+03:00"
+    },
+    {
+      "title": "Yeniden Refah'ta istifa krizi ve dayak iddiaları: \"Genel başkan yardımcılarını odaya kapatıp dövdü!\"",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTHFKeTJucVhKZXJJUGJPU0UxZjF4SExkVW8wRExpeDMtSkR2ZjFVc25KaDdoOFdMRnFwTlloSkRxNzhTZUJXWjJaWEFmNUxRTUNWUlh4SUlnazlVLVcyNkdCa29XTkRHNkhRY2pVLWRsUkZnUy1UMDctRG4zMWNGQV9PLVU1YVhsYlFuTE01QUJBdjU5Z01aSDhZaVlFUkNvZFFtb3J5cHNvMWNrQjQ1c1lydUZoWEh0WnpxV3Y5emQ3VXJWUWJ3cFZhSk8?oc=5",
+      "source": "BirGün Gazetesi",
+      "tag": "Türkiye",
+      "published": "2026-12-24T13:31+03:00"
+    },
+    {
+      "title": "İmar yönetmeliği değişti: Cam balkonlara dört yeni şart",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPS0dhbXJ4X2V2QTVISFI3azFvWVJnN0R0Vnc1eGFSMGFHblo1RGJ4RHl5OEsyN0VLX1B4cVFXbHZ4RG1faTFZeVluMzhyS1RVOE4wMENUdFk2UW1WVm52UllpaDZwOU5palNDMTlLemFzNTBfUThzdjQzSWk5ZjJ3SnZfSWkwMUdFd29mWEhpYjFUa2Zpd3BESXgtRQ?oc=5",
+      "source": "Gazete Oksijen",
+      "tag": "Türkiye",
+      "published": "2026-12-24T08:29+03:00"
+    },
+    {
+      "title": "Telekulak skandalına Türkiye kılıfı",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPM0ZCSkFwTDhQNGVtY3JYa1Y2eHJaZVkxYU8tc3dyN1pRUG83bTZjT2FwV0tyNU8ya29CVzNzTXNXaTRCX0FIZjdKSHBwTVkzLXQxR1RrQm0wTmdNTlJIS0pyaEFYOGN2WWkxVDB2SDR3VVpvWFVqOGVNTUdRRlNKT3ZSUks?oc=5",
+      "source": "Hürriyet",
+      "tag": "Türkiye",
+      "published": "2026-12-24T09:03+03:00"
     }
   ],
   "markets": {
     "usd": {
       "v": 51.463,
       "src": "api.frankfurter.app",
-      "t": "2026-12-24T09:37+03:00"
+      "t": "2026-12-24T17:26+03:00"
     },
     "eur": {
       "v": 54.9524,
       "src": "api.frankfurter.app",
-      "t": "2026-12-24T09:37+03:00"
+      "t": "2026-12-24T17:26+03:00"
     },
     "bist": {
-      "v": 10949.43,
+      "v": 11081.2,
       "src": "Yahoo Finance",
-      "t": "2026-12-24T09:37+03:00"
+      "t": "2026-12-24T17:26+03:00"
     }
   },
   "world": {
     "date": "2026-12-24",
     "items": [
       {
-        "title": "İsrail'de hükümet karşıtı gösteriler: 14 gözaltı | Dış Haberler",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbHIxWk1waUpnRlNlOVQ3R2tsNmhzaEtpYjIybDFVM0tKeGhqWGtySFp5OF9NYWxVMEZIOG9pRTU2ZldWazVhNFRac0JmWERxWHRSUEd3Q3BheWMxMmZxTVI2bjRZazZDODBuODd2dFhvd0Z1eFN0M2lGM1RtclAtQ3diakxUN3Y1LTg0MUdLUVk?oc=5",
-        "source": "Habertürk",
-        "topic": "Dünya",
-        "seen": "2026-12-24T01:54+03:00"
+        "title": "Ukraine - Russia war latest: Moscow launches massive ballistic barrage hours before Christmas ceasefire",
+        "link": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-christmas-truce-strikes-b3107395.html",
+        "source": "independent.co.uk",
+        "topic": "Çatışma",
+        "seen": "2026-12-23T17:30+03:00"
       },
       {
-        "title": "1,4 trilyon dolarlık yasa yürürlükte! Trump, 5 yıllık tarım yasasını imzaladı",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeDh6el9ZQkNVN3AwYlRwRDV0bmpYSnY4VV9EV2dtQXYteE9uSUJ2OUU4Z2Rpd1NsUzNtbkhSeUNOSEdjY0VBRFpwRmFETTczb040Wm4zV2JBNG9QQzFFdjJHaFdmOFA5NHNGRW9HOHpiWWZUYzZfVTFyUXozNzBNcGRlUW9WRThIYXpz?oc=5",
-        "source": "Sözcü Gazetesi",
-        "topic": "Dünya",
-        "seen": "2026-12-24T02:27+03:00"
+        "title": "Kyiv, Zaporizhzhia hit by deadly Russian attacks",
+        "link": "http://www.newjerseytelegraph.com/news/279521123/kyiv-zaporizhzhia-hit-by-deadly-russian-attacks",
+        "source": "newjerseytelegraph.com",
+        "topic": "Çatışma",
+        "seen": "2026-12-24T00:15+03:00"
       },
       {
-        "title": "BM'de ilk! Guterres'in yerine gelecek isim belli oldu",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSjNvcmZsTEgxbmxjSmFkdFVsb3hFM1g5RGE2NlZEVkpGRXp4bHh2MVNic1ZyR2NWWEZYZjhoQ1ZzOVNlVEQtSEhQcDVYeXJYTmktZU9vbmJKS1Utd01NNjhwN1lHZkJQVjZrc0M1YW1yc3U4ZEZYVXoxUFc2V2ZsaTRKVW1GZlh4bDdpRHFKdmRMd2l0QkFPVQ?oc=5",
-        "source": "Hürriyet",
-        "topic": "Dünya",
-        "seen": "2026-12-24T07:31+03:00"
+        "title": "Afghanistan strikes North Waziristan site in retaliation for Pakistan airstrikes",
+        "link": "https://www.jpost.com/middle-east/article-919192",
+        "source": "jpost.com",
+        "topic": "Çatışma",
+        "seen": "2026-12-24T04:15+03:00"
       },
       {
-        "title": "Trump: Cumhurbaşkanı Erdoğan’a büyük saygı duyuyorum, o benim dostum",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSHFaUnN4czRkdmlNdFZKUThWN0ZZRlBFTzFMWWtFV2dTcm0tVGpyeGhQZ19mb1RxZF9mblRUZGN3d3pmLUV1YllxcUFKVEpRZ3dtTVA2MmduVTNoc1Q5NTRCZUM1bHBBcnpYNzAxY2xiRHdwVUNSclVNdkdaaUxabXdwTkNhM1FWM2d5YkFrUGRsRzdTa3R3cjlFNDJ5bGNiekVYdDQ1OHlBMW43TXBrdFQ0dHc?oc=5",
-        "source": "TRT Haber",
-        "topic": "Dünya",
-        "seen": "2026-12-23T04:30+03:00"
+        "title": "Russia, Ukraine attacks continue as Kremlin backs truce",
+        "link": "https://www.dailyliberal.com.au/story/9413801/russia-ukraine-attacks-continue-as-kremlin-backs-truce/",
+        "source": "dailyliberal.com.au",
+        "topic": "Çatışma",
+        "seen": "2026-12-24T00:15+03:00"
       },
       {
-        "title": "Dürzi liderden Suriye'yi karıştıracak adım! Bağımsız devlet için çalışma başladı",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWkNLVVllbVkzTzhYdmpibUozaHVyd001c3U1bVZ3M1FHZlpUT0xfNnJHN05YWEtfS0Q2YmJ1dGtNMDVwNWZiMUZTMDRrX0pDWGE2bUxEU1RaQjRSRk9IX3RINlkzQlVIaTBzVk05THA0X09fNjJkV0paQWZVbk5rOW5naGVnU2w4bXpETHRVR21VZEk?oc=5",
-        "source": "Son Dakika",
-        "topic": "Dünya",
-        "seen": "2026-12-24T07:36+03:00"
+        "title": "SpaceX says drone warfare use behind restrictions in Ukraine",
+        "link": "https://www.wsbradio.com/news/politics/spacex-says/AHM7CPWYLY4FRPGPWREMTLRRGU/",
+        "source": "wsbradio.com",
+        "topic": "Çatışma",
+        "seen": "2026-12-24T04:15+03:00"
       },
       {
-        "title": "Ateşkese saatler kala Kiev'e füze yağdı! Zaporijya'da anne ve iki kızı öldü",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOU2pXLThMdUE0VFNUQnRHZmNhV1IwQ01KZklCa3RteFAwZjNVYnpscllCZTlmN0hWbmYtNExaRS1vX0k2bHRjTWRsbHFYczUxUlVQVmx3ZHRPbUwyVEVCQWNndmxrcm9qcTdoU2UwZHY3ZnFsZkVsUU1HeE1WWEFYdWtRMGhCcE82bUY1QThESQ?oc=5",
-        "source": "Son Dakika",
-        "topic": "Dünya",
-        "seen": "2026-12-23T18:23+03:00"
+        "title": "SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use",
+        "link": "http://www.dailyadvance.com/news/national/spacex-says-satellite-speed-restrictions-in-ukraine-are-tied-to-drone-warfare-use/article_0a98130b-5d3e-5ce7-a39c-f56d0796bd03.html",
+        "source": "dailyadvance.com",
+        "topic": "Çatışma",
+        "seen": "2026-12-24T04:15+03:00"
       },
       {
-        "title": "Küba olası ABD saldırısına hazırlanıyor: Asker çalılıkta, öküzler hazırda",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZEgyNkN4WktKYllDMGJTMW9SMWo0UlhfNzRmbS1qUlNoZHhmdkFETEtuSDNTaWdpTy1pRHpUc19HUnE1b1VQOHNsR1kycUNic0lEa0tHc3FvTk1PbllMeTdyc3VTVnNCZDdxYXVCa3VEZjc2SUVDMmJwaklRdkdSZl9raWJhTC0tb2dvazJTOEgtLXQyUm03WDRBQ0FQUQ?oc=5",
-        "source": "Diken",
-        "topic": "Dünya",
-        "seen": "2026-12-24T00:45+03:00"
+        "title": "U. S. Military Boat Strike Kills Two in Caribbean | Talk Radio 105. 9",
+        "link": "https://knrs.iheart.com/content/2026-12-23-us-military-boat-strike-kills-two-in-caribbean/",
+        "source": "knrs.iheart.com",
+        "topic": "Çatışma",
+        "seen": "2026-12-24T00:15+03:00"
       }
     ],
-    "hits": 7,
-    "src": "rss"
+    "hits": 1
   },
   "ok": {
     "haber": true,
