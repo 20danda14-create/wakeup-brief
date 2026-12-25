@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T09:30+03:00",
+  "updated": "2026-12-25T17:13+03:00",
   "haber": [
     {
       "id": 6578,
@@ -52,20 +52,6 @@
   ],
   "news": [
     {
-      "title": "AB Konseyi Dönem Başkanı İrlanda'dan açıklama: Türkiye'nin kapsama alınması tartışıldı mı? Made in Europe'da son teklifin ayrıntıları",
-      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPV2k4anJPZV9PU3lXblR2R080NjlqcDFZTWhMdFp3MHFiRk0tQ1FMdXJYYUJoMDIwTktNclNDMDBRS0loNlExYXg2clZQR3dyWHRLMDdBSWdBbXRYYXdOTWdzZEc5QnpfalRDekJSdGVFbjdvbjZVeXJLN3VobnFZTUlKeFh5NVFqQjFyOFVVekpnMHBjV2F1TlNKdWJrWXdBdFc2Q09xalNJQlBSaWJZRWNmYTBFcF90eHhtMVM0Z2ZDcFA0THJUd3o1MFhobmJ2QTg0MXE1ZHhIYm9ndklkQzhyeHZvMTBicDVGUHZJNkFkTWZxOFo1TWRQWFFFM2E4?oc=5",
-      "source": "Hürriyet",
-      "tag": "Türkiye",
-      "published": "2026-12-24T10:58+03:00"
-    },
-    {
-      "title": "Gök Vatan’da milli gurur: KAAN 1 ilk uçuşunu başarıyla gerçekleştirdi",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeUVOSUFjam1hbVpkNFNqdldTYlpQcVhWSTVxSTE2YkIzNVZLbXVBVGw3UU83X1pYaDBMbEoxcEhQN01jMDNZSTFIOUlTZ2hyMVplUm5oUzNTV1hRek5oQ3hJNTVFTjB5Y3ZIQW1DNkxvb0FrOEM4Q2ExU0VLLXhMWDNfakxNZ2pNLW1MNzdLTm5XbHJ4N3huaklETHhVYkpuSXd0XzBoUHNYMEVienpFTGJwMXpha3kyMUE?oc=5",
-      "source": "TRT Haber",
-      "tag": "Türkiye",
-      "published": "2026-12-24T17:16+03:00"
-    },
-    {
       "title": "S-400'lerin Endonezya'ya transferi başladı",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObjRyb3FJS2taM0JIQmM5cmRweGJ2SC1TUWhad3A3aG5QYXkzbHF6MU8xMUFJdWVORHBDdmdHVDhwY19fUW56MTRxczFEQmRBQThlbDloYW1rSEpoTENSSDJVM21oVFNvdzdtaFVaRmgyYzJLSE03d3p0dVRveHdQMXFXbHJmN1ZmeXVSTVVvR3HSAZYBQVVfeXFMTUVEN0o3SzRhLVhvSF9zSmRBeE9NMmlrREJGTTJMc1NMTWxFUlZnVEFDbkRaNVI4RUZLeHVySlJkMF80T1B6UUl2eHhfcEFmTGUydVlTNFg5NGlwTkhaTFdsM2l1VkJhOHlWeFZQTFl1amhsczlVbjAtNjM0WHlTOHBuSTZ1OTNJUF8tVnFiOVd6ZmJsdGN3?oc=5",
       "source": "NTV Haber",
@@ -73,40 +59,68 @@
       "published": "2026-12-24T23:36+03:00"
     },
     {
-      "title": "Asgari ücreti bilmişti: Dev bankadan Türkiye'de seçim tahmini",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQktqbUVtd0xpdkdYTjBFbEM2TTNoaVprRFZvdmZScjB6RF9yb3lLdTdmcFZLMzlpcFhBYW5CbzhTSFh0YnNJUDJOdUJFUzJVNlRwMVVsSlVYUXhzZDE4akZzNXNfTXhhLVhFNjdWR0R4VWZZbHMwM1l5SXl5eHFzeFBLaVFvZjlob1A2Z2t3MDlucjVsN2M5b0JIbWc?oc=5",
-      "source": "BirGün Gazetesi",
+      "title": "İnönü'nün mezarı başında soğuk rüzgarlar... Özel'den Kılıçdaroğlu'na dikkat çeken tavır",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWDBCZW55bnd1RFZGVDZWTDlWUVhhTXBFX21zYzktVk1VejRKWHZnNnZON0Jlem91U19zcWlaaWM5elprVlBjSmRsZkVVRUx2WTY4M2lRYzM3MDVPRnJmMDVjT1F4bFh3R1VhclRheXV5ME1JaWYteVFnS0U3aENFZnA0cjEyV3FwaV94cHh4QkhUdkVzUjVuQ2FWYXZPdG9HdmE1bmdrLThmck1GVjJjOUlNbzFWNjR40gG-AUFVX3lxTFBXekF2cS0wXzFhNUR2UmtTU0loNFRxMWM3OTBYdndhRHJac2VkZFdMTHJmbEJpNG5rM05aT09CRDZKUnBxUjFNUm1sRTJsa2QwVzlPUEh1RFlZTURxbTdfUzJlaVJqb19ocUVaZmM5UnpQekNRTlhyYm5mQWYwMUdMaEtCYmtMTWREVTVHdGEtVmVQWV85dHQ4Y2JwVU5PcUhiSFA3S1Vtc3pVVEZIMGVnVWhmOFFuMG15N09kdXc?oc=5",
+      "source": "Sözcü Gazetesi",
       "tag": "Türkiye",
-      "published": "2026-12-23T11:41+03:00"
+      "published": "2026-12-25T11:26+03:00"
     },
     {
-      "title": "'Darp' iddialarının ardından: YRP'li Suat Kılıç istifa ettiğini duyurdu",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVW5kUkphZk9Ud1VGMkFudDF4N25PMmRjcVNPbElSSlJXNkwwWFptUHJ4REl3T2hOenRkb1otV2ZTaFY3Mm9DV2Zwc1NkLVg4OXlmM1VHZF9USFVjWGh1MFNRYkNORVNncHpUOE5mdE95RGNtZmRsVFlxMTlFbmRkNVVJbS10TWNSZ1piVGRxeXMxaWlMOXlNLW9aM0VfSU9Ia2N0Q1FleXRQdk42cEt6Q2Y2TTY?oc=5",
-      "source": "Cumhuriyet",
+      "title": "Erdoğan İzmir’e gidiyor! Çeşme Otoyolu, Yarısı Bizden ve Körfez tüp geçidi masada",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeWxtbXJMam85WlluUFVhTU1UZUNNbXFtSFk2UlZsLWxBdUtwNGtyMGRrLVB2MmdvWkhqV2ZSa0Z5VlZETXhuUTI5RHpUbTFiWmFCUnNmTzFpZ3NWZW02U3ExNFZsTGlMZ2p2TlVxdTg2TldlcHZOTjJ6T2NKNjVnMWZaX3NqQjc4Q3FKNGg1bVpHVk9qQUZGajJ3VQ?oc=5",
+      "source": "Takvim",
       "tag": "Türkiye",
-      "published": "2026-12-24T21:22+03:00"
+      "published": "2026-12-25T06:59+03:00"
+    },
+    {
+      "title": "Selçuk Bayraktar: TUSAŞ ailesini yürekten tebrik ediyorum",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNd1czTGpBSmxwU1dUWFE5ZkEzclp6VjZrSjZlMG9PeEpqb2dvdkxCRzBKaFA3bEk5NWFScWZYTnBVcGhyeUQwU1psclNDOENzZWQ5M2U2cGNwMzZsZWZhQzJfcXFITS1Id2k5eHFEczBibDNTckszcjg2UGxWVGo5QXNJVVZxeHlVN2ZfNXNKYWN3MzJ5YmktVjVWRjNZcDNnX3c?oc=5",
+      "source": "Hürriyet",
+      "tag": "Türkiye",
+      "published": "2026-12-24T22:11+03:00"
+    },
+    {
+      "title": "Mehmet Şimşek'ten emekli maaşı açıklaması: \"Ailemde de emekliler var\"",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYWFlcEV2UFlIOGlqcGVxZG1IVl85UXE3b1Fka3FvaXduVGgtb2lTOF9YRHhza084Z2xlQXVBSEliUkFCN3phMlV0d1Nsck50c2I1SEx6N1BYVDJtYW9kUnlib19BU0pWYUFXelJhN2lMVXgtY29QckU0azZQRkE4dEIwaUE1bHBfLWJIM3ROYjUySTNxX3FxNWd5LXZYZkZWdm1rRA?oc=5",
+      "source": "BirGün Gazetesi",
+      "tag": "Türkiye",
+      "published": "2026-12-24T21:43+03:00"
     }
   ],
   "markets": {
     "usd": {
       "v": 51.604,
       "src": "api.frankfurter.app",
-      "t": "2026-12-25T09:30+03:00"
+      "t": "2026-12-25T17:13+03:00"
     },
     "eur": {
       "v": 55.1905,
       "src": "api.frankfurter.app",
-      "t": "2026-12-25T09:30+03:00"
+      "t": "2026-12-25T17:13+03:00"
     },
     "bist": {
-      "v": 11094.44,
+      "v": 11072.81,
       "src": "Yahoo Finance",
-      "t": "2026-12-25T09:30+03:00"
+      "t": "2026-12-25T17:13+03:00"
     }
   },
   "world": {
     "date": "2026-12-25",
     "items": [
+      {
+        "title": "İran: Saldırılara coğrafi sınır gözetmeden karşılık vereceğiz",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUWtUZnY0WktRLVV6U212RmhSckpLUkRyMjNfOWRvQzB3bXdQeFg3TGFRQU9STXhqcnE0cXg2aUlLcTlMand5M01qbFQ3ZW84cy16TXdwa3ppYURLY3FLdlR6OXVpeGdwRU9qc0d6QjVRSDhKRmlCMHl1anpoLWlVV3BPdTFwb2ZfeDhQc2tEUFp2RUY2XzFXSzNmT1g?oc=5",
+        "source": "Bloomberght",
+        "topic": "Dünya",
+        "seen": "2026-12-24T18:55+03:00"
+      },
+      {
+        "title": "İsrail polisinden insanlık dışı görüntü! Baygın haldeki Filistinli kadınla selfie çektiler",
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOTBWc0pfWkRUemxBUmlySVZlWE9pVFFISUphaDFXU1pDVDRHZ2FJSXdDTWNWRnlCdFB4bzlyVHZqR3VRX1A4RWpQZGlMVmhZNWZrNXNiU2U4UUlSNmVhLXF1akRZU1ZLMGo3T1h1YXBabnprdnVjQ0hmaUtnby1MRzhZOS0zSmxvelBMNFEyUmlTdUZraTRGdDBaaVJXZTdOS2ZZSGs4TFRSRk5HajNJUUpLT082TE5EUnd3YUlsZVh2RGw2WmMxZGRoZjk?oc=5",
+        "source": "Hürriyet",
+        "topic": "Dünya",
+        "seen": "2026-12-25T13:16+03:00"
+      },
       {
         "title": "ABD Başkanı Trump: \"İlerleyen zamanda Küba'ya ne olacağını göreceğiz\"",
         "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcU5qUTRqakp5TTItT2o3Q3lxek9IMEJHT3Y0MWxIME5oeHp1M3RMbDhrTDhuZzd2eUlQYXgteHJWbWpaUHdDR2ctdjlmaEFKSUlZaUU2RDZJeTRIWjMtR3NGbVFWU2M2UzhRcVJQR05iMnhialp1RExFWFR4UlJSRkdiN29QeGRQZUw1eHQxZDgzeGxuajFGNGNCS1g1dmlwUDFuZFZXRHVIQQ?oc=5",
@@ -115,18 +129,18 @@
         "seen": "2026-12-25T03:18+03:00"
       },
       {
-        "title": "BM'de büyük güçler uzlaşamadı, tarihî bir ilk yaşandı",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORk9uUXFYSjFrQjE4VUEwRzhZc0x1YVVqYVlfNzBzVjh1VU5LNHlIZFpndkFjMUpESjJNcHZLZ3VCenlpSjI4bExac3JmM2hJU3dNYV9nalZ2bVVVX0QtVk1MMGVrUU1uMFQ0UEN0VUx6bWlDdjVCU2kxcHhuWDZnTGZfa3pndHhWdFB0WXlzTlkydllHYWtLdzRCLWxoRloxaWFqcGhR0gGmAUFVX3lxTE5lMldWNU1KdUdZVWhtLXZJVkdKR1JFc211LXpCNklIaWd0TENldkZjWU1Ga3c3b0tManhxUC15M256a0tfOTd4UHdWTkNud19NbkpMekQ4aDQ5V2xhSUJjd2FSaDRMSGhXZkJrVDFZR194QnBpY2RuaG5IZW1XT0stQnE2b0Q1TUJhOG03TTNoUWdLTHJOM2hqQVA2dy1HVFVZVThJMVE?oc=5",
-        "source": "DW.com",
+        "title": "Yunan basını yazdı: Trump'ın Türkiye telkini İsrail'de nasıl yankılandı?",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPXzBqRjlyRjFfek16ckQ2REpBaFhxTXMtbllPcXgxMU84ZFVfNEpLTlYxQzFiSDd0QUJ0SzFpNFQyel90Q3JTWWNsZ3gwWEY1V3M2QUhNMnIzcmVmaEFZNW9EVGRPUTlNMlg0ZEx3Z0xuT3phemotTm1kTllNZG1lZWRMcUNiTUZjNUpHYkJ3TlFsTTBGNDVCUERyWkpjQk44SUpSaDY1M2xMektiRlVKMVFsOWY?oc=5",
+        "source": "Cumhuriyet",
         "topic": "Dünya",
-        "seen": "2026-12-24T10:56+03:00"
+        "seen": "2026-12-25T13:01+03:00"
       },
       {
-        "title": "Trump’ın tek bir korkusu var: Ya Türkiye İsrail’e saldırırsa! İsrail Başbakanı’nın yüzüne: “Sakın Türkiye’yi karşına alma, buna gücün yetmez”. Araplar, İsrail savaşlarının bedelini artık ödememeli. İntihar ederler, Körfez yok olur. Türkiye’nin İsrail için bir “zaman pla",
-        "link": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxPMWRPc2J1b2laWkdrX2lEdld3Vm53Q1lNeXp6N2ZtVGpNbVctMUVIb1RsYW9oVFNMdDN2M1lFOEtFeFdGMXNMNURmdzZWWkRTNUVtSkdZa1VKMXZWbmlXVHI5MnhsQmwtYk9LMXJJVGZOWnMtTjdVdGtfVjYzczJacHQtcVd2NnROeGN0SVNYdS01MHZmOWg5YUF3cl9xdjZhckhfZnFxVlJWVVp3UjRLWTNFdDgzMUxVdG5LX0p0QkNGWHJ5SldiczVpV1NtWE9UV2szdkoyNEwtR29pZjZ0Y3ppNURDSXpwSUxEaHNybVctUjdzVFcxcC1hV3FBS3F5ZWVOZGhlcnJYYjhhaXl1a3NISGE5ZHNtMDZSZk1ZS29KUXAwNFpWU3dvd3BPLWlScmpfczhsN2s5NFFGNUZMcmpHUjc0RHJkVTBiOUhTRkV3U0YybHhaa2pvNEZUbWJiMUpoY2tnUzB2Qms3YTNDYTUxRTZjOTk1eXZ2RWdObm1JMWM1RGJoTVhCZGVKWDhDMlpiWmdMandGek5VTzdMYXo1TU0wY3NvVlV0QWhmWURNZm1UM2hGUHF6RjZDUDhSSG9r?oc=5",
-        "source": "Yeni Şafak",
+        "title": "Finlandiya: Düşürülen nesne Rus seyir füzesi",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeGlUNzNuaXpCOF9vX0sycjRqaWpmWkdvcUZkdl8wZVdMdm05SEtYUndRT3NiaUxjZVlJd2tfVnNlSTJvdU1FaUtNNTM5aGlxYmRUY211TE9fc3Uzdkh0eDRId0pXOVZFc1phU3NtOGJseVM1MDBycUhDTkZ0dUlKRmEwanVtQQ?oc=5",
+        "source": "Bloomberght",
         "topic": "Dünya",
-        "seen": "2026-12-25T08:33+03:00"
+        "seen": "2026-12-25T14:07+03:00"
       },
       {
         "title": "Zelenskiy'den Putin'e açık çağrı: Biz hazırız",
@@ -136,25 +150,11 @@
         "seen": "2026-12-24T22:24+03:00"
       },
       {
-        "title": "Peru'da heyelan faciası! Ölü sayısı 61'e yükseldi, 60 kişi kayıp",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOV0JEVllxT1liLVJpUV81Z0lxeWw4QlVfSUlLVGxoQ2tPS1lRcG1jLWJWUWFMam9TRG1BNDk5d01aVkN1Z001c0N4WFNqdU5jaGswbXhWVXJaZi1XYl9iMXg4S3hpYktVWlB6amtmNkpnNmgxLVlwcHYzVEJFNXB6cHJZdW1wZk5NdDVCckRnYUJkS2JoT0dZYXFMQ1NaZ9IBmwFBVV95cUxPM2s3RUNNMFFIWW1nVXpzMjd4enVFZEZmSlNUNE9yZFd1WEtHdnUzYXJZQXl3RC1wZHZrclEyU2JxTTVpNngtU1I0WnY2UmhMTERSbzNsdU5OS0MxR3k1eFJscWRoWXl5QXVFOHc4cE5SYlVhaGxWRUFla3c5amFrc0JIRzctTmhXNWl1UTV2V01yVU1KYmNFbEVNMA?oc=5",
-        "source": "Haberler",
+        "title": "Irak Başbakanı Zeydi: 'Eski model öldü, artık vatandaşlık Irak’ı var'",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNR0M2WElNVjlJLXIxeXJPVHhVYUl6X3FkdDZHZUQwZ1ZoSjdOWTREXy1mM2tLcGN3cGk4WHk5TkxFa0hkb2FIcmhsS0NDSWdrdEJOWjI1ektNa0ppLTF4WExZaDVkVWxKc19ERE5US1R6ZTZUNVIyYUIySnE2N1JId2xhSVFuQlh5SGE4S0k0dUh5VGlra3ZCRE5PcXlMMlJSejRr?oc=5",
+        "source": "Artı Gerçek",
         "topic": "Dünya",
-        "seen": "2026-12-24T23:14+03:00"
-      },
-      {
-        "title": "Pakistan'da cenaze törenine intihar saldırısı: 27 ölü, 37 yaralı",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcGxBWjl6TFJvZmZ2elZrU0JhblRfSk5LVk1fWkRqMDVSUzBjelZpMkJON2c3NUFCaHVtSDVWRmh4eXpIcFg0WHdSS1pKRzVpOEV2WlFYaXl2WHo1eGNMSUFmUVF4eGp5TnBOeW5NNk1tclJ2cFZERHBPbFRWcnNzWTNncV9hWjc5SHNSTU91YjE?oc=5",
-        "source": "Diken",
-        "topic": "Dünya",
-        "seen": "2026-12-24T19:00+03:00"
-      },
-      {
-        "title": "Irak'ta Ketaib Hizbullah'a saldırı: 5 ölü",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcEtoZ1hxV2Ntc01YY2FSeUpvR0c4V3RIdGxYcUo0X1d4LVlJN3hSUHJNWWlLY2ZoUmJoems3dVp6blE4a2lJWjk5MWswRHJLaHdIYUV4TjBzcTJpMGdnVkNPMUhMNy1McTB0NnFoQTR2M1hPbS1XRUNFdUlya3lHNHNtV2haNmxMdGtsbnNwY1hscmF4dHc?oc=5",
-        "source": "Habertürk",
-        "topic": "Dünya",
-        "seen": "2026-12-24T22:03+03:00"
+        "seen": "2026-12-25T14:57+03:00"
       }
     ],
     "hits": 7,
