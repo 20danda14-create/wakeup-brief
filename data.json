@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-26T08:37+03:00",
+  "updated": "2026-12-26T14:58+03:00",
   "haber": [
+    {
+      "id": 6579,
+      "title": "​Atatürk’ün Ankara’ya Gelişinin 107. Yıl Dönümü Nedeniyle Otobüs Hatlarında Geçici Güzergâh Düzenlemesi",
+      "link": "https://www.ego.gov.tr/tr/haber/6579/ataturkun-ankaraya-gelisinin-107-yil-donumu-nedeniyle-otobus-hatlarinda-gecici-guzergah-duzenlemesi",
+      "date": "2026-12-26"
+    },
     {
       "id": 6578,
       "title": "​EGO GENEL MÜDÜRLÜĞÜNDE YANGIN VE TAHLİYE TATBİKATI",
@@ -42,112 +48,78 @@
       "title": "355 NUMARALI OTOBÜS HATTINDA GEÇİCİ GÜZERGÂH DEĞİŞİKLİĞİ",
       "link": "https://www.ego.gov.tr/tr/haber/6570/355-numarali-otobus-hattinda-gecici-guzergah-degisikligi",
       "date": "2026-12-18"
-    },
-    {
-      "id": 6568,
-      "title": "Necatibey Metro İstasyonu A Girişi Geçici Olarak Kapatılacaktır",
-      "link": "https://www.ego.gov.tr/tr/haber/6568/necatibey-metro-istasyonu-a-girisi-gecici-olarak-kapatilacaktir",
-      "date": "2026-12-17"
     }
   ],
   "news": [
     {
-      "title": "S-400'lerin Endonezya'ya transferi başladı",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObjRyb3FJS2taM0JIQmM5cmRweGJ2SC1TUWhad3A3aG5QYXkzbHF6MU8xMUFJdWVORHBDdmdHVDhwY19fUW56MTRxczFEQmRBQThlbDloYW1rSEpoTENSSDJVM21oVFNvdzdtaFVaRmgyYzJLSE03d3p0dVRveHdQMXFXbHJmN1ZmeXVSTVVvR3HSAZYBQVVfeXFMTUVEN0o3SzRhLVhvSF9zSmRBeE9NMmlrREJGTTJMc1NMTWxFUlZnVEFDbkRaNVI4RUZLeHVySlJkMF80T1B6UUl2eHhfcEFmTGUydVlTNFg5NGlwTkhaTFdsM2l1VkJhOHlWeFZQTFl1amhsczlVbjAtNjM0WHlTOHBuSTZ1OTNJUF8tVnFiOVd6ZmJsdGN3?oc=5",
-      "source": "NTV Haber",
+      "title": "Yıllar sonra ilk! Erdoğan'ın İzmir programındaki o detay dikkat çekti",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT0tOeFBpMDltLXBCQTB1TXU1X1oteVo5ZklHZVNaVkpUUnVQQndVTXJ3MEEwREtkcTlINm9wZzdSUnVzS1FxT19fSXVBNzhqN3pPcVJHbjQzMmdubGZ4UzZtYTdVX0ZQSExyZkJvaWdxMGJZV05pMXVDblFuR1d0aDRCZjRzNVFuMUhVdGRjTHhRdEtXTzRSRFpKb0ZMWnpPOUFBSklfNmpEY2M?oc=5",
+      "source": "CNN Türk",
       "tag": "Türkiye",
-      "published": "2026-12-24T23:36+03:00"
+      "published": "2026-12-25T08:07+03:00"
     },
     {
-      "title": "Şu İsrail meselesini yeniden konuşalım",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWlpoWjl0eUpBOHUzRFhXUXhTZndkWlE3V2FQSTBYT3UxMzluTEVZQ2YwRnNaRklZYWpNdzc0blNTTlBMN1MzSVZiZktiREJLM3ZiQV9jRG1QUUppS2MzNjBJMGV0UFMxbXdGT3BocXZRX3MydlFpM2x0cjloWE1VcFg1V2hxZDQyYWRJRkZOMnhjLXE3TzA0Y3hR?oc=5",
-      "source": "Yeni Şafak",
+      "title": "Trump planı uygulanmalı",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBPUTQzbzFzYkZkNUlObkJITzJGSmFCdlpqNjVRRE5qRkRhWlczZmR5VjFUZ1NjcnpuNF82eFcxY1V0akZOeUxXaXFjZU0wS1c5ZFhZMGJkWERKampsQU1XMzdabVFwQlZVWGl5R2lpeU1tOXlQSHVILWthX3dmd9IBgwFBVV95cUxNNGl3Um5XZHI1NU85MVByZkVmTFhpTTdmQUMzTTFmdlFrNDRlSzVGcHZZMG9QcVFIZUVSVzRfX1RfUDJKeHYyYUJoaUlHTUFwMTJyVHh0RlVuZkd4bjJjS2dZRV8xX0NtRHZLa1VBZGNjSXQ0Tm5qazFwdFBGTHZxRk44QQ?oc=5",
+      "source": "Sabah",
       "tag": "Türkiye",
-      "published": "2026-12-25T04:00+03:00"
+      "published": "2026-12-26T07:07+03:00"
     },
     {
-      "title": "Peş peşe gelen istifaların ardından Erbakan sessizliğini bozdu!",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcFBqa180aXp3NVN1aHl3d05tT0ViczZvdzE1MXRZSTVCUU1tN3ZtaTdkQ05qcDFCUVVNZWJtMTRIeHdyUUFMSUQ3M1NEUzBoVHhtUGdEN3JrRHJ5U3R1TTlCMFlqVlY3b0ZpVGR0Y05DUklJVTdkdmdPVU5CR21UWUUycTk5ZlNDQTkxOU1TMWduNDRKYWxJRnJGVQ?oc=5",
-      "source": "Sözcü Gazetesi",
-      "tag": "Türkiye",
-      "published": "2026-12-25T13:16+03:00"
-    },
-    {
-      "title": "Akın Gürlek'in 'İmamoğlu' rahatsızlığı: 'Bizi kimse koltuğumuzdan alamaz'",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaGVVOVBOMDktdmRYZXNRN3UtMXZIYWxVUHJDN0g5LTQ4N1JfNEhzbjhnRnVCd2tOUEZLMnBlMzhSRWFVLWRicVowOTBjM1YwUk9VYlpXSlVfT3Rsd2IyeXhkaG9INVhPX1I4N3ZBUWlPNFRzRG9xOW5vUWhxZ25DVTlQSllzT3A0b2xUQ1pDWWlBUWIwRTM3SzFqODVLbUN5VFJadlh5c2ZldkJXUDFaXzdEc0Q?oc=5",
+      "title": "Son dakika... Uludağ'da 72 kişi mahsur kaldı: Kurtarma çalışmaları sürüyor",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPX2lucXN6TDZ0NHY4QzV0aGNkYnhZYk1DeG5aTzdIbEhSdUNlN3c0RlNKM0l1dVU2VG85M2FCVmRkSkNEeUxLdnhZWFU1cnNlbmtNN3Z1SkU4aW4zLXhnbW1uYUdHc1dydjNxek5IRUowNlF0NU82aC10RW10ZTBETUZMZEdLTW5IVFZlemhoeVpCQmlVbmxSVjNjYXBLVkRKcGhKaHFRQU03R2d6dkZHMkZITkZ0VUk?oc=5",
       "source": "Cumhuriyet",
       "tag": "Türkiye",
-      "published": "2026-12-25T17:53+03:00"
+      "published": "2026-12-26T12:45+03:00"
     },
     {
-      "title": "Resmi Gazete'de yayımlandı: 11 kuruluş ve 9 kişinin mal varlıkları donduruldu",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQVJ4S0FRNkZ4QlVnQVhGZ1RGSlI4c3ZES2d4dE5wU0N6Z0E0WDR2WU53X2FxUUdTbFc4YTZQcWpCOWhKb3VtVlFfUjk2Z0JaLVd4RG1GRTlPUmlfSGV6NkNmRnFiY1hFWm9XREdnNGdrUThYZWYwZ0FsTDdWc3l0SGl3YmFkdVd6WHpEeE9zV3R4NkRFYVhWQUx5bHNuWFVIR0dBa0dsX25abGpxTUFQZk9yaXdFaWlo0gHDAUFVX3lxTE5vb2VtYURWbW8xYTAwN3dlX0h2OXBpYnhLOF85c19YVTRoc05fVWZxOHh5NW1nenUySWRKY2p3d2hWZGRjNUZMd21fakc4Um40QjRVQnUxZjRubzNtTzNqWk1WZC1JY1hWUkZha3I0YXB3a1JCTk9LUElaN01FSkVrUWY2c09GRjZPVDBvczBKREp4SExuSG9jazBzMXJpVjF6Uk85YXlZWlROQ2NFMnZzbVNPY0QxMkExTkl5ajNBc0pmVQ?oc=5",
-      "source": "Haber 7",
+      "title": "Özgür Erdursun emeklinin refah payını hesapladı: Kim, ne kadar ilave zam alacak?",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaUt0aUpvTmdGQXIyWENXcWxCLTIxc1ppWWY2aUtGQ0lQQ1RqQ3lGeVJ4X2lyRmRCVW9DOEZSUnZfZWFZY3h1MkNaWXkzQUxRdTdFb2xOQzA1Sy1VZUtaNVktTU5QUlJmajNhcnZSNlI2dkNCX3Z6VUF0Yl9tX0dQcWVxaUN3MEo2Q2ZmRVhFNGNFOXlPT29scXR5MjVoeTg3MkRuWUNMNHZOeVBrYnVORzhGSWN2bHRIZVNVbmhpSDYzdw?oc=5",
+      "source": "Ekonomim",
       "tag": "Türkiye",
-      "published": "2026-12-26T00:17+03:00"
+      "published": "2026-12-25T22:30+03:00"
+    },
+    {
+      "title": "Ev sahibine 875 bin TL hibe, kiracıya 125 bin TL destek verilecek: Sadece tek bir şehirde uygulanacak",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNl9kVkMxemJ2dFlkaldHbS1Nd3B0S0NyNmxydEdhb2UtVzhhQXQ5U1YtSXJEZEo2RVFBOEI5WnRScE9zWGs4aTNmdE5CTjZjaUgtU3U2OWxYOWJLTmVNYVZFU0hvODdrUC1kblRpTXJrM0ZuQXp2TVlqS2VJN25kUE1ZbHVrczc3NHA5QkdhcWdGX3VyX0NpbHBYek9TWTd3alNQY2VTblFxZ2pWMWtNZXRxdVg0VWpvNWNnUlFaMTBQdkN3aUM5d2xtOGE?oc=5",
+      "source": "Sözcü Gazetesi",
+      "tag": "Türkiye",
+      "published": "2026-12-26T07:35+03:00"
     }
   ],
   "markets": {
     "usd": {
       "v": 51.604,
       "src": "api.frankfurter.app",
-      "t": "2026-12-26T08:37+03:00"
+      "t": "2026-12-26T14:58+03:00"
     },
     "eur": {
       "v": 55.1905,
       "src": "api.frankfurter.app",
-      "t": "2026-12-26T08:37+03:00"
+      "t": "2026-12-26T14:58+03:00"
     },
     "bist": {
       "v": 11073.51,
       "src": "Yahoo Finance",
-      "t": "2026-12-26T08:37+03:00"
+      "t": "2026-12-26T14:58+03:00"
     }
   },
   "world": {
     "date": "2026-12-26",
     "items": [
       {
-        "title": "Zelenskiy'den Putin'e açık çağrı: Biz hazırız",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaXpUZ1pPWmRVWmJfdzdpLTkzVDR3UVZQQXFXQjB2ZFA4eHlIOG1wcDhCcEdOMElkcDQyLUxSY2IxMFU5ZlV6MnJXZ24tZnVpUDdUazY0elU1RENEcGcxenN0SU8tT0JkUzhPQld3dFFYMk5lVHZzY1ZkSEx6REcxeG5MWQ?oc=5",
-        "source": "Sözcü Gazetesi",
-        "topic": "Dünya",
-        "seen": "2026-12-24T22:24+03:00"
-      },
-      {
-        "title": "Güney Kıbrıs'ta Türkçe selam krizi! İlk kadın rektöre tepki yağdı",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLWVyUjR2UHc5NkNfeU5NejFuOFhwWUtFbTBGN0huVmluUjhCaTNJWkp5LUY5cEhlUkhPWUk4UTcyanlseFlHOG5IN0tBSng1Q2piWEF5cVBpS3hKNUQya1J5dmliVk9KQVpiU19HazhETG0wRUZmak53bm9kMWhBR3pzczAwYnJYd2tGb2wxLU91YnF1ZUHSAZMBQVVfeXFMUEd1UFNlNUVNU0xKRlBHVkx3V0RLbm5nN0NHc0UyMUtmVXZwUUFIX3lFWUlGaDBzelczeVRVSDdDM3JuRUtjbHBHd2dkTmtKVGZBTXBHUFlLcURHUDNhcUtIWVZiSVhMUGprVXZXQWlUb2lZcmNTd1hEU3JRMzB1UTJRWGx1SWxXZzVYWnp4dm1sejJ3?oc=5",
-        "source": "Son Dakika",
-        "topic": "Dünya",
-        "seen": "2026-12-26T07:51+03:00"
-      },
-      {
-        "title": "Yemen ‘acil müdahale çağrısı’ yaptı",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1uaS12Y09qTkxTRE1rR28yWExJVEZicC0zNXZwMmdESXpIUGdGUW5TYk9ia2Mya0FLRGF2SHIwWC1nUVplOFU5aEsySVFENTAzTWFURGU4N0FFN2Zmd0k2d2Joc1FkS19jNmxhaTlFeTlSMFUw?oc=5",
-        "source": "Sözcü Gazetesi",
-        "topic": "Dünya",
-        "seen": "2026-12-25T23:05+03:00"
-      },
-      {
-        "title": "ABD Başkanı Trump: \"İlerleyen zamanda Küba'ya ne olacağını göreceğiz\"",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcU5qUTRqakp5TTItT2o3Q3lxek9IMEJHT3Y0MWxIME5oeHp1M3RMbDhrTDhuZzd2eUlQYXgteHJWbWpaUHdDR2ctdjlmaEFKSUlZaUU2RDZJeTRIWjMtR3NGbVFWU2M2UzhRcVJQR05iMnhialp1RExFWFR4UlJSRkdiN29QeGRQZUw1eHQxZDgzeGxuajFGNGNCS1g1dmlwUDFuZFZXRHVIQQ?oc=5",
-        "source": "Habertürk",
-        "topic": "Dünya",
-        "seen": "2026-12-25T03:18+03:00"
-      },
-      {
-        "title": "Irak’taki İran destekli Ketaib Hizbullah’tan Kuveyt’teki ABD üssüne saldırı",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUnZ5NFpWWWRZRVFZd0ZhUTBKUnRnamFna2xHUVNkVnZQdnpkOWJacGkwYWN3TEEybVpIZDBUdU9lcV9iSDZQM1MyaGdIVlhPQWw3YVo5YThLb0gtdkpQOWNWYlZRQXFOOXVOTEVnZkZQb0x4MVBpUXdDdzl1QWhiVVNTVUVnaWZCNGtjTnU2NzcyRGVGTVBCaGJqVnROb0J6b2Y4Nk8wZ3Qzam1OZG11M2tHNDVHdw?oc=5",
+        "title": "ABD'den çifte kıskaç! Uçuş rotaları değişti, savaş gemisi sınırda",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUVhIc2djN09yR0RBSVRFNWlMeGVQaU9sUDNITC1tLW9PZkppYWk1c1lDRDVObzljeFJyUXRLVElVXzVNOGJHd1VHRkRNRDVxUmFKbTdlMml1MUdNdVhxSUZwTVo2Q2czbHJBaUc5RDlwUlRpazJlM2Y3dzc3NUhWRGlYVGdLZXgzU1hpX3R0N2RwM1BXRFlNMy1zc3dSRElHV0FQRkw0RHc?oc=5",
         "source": "Hürriyet",
         "topic": "Dünya",
-        "seen": "2026-12-25T23:34+03:00"
+        "seen": "2026-12-26T14:38+03:00"
       },
       {
-        "title": "İsrail'de aşırılıkçı hahamlar toplandı: Ülkeyi ateşe vermeliyiz",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPT0tpLS1XVDRsR1ZtT09FclZBSU9fTHNjMGo0X1ZsVFpZcVB5ZFRVWFQzcTJMOUJUZkx2TGExQXM5Q3dUYW8wSzlwZXphSmNpZkJZcG1RN2JUUnRsM2tsbG00Z2JzVElndDRDeHZySEFhSWZSZ21oeEItWm05ZWU3eFF0bFpCS3RxREJ6ZEtuNEY?oc=5",
-        "source": "Diken",
+        "title": "Saida Mirziyoyeva Kabe'ye konvoyla geldi... Polis eşliğinde ibadetini yaptı, 5 kamerayla klip çektirdi",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNmtjZUJOakJmdUREQ1JsY0Exb0gySFJnYVBUN24wMG1FckJBeUtXd1pGOU42eGY0VmlydXZndzZaS295NnBWN3VxV2RHMjd6NDFKTnJtZElIaXV4ZGhHY0c3dHFkdVg3VGdwaG9rNTUwT1hycDExZ1ZZMzBXZWl4bnhBVTJfU29vQjlwRE1lRksyWGNtU1ppanVuUVdaUnpWeU4ydTB2ME1FRk1acEd1N2o5WUpjYmZuZ0JpeWxQeFFRLWZ6U0Z4RmJQTQ?oc=5",
+        "source": "Sözcü Gazetesi",
         "topic": "Dünya",
-        "seen": "2026-12-25T20:15+03:00"
+        "seen": "2026-12-26T11:10+03:00"
       },
       {
         "title": "Finlandiya: Düşürülen nesne Rus seyir füzesi",
@@ -155,13 +127,41 @@
         "source": "Bloomberght",
         "topic": "Dünya",
         "seen": "2026-12-25T14:07+03:00"
+      },
+      {
+        "title": "Tek bir el hareketiyle hayatı kurtuldu",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB6US1KTDN4cGpQSmxuLTRyckJhTjlYTVZRXzFrYUdidDBueEU0cm92MERJZjVYVk9wV09pTUV1UjRZRTFfMHpWc3hsbWNWNjlscllqekpVc3I1ME5zY1BTZWFfR2xHRnRMTEZIbDNfZ25vYTRqTXgwREVuNA?oc=5",
+        "source": "Sözcü Gazetesi",
+        "topic": "Dünya",
+        "seen": "2026-12-26T10:29+03:00"
+      },
+      {
+        "title": "Güney Kıbrıs'ta Türkçe selam krizi! İlk kadın rektöre tepki yağdı",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSkRIRVk4eFMyMTBNcE5fZ3lfTEtkbG9jR18xX3FwZ1FhY1ZSR2JyZWw2U1ZrN292SG5UdjBJT2IzSm9xV2U5c3BKNkhIdWRhTTFSY1RKUWgyZ2tHUDBqMnMtSnlHbXU4eERjblFnMlRTRXFZeV9EbmRDYWhsM1JOS1dFOW1pcnloWnRHU25XSVNwR080UnfSAZMBQVVfeXFMTkp5ZndBSzBiNkVEcUwtMlNjU0FjRWFkb2I3YW82eVFqejBya09DLV9ldFY1Z0NVOXJJWFIzTG1Db3BKQ25IZ2tTRF9ISnZaTUZJSDJiSUVFTXk5OVEzUnRKb0Zva2dNRFNPbGw0WEpwZ2NnRVNHLWpWRjJaS0hMQWlsbDJ4Z3VZdnZ1c0ZIdkY3dGJR?oc=5",
+        "source": "Haberler",
+        "topic": "Dünya",
+        "seen": "2026-12-26T07:51+03:00"
+      },
+      {
+        "title": "MrBeast 1 Milyar İzlenen Videosundan Ne Kadar Kazandığını Açıkladı: Kimse Bu Kadarını Beklemiyordu",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSGIxUmlMU1VfendUYWxYOEhwa095SjZ5ODEzck5kaWw1TU02N1ozbGJyNGxzWV91ZWxtV3E1cjNHZmg2SXJmbnZwWGJJODQ1WF85NUlCa3l0b1VVRjgzQXdwYy1VZk9XNkpseWluRkFFekJ6V2Vxd1VTVXh6VldiNlhJV21sSFViVDFIM1k2bDBsYnExQ3dWeXIyWmROOS1mRDY3OENPX0dmeG1JanBLSk5ZODlJSXNvUy1WSTVyamVPM29mSHMzMGV3?oc=5",
+        "source": "Onedio",
+        "topic": "Dünya",
+        "seen": "2026-12-26T10:39+03:00"
+      },
+      {
+        "title": "Japonya'nın hedefi ne? Savunma bütçesinde rekor artış",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUmtrUFdMU3lwa2hlT21jRE4yNEVXR0ZjMkpqS3FnMjJhMFBEaTZ2X0pIazZ1OURTZVhFS0VackR3ejltTEUzYlpiWDduY082NWlJTkYtcTNISVljcUNNcFpIZjFIdEFOZjVKWktKUDBKTW8tZ2hFTUxYNzZQc0tqYnQ1RFZ2QlN0aFlqTTRTSDdFbTU3NnFjbDNzVXVJbGtBZ0hVZFl3?oc=5",
+        "source": "Uzmanpara",
+        "topic": "Dünya",
+        "seen": "2026-12-25T15:54+03:00"
       }
     ],
     "hits": 7,
     "src": "rss"
   },
   "ok": {
-    "haber": false,
+    "haber": true,
     "news": true,
     "markets": true,
     "world": true
