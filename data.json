@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T01:50+03:00",
+  "updated": "2026-12-28T05:45+03:00",
   "haber": [
     {
       "id": 6579,
@@ -59,11 +59,11 @@
       "published": "2026-12-27T19:34+03:00"
     },
     {
-      "title": "Aksaray'da korkunç olay! Durakta bekleyen komşusunun çocuğunu öldürdü",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQXduR3k2ZV9lQzFweTdEUWxwOVQ5YkJmSDNQNDNxbndKUWFCcGgwbk1wQ3JkSi1HNlFsbFhjNnFtVGgtZ2FhUUFuWDBieW9xY1hBNWVRd2VfaVJkbEE1cjc1U3A3anJLV2FVQnhfNFdmcEptQ0lKNFBxM0s5a0t6MUpPSlFKdmM5alV0M20yckJNVFcweGFuV2hLRk8xU3lKTmQxbEYwLXNmbFNPYTE4?oc=5",
-      "source": "Milliyet",
+      "title": "KAAN uçtu dünya konuştu! Sosyal medyada küresel gündem: Türkiye yapıyor ve üretiyor",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOY3VkZUhJR3ZlQzFLYk05REw0YVg1d290cHJHVHFmSS1LRlNNaHZPelhTTUhVUllLU2lkSG5QSHI5emVfLTNLUEdBVGM2bm8wUTNxSng5bExFZTBlZ0xhbzB5YmxGQ1RuWVJSdDBZNGFDbGVCZk1GVl9vY1RFRC1YT0FINGdDT1JhUDh5LXJUOXczOHNpbVRTdEgyNXJHQXFOamQzdzItTi14Mmp6RjBRU0FnX3MwRjUxRGVV0gG-AUFVX3lxTE5ZUlFSUTlrNVk1S3VzTVcwN0VxUERFZTFuYzg4OFdOQ1NDMjVhWXN2Y3hCY2diaFpobkg3bjRDU3NtX2RfU0RGaUNDTElrNXlBYm5WOG9hS1daVXM4eVcweW4tUE4xYUdJRFJPYWpxYkRDQUxWSE40UHNzbEFUQ3hMdkhtUnVIWkdGZktya1ZCalhQTVpVeE1VY0l1WWxlbzE2dk9VTlBtbVFCZi1ORTdkSXozMU04MC1mLVVERFE?oc=5",
+      "source": "Sabah",
       "tag": "Türkiye",
-      "published": "2026-12-27T18:50+03:00"
+      "published": "2026-12-27T07:24+03:00"
     },
     {
       "title": "Galatasaray - Fenerbahçe finali yarıda kaldı! Olaylı derbi ertelendi",
@@ -73,35 +73,35 @@
       "published": "2026-12-27T18:43+03:00"
     },
     {
-      "title": "Kuşadalı’nın kaleminden Mehmed Âkif’e veda",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOY19Fc1JyWXF0WHNaYVQ0NnBEbjA1dXJwbmR5RW84SDVJWUR1YVdhc1FTYnd2WkFoMV9pLWk2eXRtX1doSGRUc053SkFMMUlTLWh1Y0NKNWR6XzcxUTJ1RzBaa3RCT3NVMFk2X1NUcTlPUkNWSDNhUHRVRnlFbmFIWkJjTEV6Vm8?oc=5",
-      "source": "Yeni Şafak",
-      "tag": "Türkiye",
-      "published": "2026-12-27T04:00+03:00"
-    },
-    {
       "title": "Küba'ya müdahale kapıda: Trump'tan dikkat çeken hamle",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORzktSTZ6dFpmVDVjRXlWaEZMRWhBazFPbG53RUZtY3BKUmw4MGt1ajBZM2QxbFNDaHpNNk4zdGhQUzVmUlhiT0RRODltUmdQcHFxWFMxSXZYR3R0MndDVnBxVVAtcjJETF9Kdmh3X3Qtaml6YXY5OUdseXpDTS1DRlhFRC10ajJ3b05MMS1PVFh0TGtCN2N2Qw?oc=5",
       "source": "Hürriyet",
       "tag": "Türkiye",
       "published": "2026-12-27T10:40+03:00"
+    },
+    {
+      "title": "Netanyahu İsrail’de sokakları karıştırdı",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQV9tWHF5U2g1dTk5LUlvUm85aWl1SWQwVDVWSHpEa3RJbUduc3J6M2JPbkFVN0dPWHN2Y3NwZVotdnppb1hfeU8wUkJaTHd1bWU5dTNuazJtSXM4Z0hpOXhZeWVnUUtSNFIzeDBjdDJMLXBlbHZ2RVFybnBnemF5U1pKYWkxblk3RGc?oc=5",
+      "source": "Hürriyet",
+      "tag": "Türkiye",
+      "published": "2026-12-27T09:28+03:00"
     }
   ],
   "markets": {
     "usd": {
       "v": 51.604,
       "src": "api.frankfurter.app",
-      "t": "2026-12-28T01:50+03:00"
+      "t": "2026-12-28T05:45+03:00"
     },
     "eur": {
       "v": 55.1905,
       "src": "api.frankfurter.app",
-      "t": "2026-12-28T01:50+03:00"
+      "t": "2026-12-28T05:45+03:00"
     },
     "bist": {
       "v": 11073.51,
       "src": "Yahoo Finance",
-      "t": "2026-12-28T01:50+03:00"
+      "t": "2026-12-28T05:45+03:00"
     }
   },
   "world": {
@@ -115,11 +115,11 @@
         "seen": "2026-12-27T23:07+03:00"
       },
       {
-        "title": "Sırbistan'da cumhurbaşkanı seçimi: Öğrenci hareketi zafer ilan etti",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RLXl4UWQxLUx4ZTV1cGlTX1l4ekdaSXFvenlKU0hkNXFnQjhEUC1wQlRIbkxjUHowZTdBM1J4SGtTcWdUWlBuR2RWSTJKS2JqejN1cS1vUEVPdGFrSFHSAWNBVV95cUxOUTdYQWg0UmN5VkJSbDRucEE1RU5udktfU3JaSFNFay1mQ0FXZEs5VUxfc0FKOGp1VUlMTmlYeTduV1lHekVwUkoxazl6LTU1NXFCWVYxZnhiVTJxMlVsRkNtUVE?oc=5",
-        "source": "BBC",
+        "title": "Sırbistan'da cumhurbaşkanlığı seçimi: Öğrenci Listesi'nin adayı Saicic, zaferini ilan etti",
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQmhoMzJIS1RHR09BR0l4dUdZdXE0VjNHUXI5QXhxazE4cHlHbGo1WkRpbnFGN1c3UUU5aWhYQWJPS0hScWZ2cUhselptNDBOdDZBV3BkYzdmM0VjQWhCR2VyZmluaXN5Q2VWeVc2V0xtUHE0SnVBbDVIZy1Lc3RXdWtFdEk0RzdGOXZHSzc4MnlYSVZnM2s4UHlvNHZxbC1zSG9VeDQ1SzllWXJWdE1La2xERHlERGFNaGYwYXhKN1BaN3czcmtnUWhVaVM?oc=5",
+        "source": "Cumhuriyet",
         "topic": "Dünya",
-        "seen": "2026-12-26T21:38+03:00"
+        "seen": "2026-12-28T00:15+03:00"
       },
       {
         "title": "İsrail sokakları yine gergin: Netanyahu yeni hükümeti devirmek istiyor",
@@ -129,25 +129,18 @@
         "seen": "2026-12-27T17:52+03:00"
       },
       {
-        "title": "ABD'nin saldırı tehdidi sonrası hareketlilik arttı, Küba'dan 'Fidel Castro'lu yanıt geldi",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeUJPSVJkZWg3dzRVem9YZUc0dm9pam50TjhYTDdTRnA5SVFuZFF2LUh5UU5aMEw1Qi1GU3dIZkZOMDFiWXZIS2dYbExNYWp4cDVsM1hhcmt6emNSWjEwVE1iM25LcjI2ZWwtS1BSWmNudGRqTnQtTkY0cEFFOGdfUDJlMHd3NzdrSk4zZFNacXk3dllTTzlFUllJR05qbG9NMGp1NFh5Q2E1azlsd01YSklMMDB5Q2hYelJyZDloTzI?oc=5",
-        "source": "BirGün Gazetesi",
+        "title": "ABD Büyükelçisi: Küba rejimi 'sallantıda'",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XOW5USUxXRXI0VXlFSzMtVHNCTWR4U2hEQkNkTzM5bW80MlloYnA2U2VPNHhGTVZOY0dBcFhPWDMtMXZUaTNZYlR0My1CbTNTY0pfci10N1dlalgzMUHSAWNBVV95cUxNR0RIYW5WOWhydWJoX1BXZE1lZldzdWN5d3ZZd1A3WFJDM1F6TXVJZ2NZWS1jVmVUOTlEWHZ1ajdqUEdlSEFNT2N5Y3Vob1lvcWVvNGhVOXM0YXh2ajZ4WVV3LVU?oc=5",
+        "source": "BBC",
         "topic": "Dünya",
-        "seen": "2026-12-27T11:31+03:00"
+        "seen": "2026-12-27T10:31+03:00"
       },
       {
-        "title": "Savaşta korkunç bilanço! Ölü ve yaralı sayısı açıklandı! Bölgede şiddetli çatışmalar",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPM1JoRkRHRzlDd3N5a3RpVlBxRFRRUVUyR08zd1FrRWZWWkpBSjVzN1BjYzd1OHIxMUNXVnhNRnl6T0tEcXRzenZSUHRvZ1U0UFFMZXVBaFhjN3k2U2FMNDZMR2RMS3dYX25EZWczYlRWUU9NTWt5dlBjTXE1Y2tUb2VYTlMxUGI1TkxwYlluTGwwVDFzSjVfZEd1TFh6WkFURGZWdkNaUTBDU2FfekdMRkpCUHdYblRJMjZXbFd6S1rSAcsBQVVfeXFMUENSaHRNcDBjeVplNXBGZXJaNFIzM05wLTFVbzBTQU9DN0hrSmpQekMzUFVaZkJMS2R3Zm5wOGlqdDlFT0lzcTlVelBhd0JYMlZzczRJSW1yeGVFbFc4UF9raU1vd21HY05YbzR0VUtXWV9LaFVPYnNfUktIR2lyMlY5WDlmWXlfblYzNjhXM2xiOGdSbWpJbkxrLWNyZ0dpWm90YW80THF4RDRSNUVVcTlkSFlXMDVxdXFyS241OE1kNDBtcWl1UEUzTDA?oc=5",
-        "source": "Haber 7",
+        "title": "İran Cumhurbaşkanı: \"Füze ve İHA üretiminin kesintisiz sürmesini sağlayacak şekilde planlama yaptık\"",
+        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYXNUV0lNdncxSDFqNURHRlRZMGwxTUVtZWJnc3VJUk1KWGY2REpxUG5ERXAycUVoSjdsWkZIdkt0ZVh1cmI0NmxLb2UxM0dqT29aV0lPMjV2UEZKTS0wQXh5X1R6SWZzVy1nQzVJaXhyNnJkTmdqNmlYRjdSZldRc21tU3RWZW14QnE5RmtPS25uN0d6VTFPOGNfaW4wTUFsd002S0R5aGViMnJJR0Y5RE02dWZiR2pDZ1NJNEFiYzBHV3JxNkdsMlBUblJRZ0ZIWTgw?oc=5",
+        "source": "Habertürk",
         "topic": "Dünya",
-        "seen": "2026-12-27T19:00+03:00"
-      },
-      {
-        "title": "Beyrut yakınlarında kritik saldırı! İsrail, Hizbullah komutanını öldürdü, Lübnan’da 30’dan fazla uçuş iptal oldu",
-        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZjNyQnpLZlE1dmluMmw2amExTm44eC1YQlkwRmdrZmMyekNSNGxaMUtIY202LXczUVRPREJlNGxTN211cmktei1sSzd3QTBfU1Z5TmJneGh4aGFqdy1COHFRZ3BTY19oSzk0M2FxUHAxd0RSZGFPbzBBMXlvUExKMFZHWlZ5dFBBNmRybkw3MmQ1UG1xVXplZ3lNZTRza0M0cF8tcEI2SVZPRUlhYk16VVpISlZPTWNDeTAyWnVaLXdHN0xUUG5JY1BzVkNoUl84NXJGNUk1cnlFVldQLVFsWnROUDA3TGV4?oc=5",
-        "source": "Cumhuriyet",
-        "topic": "Dünya",
-        "seen": "2026-12-27T14:03+03:00"
+        "seen": "2026-12-27T12:05+03:00"
       },
       {
         "title": "Ukrayna’dan Rusya'ya saldırı açıklaması: Tamamen yerli balistik füzelerle \"Elektrodetal\" tesisi vuruldu",
@@ -155,6 +148,13 @@
         "source": "Cumhuriyet",
         "topic": "Dünya",
         "seen": "2026-12-27T16:59+03:00"
+      },
+      {
+        "title": "İsrail'den Hizbullah'a yeni saldırı! Üst düzey komutan hayatını kaybetti",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNblk2bzRSWmROUGZfbXBqMlBtcXROamJWaWdEVmgwMXAzd19NOE5RV0t0QXZTLTQ0OWpsd1JkRmVMUGNZNjBfZ1NzcWw2V1VaRUNVOWtCbkE5OElyQlVyV1FUbkFpaTdMZE5senhFeFRQMU9HSEtqdVNjXzJIaUVsaFlhQWEwX09VdjRVV2FEMnU2aEY4bzRLVmNrYTdQdUY2NzNRZWw3LVhrYkJncU56VTZn?oc=5",
+        "source": "Hürriyet",
+        "topic": "Dünya",
+        "seen": "2026-12-27T10:49+03:00"
       }
     ],
     "hits": 7,
