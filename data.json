@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-29T06:37+03:00",
+  "updated": "2026-12-29T14:43+03:00",
   "haber": [
+    {
+      "id": 6581,
+      "title": "469 NUMARALI OTOBÜS HATTIMIZIN SEFER GÜNLERİNDE DÜZENLEME",
+      "link": "https://www.ego.gov.tr/tr/haber/6581/469-numarali-otobus-hattimizin-sefer-gunlerinde-duzenleme",
+      "date": "2026-12-29"
+    },
+    {
+      "id": 6580,
+      "title": "YILBAŞI GECESİ TOPLU ULAŞIMDA İLAVE SEFER DÜZENLEMESİ",
+      "link": "https://www.ego.gov.tr/tr/haber/6580/yilbasi-gecesi-toplu-ulasimda-ilave-sefer-duzenlemesi",
+      "date": "2026-12-29"
+    },
     {
       "id": 6579,
       "title": "​Atatürk’ün Ankara’ya Gelişinin 107. Yıl Dönümü Nedeniyle Otobüs Hatlarında Geçici Güzergâh Düzenlemesi",
@@ -36,132 +48,120 @@
       "title": "İNTERNET ÜZERİNDEN BAKİYE VE ABONMAN YÜKLEME İŞLEMLERİNDE GEÇİCİ SORUNLAR YAŞANMAKTADIR",
       "link": "https://www.ego.gov.tr/tr/haber/6574/internet-uzerinden-bakiye-ve-abonman-yukleme-islemlerinde-gecici-sorunlar-yasanmaktadir",
       "date": "2026-12-23"
-    },
-    {
-      "id": 6573,
-      "title": "572, 573, 554, 557 VE 577 NUMARALI OTOBÜS HATLARINDA GEÇİCİ DURAK DÜZENLEMESİ",
-      "link": "https://www.ego.gov.tr/tr/haber/6573/572-573-554-557-ve-577-numarali-otobus-hatlarinda-gecici-durak-duzenlemesi",
-      "date": "2026-12-22"
-    },
-    {
-      "id": 6570,
-      "title": "355 NUMARALI OTOBÜS HATTINDA GEÇİCİ GÜZERGÂH DEĞİŞİKLİĞİ",
-      "link": "https://www.ego.gov.tr/tr/haber/6570/355-numarali-otobus-hattinda-gecici-guzergah-degisikligi",
-      "date": "2026-12-18"
     }
   ],
   "news": [
     {
-      "title": "‘Sorunlar müzakereyle çözülmeli’ AK Parti Sözcüsü Çelik: Küba’nın egemenliğine saldırı kabul edilemez",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcTlHd01ROUNqaXJ4VUI2VFNvYlNMeU5NcnFTTkx4TFVfR2p1XzAwYmp0eHRMRHZlclFDVWdLeUZKMEg3amZZZDhPWjlhZWgzTk9hYWJUSU56a1RDUHJud0JKbkFGcThKTmhUTXBheFd3b3MwY0xFS2V0RzUxQnQtTjkxT19UWDA2Y3RJZDVZSy1PM1R4b0Y3cw?oc=5",
+      "title": "ABD, Küba için alarm verdi: Havana'da hareketli dakikalar",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQjZtSFZ6U2J1aUhtSy1LMVZ5UHUwczVIaVA2QVFxYWt1TlMxTmpDckF4Q29ucjZhLVdPMS1INWlDSWt1MUJFM1V0SEFHY0dtMmp6Nkw2dmloMjlTOGczWGZ2eUNhbEhZeVFJZXB2MC1RZlFtcEhIWmc0a3hfZlJ6dk90Z20wNUdkRk5jVGZXMXRBaXJ1elpBb3k4VlNpVkpmVnZDRDBFZVFFU01QUzN5WU13NVZpdw?oc=5",
       "source": "Hürriyet",
       "tag": "Türkiye",
-      "published": "2026-12-28T19:47+03:00"
+      "published": "2026-12-29T11:11+03:00"
     },
     {
-      "title": "Esenyurt'ta 16 katlı bina yıkım sırasında yola çöktü",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdE8yT2ZjREExZmhOdENhZVIyblFrZ1dYWm5iZkV6QS0yYUlzTC1XUzVxVExpS1ZFb2FDeXMwWkM1LTNab0ZjdFZfNVl2UGVITEdtUGdXamFtOXpxYkFjUHp4d2ppZExtY0gyWGt6ajR2U0ZQTU44R1RYQlo2Q3RqY3FqX2pVUTVOTWpvdjk4dERPX3NN0gGaAUFVX3lxTE1zZ2dVSE5mVFNuTkozVndmVWdhT0pRYmRtenlrWmNSWHItUGlxT1E5M3BOZDI1QWhwbENTeGt4YWhqMlNPd0RDOHpNY0UtcFFxOEdiNzlBb05FWGpMODF1Ukg5b1oyMkt2OXotOWcycENWZjRwbndkOG5VYzZhVnBGZXByWUtfWWtBSWU2Y2k5NFNMV1ZncXBSeVE?oc=5",
-      "source": "NTV Haber",
+      "title": "Yapay zekayla şantaj: Lise müdürü intihar etti",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5OdFY5aWJoRjN3N3Zwa28tTzYxS0FjRjl0anZjazVCbktlYVRUWmZROEk2bGpQSUY3eFh2eEd6NEV4OEpaa2V1UzUxSWZFOWRvVmZTM2NFcmRqenNLaGJ6UEt4NktDM2RvWjdGQU5NZjJrMGVxTnl3Yk96RQ?oc=5",
+      "source": "Diken",
       "tag": "Türkiye",
-      "published": "2026-12-28T15:20+03:00"
+      "published": "2026-12-28T14:56+03:00"
     },
     {
-      "title": "YENİ Parti gündeme getirmişti: Hulusi Akar'dan 'Muhammed Yarız' iddiasına yanıt",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMnZMTUpqSUQ2MWVKZGV1NER6NldlNUlfdDExRVR4bVBELVBZYmM2VWo3OTEwMWFMek80ekZuSDI4SzdzTXFQN3pJdUtGMlNJcHhMX0JJNjlpVGZ2YU1YMFV4M2ppYmR1ZDBUMFBTRHpTTHFBV3JqZkVBTzl3cWR4OTE1QVJ3M0l2QnpVamIxS2xVelBzQVB4dkt6VWNNV3pSMUx3SUh3MVo2MHVLSmFZQWgtRml1T2JrTGU3S1Z3VQ?oc=5",
-      "source": "Cumhuriyet",
+      "title": "Kırmızı bültenle aranıyordu: Nilüfer Apartmanı davasının firari şüphelisi Türkiye’ye getirildi",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUF9EZmVKa3dnN1ZmdGRKWUU4THlaZGRxQnI5T0JlU2VaOGFYNUpUdVREV3NORnBMaXN6UjNEdWdPZXZXdklBWDBSeTh6NmRYbzZuTncxX1pzTEEtNHNNc19QSktGMXZnYXBNUUNFNXVZdmZXZHFuWXdMVG1XZF9RSjVIZEwxdjZxTlhtbEU3TmI3OTlfYzJnNThFSEpvYXUwU3VCTEVxLVBseGozeG1SdEpyMDVBN0tTWndrSlJ6emI3MWJ5QXI4?oc=5",
+      "source": "BirGün Gazetesi",
       "tag": "Türkiye",
-      "published": "2026-12-28T15:43+03:00"
+      "published": "2026-12-29T09:47+03:00"
     },
     {
-      "title": "Sırbistan’da seçim sonucu belli oldu: Saicic yüzde 86,6 ile kazandı",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcUczb1VnVHlfeFRKWnZNWUJ0S1hCR1V5ZUI1TEJqcXdmeU8zTGZYRWswbG1Oc3NtY3NZbThtakJsTWk4dVlzdVYzV0dGNFlaVXo3RV82ZVNiZWxUUHR3ZGlTS0Izakd1SEZzekRyU3VBNGY3NmNySi0xZkRkMFdhdW1URzRsNE90TkJNekRoYjVxeFFUcV9WazNucEd1QlZhWTc5SkwwYw?oc=5",
-      "source": "Yeni Şafak",
+      "title": "6. sınıf öğrencisi Elif'in sır ölümü...",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBzWTZiUnNIX1Y5YkZPMnRFbzlRVUZRdi0zZkxHejFoejRTQWpJOWk3TlB6SlMzWUwyV0hLMXJuc3pjSERNZnlGUHVzelVoWnYtUE1ncmhIVHZBelMzel9tTVBfb0owMDF1bGJ3ZGo5ci1QTUZ2T2tv?oc=5",
+      "source": "Sözcü Gazetesi",
       "tag": "Türkiye",
-      "published": "2026-12-28T00:49+03:00"
+      "published": "2026-12-29T10:51+03:00"
     },
     {
-      "title": "Yunanistan’da grip ve Kovid-19 alarmı: Hastaneler doluyor uzmanlardan salgın uyarısı",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNekZXU1l2WWtsRFlIS2FOdFVwQ082UzVKaWQwTmR0MW9ybHNmMjBNUGJqdXB4SHhlOVEtcmtFVHFDTFBsVzV4WHFMeGlySjFHWTllNzBuZEx0VHBvb1cxUnZsT2lJdUZfUjg5dEUtRDhhc3ptNXpXSUR1YVBXZUFaQ25ZNk1FUXRnSHl1RjJTZUZ3QzhQMXJTeVdWbVB5eWhrTWZVb3E0UDFkZjVYbVNqejZ5VUppTHpyUVpyNXloTQ?oc=5",
-      "source": "Yeni Şafak",
+      "title": "Çorbacıdaki silahlı saldırıda ölen uzman çavuş ve imamla ilgili kahreden detay",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQUZhMUlNdjRkQ3NfU0h2WG5HLUVuaklBLTJHT0FzZWx0bFplaW5ZbzFQa25PbFpvNFRXNDMyTExqNVpQZXlKdmZZVkR2aDdyQVMtWmpyT1ZObjhvNXRldm1sckxwU0IwV1cxaGxMeUwtVEhlTDVWT0JvNURna3paNDFSTHFwczd6eEgzb0NUUHQ5ei1IdGdtMjBoai1wUlRYM2FpSkRtNVNmbWI2TEx0Tg?oc=5",
+      "source": "Sözcü Gazetesi",
       "tag": "Türkiye",
-      "published": "2026-12-27T22:09+03:00"
+      "published": "2026-12-29T09:53+03:00"
     }
   ],
   "markets": {
     "usd": {
       "v": 51.648,
       "src": "api.frankfurter.app",
-      "t": "2026-12-29T06:37+03:00"
+      "t": "2026-12-29T14:43+03:00"
     },
     "eur": {
       "v": 55.1446,
       "src": "api.frankfurter.app",
-      "t": "2026-12-29T06:37+03:00"
+      "t": "2026-12-29T14:43+03:00"
     },
     "bist": {
-      "v": 11043.34,
+      "v": 11344.2,
       "src": "Yahoo Finance",
-      "t": "2026-12-29T06:37+03:00"
+      "t": "2026-12-29T14:43+03:00"
     }
   },
   "world": {
     "date": "2026-12-29",
     "items": [
       {
-        "title": "SON DAKİKA ABD, F-35 uçaklarıyla Küba'ya saldırdı! Trump'tan yeni tehdit: Biz ne dersek yapacaklar!",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVzdXNTZBa25jUkJ2Ykp4a2xld2JZNGhrSDhKSE9kYmRkQ3pSZHJtSjU1NGhhWUhaeHFMZ1g0b2pnT21SR2lySkNwblF1ZFlTQ1E1RWFKa0hiSDh6ZEJsYldkVm9XOW9ucDNQNTRPQ1BXZ3d4MmpYZEw1MkV4RFNNMTl4NmNiUk9yQ0RrQTZIRWdlRkhmQVF3S0M5ZUFtX21HTU5qUXNWa2tJVUVmeGlaTlZ6SXBEZXpSWTM0U3loYmY?oc=5",
-        "source": "Milliyet",
-        "topic": "Dünya",
-        "seen": "2026-12-28T23:18+03:00"
-      },
-      {
-        "title": "Sırbistan'da öğrenci hareketinin adayı cumhurbaşkanı seçildi",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbTBWbjdlV2R1OVFuLXVLM3N6Qm9YLWhFd3lIQ0ZDM2F1QnNVQ1lLT0JuRkpQZThOeXJneUhrdXFkU1lWSjNRb1kxOVhldXJQYmF5czFuak9pUVVOWTBYZEZyUHlTWHN5c0RBeWp5b29ISXF2eDBBRzJYVEFVWWxLaDRIWnUwdnZ5dVEwRXBn?oc=5",
-        "source": "Diken",
-        "topic": "Dünya",
-        "seen": "2026-12-28T01:09+03:00"
-      },
-      {
-        "title": "İsrail Meclisi'nde ortalık fena karıştı! Ben-Gvir ve Feiglin salondan çıkarıldı",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbmhwM3RUbzJBcVJMSVRUNG94b093c2hvcC12WHg4VTR3ZnNxcC1CNnZJdC1GWHZrXzVyUnRpMk9mTUtnZ056UDVoSWVEY1BFN1ZuUlBTOHB3V0IxRk1aTDR4OW1vbUh3dUJLMXNjMkhqeXVVU3ZnUElIQmdkbFY4OWhDSnpsd19YLW91M29RdnNFM0pPNGY4NVViYnfSAZgBQVVfeXFMTV90eHhlcVFSZEJBUWFKSjFDVW5OcjU3NkdBUC1uRDVlTWJRcE8xOUNSUlB0Y0dzOV9HclE4eUcySE9pMXdFNkZZRy1FOHFmSXZEUDRucktjLWpMVHJfQ3V5cDZYWFJFaTNYM01ZOWdDajhlVEJlRURiN1pzMUpRdUNmQ3ZCbHlBZFVNMFFPN0JBdzRNOHNvcDQ?oc=5",
-        "source": "Haberler",
-        "topic": "Dünya",
-        "seen": "2026-12-28T16:53+03:00"
-      },
-      {
-        "title": "Almanya'dan silah ihracatına 21 milyar euroluk rekor izin: İsrail yeniden ilk 10'da",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdFR1Qmp0aHZJWE5nVGpYZzQ0RjVCcXUtbzZZT1ZhWm9yS1VvVnRkd2dVTGxXR3FMdXFnYU9GZGktNE5FcHNGZ1ZSenpiRlRSVEhuV3c5TnMxd3RqdUtidVo1SGNtTXNsMzNaQ3lyZjJ4R241SlJXUVR0eW1feTByUlBhUnBWQ0FZMXhtYlBUdVRXSUl5aGhtT2lUQdIBmwFBVV95cUxNX2E5cDdHUjc2WDV0NC12cnNEZnliSzNuQzhjMzBQZ2N3WDkzZ0tqQTh6NnBwbUQxMjl5WUprRHAwMUlRaUc4RzQtYjR3eVpTVWhVRGxWeGFGZm52V3Q0LThNNGFsaUdXTGpTNGRWal9tRF9UVnlMc2hNVHJuVWVyWTlHeWVWQS1fR1VDR0s5bnpScVlUV284ejZ1NA?oc=5",
-        "source": "DW.com",
-        "topic": "Dünya",
-        "seen": "2026-12-28T10:59+03:00"
-      },
-      {
-        "title": "Türkiye'nin de aralarında bulunduğu 6 ülkeden \"Sudan\" açıklaması",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONkxZZ0ZjLWlxMGM3SmR2YnU1XzEwQXpXaDMyTVA5UVVwRlVRdnVXdHlFNHpmRHNWTnM5QXBkYjVkZnIzVG5HbExzbVItUVFCN1k1VkpyNG9vX2FoUm00NXpreWxIdklqWUdXU2xiczB2VW1WMnJmcnVMNkxLRFN5RFBnQ1dXRG9NYnFUQmhVMkY1SjJBQzBPRUxHZ1NwQ2lsdzBZeWIwbUVQNUxBcGpLQQ?oc=5",
-        "source": "TRT Haber",
-        "topic": "Dünya",
-        "seen": "2026-12-27T22:03+03:00"
-      },
-      {
-        "title": "Trump'tan çarpıcı 'Fed' açıklaması: ABD'nin en tehlikeli düşmanı",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNd2tCQkN3eW9GLWVSZ1RqV0xGNS1xeDhUZTRKQ0xIQndmWlRtYnZWSGU5dXNRWTN4Snl1NjJPMS1IaU1BM3pTX3Y1eEw3N19RdnNmQ1hoNDVIZ3NXa25sMy11TGx5b3dNekR5QVNWaHh0NEtjLUptWFZlTElrVWViYUthMThwdWc0Q0ZKLTJUN2FSaFFhdjR5emRBYXdnbkZqRUFVYg?oc=5",
+        "title": "ABD, Küba için alarm verdi: Havana'da hareketli dakikalar",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQjZtSFZ6U2J1aUhtSy1LMVZ5UHUwczVIaVA2QVFxYWt1TlMxTmpDckF4Q29ucjZhLVdPMS1INWlDSWt1MUJFM1V0SEFHY0dtMmp6Nkw2dmloMjlTOGczWGZ2eUNhbEhZeVFJZXB2MC1RZlFtcEhIWmc0a3hfZlJ6dk90Z20wNUdkRk5jVGZXMXRBaXJ1elpBb3k4VlNpVkpmVnZDRDBFZVFFU01QUzN5WU13NVZpdw?oc=5",
         "source": "Hürriyet",
         "topic": "Dünya",
-        "seen": "2026-12-28T04:21+03:00"
+        "seen": "2026-12-29T11:11+03:00"
       },
       {
-        "title": "Davos’tan Cumhurbaşkanı Erdoğan’a davet",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPa0F0VTN0NEhqQVZwTVJfMU9JTHFKbWg3LWk0MHp3bXlvaWtkSjlSSVdyV1c5dWNobFFBTjROUUhYUU1KbTNzSlFvTmdiN2FHS2d4UVdCSXdnbktMSVV3THRmdEZaSXB0VW1IMUpHR24xOHkyM0dHcnIwUDlfUkpRakFWWjLSAY8BQVVfeXFMTW9sWGJXOTZ6VjhxcWV4eUtoVHRheVJDR2VlS0FvbE92RVJEUVBlNWFvcTRoOGNMSEQ1Sks2cmlVWnRDa1R0NGFMMGMzcUoteWtLazI0RHdwcWRzY2ZrVVVBdTl3Vm1sNUhOcXo4UlJpVDhISU5fQVdOa1BoOWZYMEkzeEtGVGFfTUFlWjI3Sm8?oc=5",
-        "source": "Haber 7",
+        "title": "Putin, Rus füzesinin Finlandiya hava sahasına girdiğini kabul etti",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NV0QyQ1ZPVWR0YnNZaDFNV3E3d3RSRFJ4TnNuWld4LWo4a3JGQjdXWjhFOU5UT1VHa0M1dGJzODVuTm9vaXZtTHBKWEdRNGVHamR0VVFSQ25jUnNFV0HSAWNBVV95cUxQd2o1blQxRWVzeEVWUVBkT0JwZ1pYMjREVVAxcTFwajFiMmR2VE04SlRvZmZxTGtzemhSN0FybXNOUlZFNmh1M2c1WkVDSmRSdnZqd0pyYXBEUDQwQUYxYTI3Wkk?oc=5",
+        "source": "BBC",
         "topic": "Dünya",
-        "seen": "2026-12-28T22:05+03:00"
+        "seen": "2026-12-28T23:59+03:00"
+      },
+      {
+        "title": "İddia: Raul Castro ailesine \"ABD Küba'yı işgal ederse beni öldürün\" talimatı verdi",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQ0d1VXI2YWc2ODUtcVhwVGtoVlJlcWNNZWlBTEFlcFNkMGdZWmtaS0lkZjBtWnhvSGs3QTNCY2J1eGE3c1NYbFJYX0szMm1UWmQ5RDllZmFmVWJhb3VXc3BvTHBRVy1QaFVOR3JpWFZpTnU1WElXVVU1OEtMTTY5WHU4cUIyZWVXVVlwcGd0VVhpS055TFhHNlFNcVAyRHhqUFR5cHo2TFVLZ3B5WWVfdjhkWEZQZw?oc=5",
+        "source": "BirGün Gazetesi",
+        "topic": "Dünya",
+        "seen": "2026-12-29T11:45+03:00"
+      },
+      {
+        "title": "ABD Başkanı Trump, Küba’ya karşı askeri saldırı başlattıklarını duyurdu",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdVd1amVMOWlBNnJ6aENPbDc5dEFEckNlTlVBN3NTa0x3c3c5WUpFcnZNSk5LcllEU0ROSnpZZG1Ha052c2kwNzk1Rk1JWldBbzIyVGpfZ1VkbTVVTC1aXzZuQXNpMkJodldNdUVCM1dkWVVNNV9kLVI0bklWc0h6Y0l0MkNnOUxMZ2dwTkhBX2JGUHpWRXV6a2hRajI1U2V2WEV2TnVGUGk5eHFiYWc?oc=5",
+        "source": "Anadolu Ajansı",
+        "topic": "Dünya",
+        "seen": "2026-12-28T10:22+03:00"
+      },
+      {
+        "title": "Sudan: Türkiye dahil 6 ülke gelişmelere dair açıklama yaptı",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9KUzhKWVNERTh1azNQUG9CbGM3bGNOZUgzNDBJN3BrOHJodnZBODg3VUtaNVVCWHNIYVYzZlhiNFAzZDB6dThXb1ZRZS1zRTMwRmdodlliRnltRjk4bmfSAWNBVV95cUxNV1BMMV93RUt0WVd4QnNPcGoyUFdzcWRBNmpaVjZIVUo3Ty1VTW9XNXJYT3lnZGI5UVR4MS1KdUJrenJxQzAtXzc4ZlQ5V3BIeC10dEdkSEc4NWdIdGdsempWNUU?oc=5",
+        "source": "BBC",
+        "topic": "Dünya",
+        "seen": "2026-12-29T11:51+03:00"
+      },
+      {
+        "title": "Bu neyin hazırlığı? İsrail, üç şehirde arazi topluyor",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOWFfcFBsbGVObkhFV1M4LWt3UklJLXZxUGJGcGJmLU9SNmUxVUxwNmZZMEZ4eDBoNVNCUmlwVThyM21kSXJtRXFvcGNFajhNekhsZ0h5MlRCQmRKZ1pGcTZlT3EyYnlfZGhSdDkzSTFEWjRLNDJ6NmVMWDRsVW5JcEQ2cDU2X3YyZ0tGMEhJWVlNYXExRlHSAZIBQVVfeXFMUHFqaXd3ZThGSmREYVprT1NlSkNYanpHeE5Sd0M2NXJHRlM0NlhPbzg5QnZDcVZONXlxT0RDbUc5cnBSMHY2cVpqdXJkV2twZzE0WTNiTlE2ZEtqeUFZRF9ZWXFhd0YtRmtDdVJPZEJFYmowell3aUFhZXZWU18xbUljYU03dkxOcXllR3Rial9fUGc?oc=5",
+        "source": "Haberler",
+        "topic": "Dünya",
+        "seen": "2026-12-29T14:18+03:00"
+      },
+      {
+        "title": "Kıyıya vuran balinanın içinden çıkmıştı: 500 bin euro değer biçilen 9 kiloluk madde müzede sergileniyor",
+        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdk1WQkZSNGdWZkFLdHZtUGc5ZWRVV2JoTU1OckdhM2stdW1lUk01ejYyWmUzOThrOEliLW1tbnlOR0NuMUZrcGlKZXdQX0tTc1plNGxWcjd1cHdJNTZaTjAxaGdrZElzVno4YXpwVlRScE1mNEJYaV85RExTZUhoLUZlNDk3R2NkTERIODhMcTc0Mm52Z3E0QnZwa3BKTHAtdWN3QzJHNlprSm01cU8xN21DeHpoNjA2azZLcTkzYXp5anBieTAwUlVDRHJ6QXNTSm1mRWUteHkzamPSAeABQVVfeXFMTnJCaWs0bUlKLW1lZDUtbjZNUk1RUFlrWmE3RnRFaEtLaDJEWGZaclNPYmVZLTZMZ2FoVmdSQ1pNWHhsWlk4Q3M5Zm1jX0JvX0pRVGVjX2t2NU9OVUREdHdXODctTWlzaUdSakNSQUxvYm1WRUxVZks3Wm45a21oQlFlb2U3ZkQ5RjlLOVNmVHFhYTVmSlNXbHJnZnRCMk9oNHNUTkFuNzJMQlN5OEdSLXVlZWVLUlZWdFRLSUE4eHBoYmNNdFh1ZTk5NXJnSTFodkhObDYtX1ZadlBtUFZ3cmM?oc=5",
+        "source": "Mynet",
+        "topic": "Dünya",
+        "seen": "2026-12-29T12:04+03:00"
       }
     ],
     "hits": 7,
     "src": "rss"
   },
   "ok": {
-    "haber": false,
+    "haber": true,
     "news": true,
     "markets": true,
     "world": true
